@@ -1,130 +1,158 @@
 {
-  "date": "2026年11月29日",
-  "date_iso": "2026-11-29",
-  "generated_at": "2026-11-29T09:00:09.503206+08:00",
+  "date": "2026年11月30日",
+  "date_iso": "2026-11-30",
+  "generated_at": "2026-11-30T09:46:00.832344+08:00",
   "newsapi": [
     {
       "source": {
-        "id": "nbc-news",
-        "name": "NBC News"
+        "id": null,
+        "name": "WGRZ.com"
       },
-      "author": "Cory Fernandez",
-      "title": "The 43+ best Target Black Friday deals that are actually worth shopping - NBC News",
-      "description": "Target’s Black Friday sale is officially here. Save big on electronics, home, beauty and more.",
-      "url": "https://www.nbcnews.com/select/shopping/target-black-friday-deals-2026-rcna611469",
-      "urlToImage": "https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1200-630,f_auto,q_auto:best/rockcms/2026-11/261127-BF-target-kb-social-V1-69c5c8.png",
-      "publishedAt": "2026-11-27T23:37:52Z",
-      "content": "Black Friday deals are here, and Target has hundreds of discounts to help you get started on your holiday shopping (and buy a few things from your own wishlist). The retailer currently has sales on b… [+13251 chars]"
+      "author": "WGRZ",
+      "title": "Buffalo airport probes possible threat aboard flight arriving from Florida - WGRZ",
+      "description": null,
+      "url": "https://www.wgrz.com/article/news/local/buffalo-airport-probes-possible-threat-aboard-flight-from-florida/71-ba7e28d3-0611-40a8-8ef8-bd3436f19308",
+      "urlToImage": null,
+      "publishedAt": "2026-11-29T00:23:00Z",
+      "content": null
     },
     {
       "source": {
         "id": null,
-        "name": "Fox Business"
+        "name": "CNBC"
       },
-      "author": "Jasmine Baehr",
-      "title": "Mamdani targets Amazon on Black Friday as 150K customers push back against delivery crackdown - Fox Business",
-      "description": "Mamdani pushes union-backed Amazon delivery regulations on Black Friday as 150,000 customers oppose a bill that could raise prices and threaten 5,000 local jobs.",
-      "url": "https://www.foxbusiness.com/fox-news-politics/mamdani-targets-amazon-black-friday-150k-customers-push-back-against-delivery-crackdown",
-      "urlToImage": "https://a57.foxnews.com/static.foxbusiness.com/foxbusiness.com/content/uploads/2026/11/0/0/mamdani-amazon-new-york-city.jpg?ve=1&tl=1",
-      "publishedAt": "2026-11-27T23:35:00Z",
-      "content": "As Americans hunt for Black Friday bargains, New York City Mayor Zohran Mamdani is pushing new regulations on Amazon that the retail giant warns could leave New Yorkers paying more for everything fro… [+5780 chars]"
-    },
-    {
-      "source": {
-        "id": "the-washington-post",
-        "name": "The Washington Post"
-      },
-      "author": "Grey Battle",
-      "title": "A Denver man is trapping and egging Waymo’s self-driving cars, police say - The Washington Post",
-      "description": "An investigator working for Waymo told police the company has recorded 30 incidents of a bearded, ponytailed man trapping and egging the robotic vehicles.",
-      "url": "https://www.washingtonpost.com/technology/2026/11/27/denver-man-is-trapping-egging-waymos-self-driving-cars-police-say/",
-      "urlToImage": "https://www.washingtonpost.com/wp-apps/imrs.php?src=https%3A%2F%2Farc-anglerfish-washpost-prod-washpost.s3.amazonaws.com%2Fpublic%2F3YOLLSJF4VGN5IHC5KQFL6Y66U_size-normalized.jpg&w=1200",
-      "publishedAt": "2026-11-27T22:50:41Z",
-      "content": "The Waymo eggings follow a pattern, Denver police say. \r\nFirst, the middle-aged man parks his silver Toyota Corolla in front of one of the self-driving cars, stopping the vehicle from moving, a polic… [+1130 chars]"
-    },
-    {
-      "source": {
-        "id": "nbc-news",
-        "name": "NBC News"
-      },
-      "author": "Ashley Morris",
-      "title": "33+ best deals happening right now during Walmart’s Black Friday sale - NBC News",
-      "description": "Walmart’s Black Friday sale is happening now, and we found the best deals. Find savings starting at $14 on Shark, Beats, Nespresso and more.",
-      "url": "https://www.nbcnews.com/select/shopping/walmart-black-friday-deals-2026-rcna611473",
-      "urlToImage": "https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1200-630,f_auto,q_auto:best/rockcms/2026-11/261127-BF-walmart-kb-social-V1-cbcde1.png",
-      "publishedAt": "2026-11-27T22:21:40Z",
-      "content": "Black Friday is officially here, and Walmart is currently offeringsome of its lowest prices of the year across categories. Top deals include discounts on Shark hair tools, Beats headphones, Nespresso… [+10686 chars]"
+      "author": "The Associated Press",
+      "title": "United Fidelity Bank seized in biggest U.S. bank failure since 2024 - CNBC",
+      "description": "The Federal Deposit Insurance Corp. said First Citizens Bank would take over all deposits and assets of Evansville, Indiana-based United Fidelity.",
+      "url": "https://www.cnbc.com/2026/11/28/united-fidelity-bank-seized-in-biggest-us-bank-failure-since-2024.html",
+      "urlToImage": "https://image.cnbcfm.com/api/v1/image/108560372-17959046402026-11-28t181153z_749263046_rc26xoa7culm_rtrmadp_0_united-fidelity-bank-m-a-first-citizens-bank.jpeg?v=1795904670&w=1920&h=1080",
+      "publishedAt": "2026-11-28T22:28:03Z",
+      "content": "Federal regulators seized and shut down United Fidelity Bank, saying the bank, with branches in four states and the U.S. Virgin Islands, was at risk of being unable to meet depositors' demands. The m… [+1540 chars]"
     },
     {
       "source": {
         "id": null,
-        "name": "Financial Times"
+        "name": "Newsnationnow.com"
       },
-      "author": null,
-      "title": "S&P cuts France outlook to negative - Financial Times",
-      "description": "Rating agency says political instability will make it harder for the country to tackle its public deficit",
-      "url": "https://www.ft.com/content/4e16110a-9604-4455-8557-4edece5df01a?syn-25a6b1a6\\\\u003d1",
-      "urlToImage": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2Ff5905f2d-cd2a-4342-a226-f22fe4445592.jpg?source=next-barrier-page&fit=scale-down&quality=highest&width=700&dpr=1",
-      "publishedAt": "2026-11-27T21:34:13Z",
-      "content": "Then $75 per month. Complete digital access to quality FT journalism on any device. Cancel anytime during your trial."
+      "author": "Katlyn Fernandez",
+      "title": "CDC reveals cause of outbreak that sickened 268 on Florida-bound cruise ship - NewsNation",
+      "description": "The Centers for Disease Control and Prevention revealed the cause of an outbreak that sickened more than 260 people on board a Princess cruise ship.",
+      "url": "https://www.newsnationnow.com/health/cdc-outbreak-virus-cruise-ship-florida/",
+      "urlToImage": "https://www.newsnationnow.com/wp-content/uploads/sites/108/2026/11/GettyImages-1215850875-e1795046078874_e3f808.jpg?w=1280",
+      "publishedAt": "2026-11-28T22:26:26Z",
+      "content": "FORT LAUDERDALE, Fla. (WFLA) The Centers for Disease Control and Prevention revealed the cause of an outbreak that sickened more than 260 people on board a Princess cruise ship.\r\nThe CDC identified t… [+1872 chars]"
+    },
+    {
+      "source": {
+        "id": "business-insider",
+        "name": "Business Insider"
+      },
+      "author": "Truman Dickerson",
+      "title": "The 5 wildest AI predictions from Leopold Aschenbrenner’s leaked investor letter - Business Insider",
+      "description": "Leopold Aschenbrenner, the former OpenAI researcher turned hedge fund founder,  is back in the public eye with some startling predictions about AI.",
+      "url": "https://www.businessinsider.com/leopold-aschenbrenner-leaked-investor-letter-situational-awareness-ai-predictions-anthropic-2026-11#article",
+      "urlToImage": "https://i.insider.com/6b0b3c4f73f126f9eccbb5c8?width=1200&format=jpeg",
+      "publishedAt": "2026-11-28T21:11:00Z",
+      "content": "Art collectors, rejoice. An investing wonderkind says your Renaissance paintings are going to skyrocket in value.\r\nThe wonderkind in question is Leopold Aschenbrenner, a former OpenAI researcher whos… [+3995 chars]"
+    },
+    {
+      "source": {
+        "id": "bloomberg",
+        "name": "Bloomberg"
+      },
+      "author": "Olga Kharif",
+      "title": "Trumps’ Crypto Token Sinks 50% as Billionaire Ups Attack - Bloomberg.com",
+      "description": "The Trump family’s flagship crypto venture is facing a fresh bout of turmoil, with one of its digital tokens plumbing record lows, its stablecoin briefly losing its dollar peg and a once-close billionaire backer renewing his attacks on the project.",
+      "url": "https://www.bloomberg.com/news/articles/2026-11-28/trump-crypto-venture-s-token-sinks-50-as-billionaire-ups-attack",
+      "urlToImage": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/ihs5H2aNLIdg/v1/1200x800.jpg",
+      "publishedAt": "2026-11-28T20:27:25Z",
+      "content": "The Trump familys flagship crypto venture is facing a fresh bout of turmoil, with one of its digital tokens plumbing record lows, its stablecoin briefly losing its dollar peg and a once-close billion… [+410 chars]"
     }
   ],
   "bbc": [
     {
       "source": "BBC",
-      "title": "Argentina's bid to stop Falklands oil drilling rejected",
-      "description": "A joint venture between UK-Israeli companies is set to start exploring for oil and gas, but Argentina sought to block it as part of its claim to sovereignty.",
-      "url": "https://www.bbc.co.uk/news/articles/c84gnq3qq9rno?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Sat, 28 Nov 2026 18:01:05 GMT"
+      "title": "Israeli leadership rivals discuss differences but no more talks planned, reports say",
+      "description": "Caretaker PM Benjamin Netanyahu and opposition leader Gadi Eisenkot had sought to bridge the \"substantial differences\" between them.",
+      "url": "https://www.bbc.co.uk/news/articles/c862pnqlx73wo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Sun, 29 Nov 2026 14:47:03 GMT"
     },
     {
       "source": "BBC",
-      "title": "Dozens killed in Myanmar military strikes on wedding venue and school",
-      "description": "Air strikes by Myanmar's military government have killed dozens of civilians across the South East Asian nation in recent days.",
-      "url": "https://www.bbc.co.uk/news/articles/cm752q30q5leo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Sat, 28 Nov 2026 16:53:20 GMT"
+      "title": "Switzerland votes to ease strict arms export rules",
+      "description": "The move will allow arms sales to 36 Western countries even if they are at war, but opponents warn it threatens the country's neutrality.",
+      "url": "https://www.bbc.co.uk/news/articles/cm93r0zgwnreo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Sun, 29 Nov 2026 14:09:46 GMT"
     },
     {
       "source": "BBC",
-      "title": "Two staff killed in Israeli strike on Gaza medical clinic, MSF says",
-      "description": "The Israeli military says it targeted \"Hamas terrorists\" in the strike which has been condemned by the World Health Organization.",
-      "url": "https://www.bbc.co.uk/news/articles/cm5y10yydln3o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Sat, 28 Nov 2026 10:34:58 GMT"
+      "title": "North Korean barbecue boom points to cash influx from war and cyber-crime",
+      "description": "A string of expensive new barbecue restaurants is seen as a sign of a burgeoning consumption class.",
+      "url": "https://www.bbc.co.uk/news/articles/c64gn0lkvzq9o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Sun, 29 Nov 2026 23:19:35 GMT"
     },
     {
       "source": "BBC",
-      "title": "OpenAI counter-sues Apple over alleged theft of trade secrets",
-      "description": "The ChatGPT-maker alleges that tech giant Apple stole trade secrets through a former employee.",
-      "url": "https://www.bbc.co.uk/news/articles/cm15ekqvlezeo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Sat, 28 Nov 2026 11:35:34 GMT"
+      "title": "About 2,000 migrants arrive in Crete by boat since Friday, Greek officials say",
+      "description": "The large influx of migrants over the weekend has been the most difficult of the year, Greece's migration minister says.",
+      "url": "https://www.bbc.co.uk/news/articles/c60rk0kgxklzo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Sun, 29 Nov 2026 17:36:28 GMT"
     },
     {
       "source": "BBC",
-      "title": "Afghanistan explosion kills 10 students and injures more than 100, official says",
-      "description": "A spokesman for Afghanistan's interior ministry says the blast was caused by carelessness at an explosives depot nearby.",
-      "url": "https://www.bbc.co.uk/news/articles/ckp80jyz6dl8o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Sat, 28 Nov 2026 14:10:01 GMT"
+      "title": "'They just kept killing': Ex-president's murder trial to re-open memories of violent drug war",
+      "description": "It offers thousands of victims of Rodrigo Duterte's anti-drug campaign the accountability denied since the killings began.",
+      "url": "https://www.bbc.co.uk/news/articles/cqlym41jnezgo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Sat, 28 Nov 2026 23:14:55 GMT"
     },
     {
       "source": "BBC",
-      "title": "Australian wrestler Bronson Reed dies aged 38, WWE says",
-      "description": "Tributes have flooded in for the 38-year-old Australian who is survived by his pregnant wife, Paige, their daughter.",
-      "url": "https://www.bbc.co.uk/news/articles/cvwy08g70ldko?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Sat, 28 Nov 2026 07:31:14 GMT"
+      "title": "Harry Styles fan injured after falling from balcony at concert",
+      "description": "Audience members watched on in horror as the woman lost her balance while posing for a photo after the show in Melbourne.",
+      "url": "https://www.bbc.co.uk/news/articles/c6174pld80rko?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Sun, 29 Nov 2026 21:00:57 GMT"
     },
     {
       "source": "BBC",
-      "title": "Spanish PM and rivals rally supporters in final pitch for votes",
-      "description": "Prime Minister Pedro Sánchez wants to defy the polls, and his main rivals accuse him of not telling the truth and of \"betrayal\".",
-      "url": "https://www.bbc.co.uk/news/articles/c8wy5p4gdnwvo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Fri, 27 Nov 2026 21:55:53 GMT"
+      "title": "Houthis say they targeted Saudi gas facilities and port of Jeddah",
+      "description": "The attack comes as Saudi-led coalition forces say they targeted the Yemeni port of Ras Isa, controlled by the Houthis.",
+      "url": "https://www.bbc.co.uk/news/articles/cmx2rd4glgy0o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Sun, 29 Nov 2026 21:25:49 GMT"
     },
     {
       "source": "BBC",
-      "title": "Eight killed in Peruvian military helicopter crash",
-      "description": "The pilot was the sole survivor of the crash during a rescue mission in a remote area known for drug trafficking.",
-      "url": "https://www.bbc.co.uk/news/articles/cwp9d85mlp88o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Sat, 28 Nov 2026 04:19:16 GMT"
+      "title": "The Beach Boys co-founder Mike Love dies aged 85",
+      "description": "He was known for the American band's hits including California Girls, Good Vibrations and I Get Around.",
+      "url": "https://www.bbc.co.uk/news/articles/cw0k6n23453jo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Sun, 29 Nov 2026 10:50:34 GMT"
+    },
+    {
+      "source": "BBC",
+      "title": "Graduates from poor backgrounds earn thousands less over their careers, think tank says",
+      "description": "Less privileged graduates face a 13% pay penalty ten years after leaving university, the Resolution Foundation has found.",
+      "url": "https://www.bbc.co.uk/news/articles/crgqx4dl0xqvo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Mon, 30 Nov 2026 00:02:13 GMT"
+    },
+    {
+      "source": "BBC",
+      "title": "What's a tax code? And why you should check yours",
+      "description": "Millions of people will receive their tax code digitally rather than through the post from February.",
+      "url": "https://www.bbc.co.uk/news/articles/cjy5xpn0n9pko?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Mon, 30 Nov 2026 00:01:31 GMT"
+    },
+    {
+      "source": "BBC",
+      "title": "Harsh winter in Europe could drive energy prices 'even higher', agency boss warns",
+      "description": "The International Energy Agency's Dr Fatih Birol say it is \"impossible\" to imagine the energy system will return to how it was pre-war.",
+      "url": "https://www.bbc.co.uk/news/articles/cm3vgznnkdqdo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Sun, 29 Nov 2026 08:54:20 GMT"
+    },
+    {
+      "source": "BBC",
+      "title": "'I don't know what I'd do without it': Why shoppers and staff fear losing Poundland",
+      "description": "With baskets loaded full of bargains, fans of the much-loved chain tell the BBC the high street doesn't need more empty shops.",
+      "url": "https://www.bbc.co.uk/news/articles/c65y1l9j7j9ko?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Sat, 28 Nov 2026 01:12:28 GMT"
     },
     {
       "source": "BBC",
@@ -132,6 +160,13 @@
       "description": "Other countries have rerouted trade in response to his first tariff salvo, now they are looking beyond Trump's tenure.",
       "url": "https://www.bbc.co.uk/news/articles/c6r7g4e3yep1o?at_medium=RSS&at_campaign=rss",
       "publishedAt": "Thu, 26 Nov 2026 19:55:58 GMT"
+    },
+    {
+      "source": "BBC",
+      "title": "Why is there a shortage of 'wizard' elevator mechanics?",
+      "description": "The pay is good and there's lots of work, so what's behind the shortage of elevator mechanics?",
+      "url": "https://www.bbc.co.uk/news/articles/c52e8k19y94mo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Fri, 27 Nov 2026 00:02:19 GMT"
     },
     {
       "source": "BBC",
@@ -146,51 +181,16 @@
       "description": "Details of the contribution towards EU running costs have been revealed in new legal documents.",
       "url": "https://www.bbc.co.uk/news/articles/ck2057x387ego?at_medium=RSS&at_campaign=rss",
       "publishedAt": "Thu, 26 Nov 2026 23:17:12 GMT"
-    },
-    {
-      "source": "BBC",
-      "title": "Asia made a big AI bet on Nvidia. What happens now?",
-      "description": "Asian stocks have been on a rollercoaster ride after Jensen Huang's shock return as Nvidia CEO.",
-      "url": "https://www.bbc.co.uk/news/articles/cqevr4lnd1nxo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Thu, 26 Nov 2026 23:08:12 GMT"
-    },
-    {
-      "source": "BBC",
-      "title": "My self-care ritual is a meal at a fancy restaurant - on my own",
-      "description": "Solo-dining is being embraced as a self-care trend and it's reshaping the restaurant industry.",
-      "url": "https://www.bbc.co.uk/news/articles/cw8dv11dp2yeo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Fri, 27 Nov 2026 10:10:36 GMT"
-    },
-    {
-      "source": "BBC",
-      "title": "Why is there a shortage of 'wizard' elevator mechanics?",
-      "description": "The pay is good and there's lots of work, so what's behind the shortage of elevator mechanics?",
-      "url": "https://www.bbc.co.uk/news/articles/c52e8k19y94mo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Fri, 27 Nov 2026 00:02:19 GMT"
-    },
-    {
-      "source": "BBC",
-      "title": "Simon Jack: Is Poundland's US owner to blame for its collapse?",
-      "description": "Poundland's management and MPs blame the retailer's owners, Gordon Brothers, but the US firm says without them the chain would have collapsed last year.",
-      "url": "https://www.bbc.co.uk/news/articles/c62klzxvyzyqo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Thu, 26 Nov 2026 13:40:46 GMT"
-    },
-    {
-      "source": "BBC",
-      "title": "Millions of people to see average monthly mortgage payments rise by £100",
-      "description": "More people face higher mortgage repayments when they roll off a fixed deal than previously estimated.",
-      "url": "https://www.bbc.co.uk/news/articles/cwg5r02zel9qo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Thu, 26 Nov 2026 14:00:20 GMT"
     }
   ],
   "reuters": [],
   "trends": {
     "finance_keywords": {
-      "AI stocks": 0,
-      "GLP-1": 7,
-      "Iran oil": 0,
+      "AI stocks": 1,
+      "GLP-1": 8,
+      "Iran oil": 1,
       "Federal Reserve": 1,
-      "Bitcoin": 44
+      "Bitcoin": 47
     },
     "trending_searches": []
   },
@@ -211,28 +211,28 @@
       "symbol": "^DJI"
     },
     "黃金": {
-      "price": 3668.5,
-      "change_pct": 3.75,
+      "price": 3707.2,
+      "change_pct": 4.85,
       "symbol": "GC=F"
     },
     "WTI 原油": {
-      "price": 83.08,
-      "change_pct": -0.72,
+      "price": 83.29,
+      "change_pct": -0.47,
       "symbol": "CL=F"
     },
     "比特幣": {
-      "price": 59181.99,
-      "change_pct": -0.24,
+      "price": 59887.8,
+      "change_pct": -0.11,
       "symbol": "BTC-USD"
     },
     "英鎊/美元": {
       "price": 1.31,
-      "change_pct": -0.11,
+      "change_pct": -0.22,
       "symbol": "GBPUSD=X"
     },
     "美元/人民幣": {
-      "price": 6.64,
-      "change_pct": -0.29,
+      "price": 6.65,
+      "change_pct": -0.15,
       "symbol": "CNY=X"
     }
   }
