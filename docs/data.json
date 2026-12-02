@@ -1,238 +1,219 @@
 {
-  "date": "2026年12月01日",
-  "date_iso": "2026-12-01",
-  "generated_at": "2026-12-01T17:12:45.823495+08:00",
+  "date": "2026年12月02日",
+  "date_iso": "2026-12-02",
+  "generated_at": "2026-12-02T23:54:23.625173+08:00",
   "newsapi": [
     {
       "source": {
         "id": null,
-        "name": "Yahoo Entertainment"
-      },
-      "author": "Chris McGraw",
-      "title": "Cyber Monday tech deals live: Apple, Amazon, HP and Samsung sales that are actually good - Yahoo Tech",
-      "description": "Our tech experts have been hard at work hunting down the best Cyber Monday discounts on top-rated gadgets from all the best brands.",
-      "url": "https://tech.yahoo.com/deals/breaking-news/live/cyber-monday-tech-deals-live-apple-amazon-hp-and-samsung-sales-that-are-actually-good-092007750.html",
-      "urlToImage": "https://s.yimg.com/lo/mysterio/api/8e777d18e938607e8281dd6c55cdbeb06fb3d206abb7f91ab4a6cc8300eba41c/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2Fuser-uploaded%2Fcyber-monday-tech-deals_9921.jpg",
-      "publishedAt": "2026-11-30T10:37:06Z",
-      "content": "If your laptop needs to stay plugged in through a Zoom call, your headphones barely last a commute, or you just spent 20 minutes searching for the keys you left in yesterday's jacket, your timing cou… [+18275 chars]"
-    },
-    {
-      "source": {
-        "id": null,
-        "name": "Yahoo Entertainment"
-      },
-      "author": "Carrie McCabe",
-      "title": "Walmart Cyber Monday deals: Save up to 60% on vacuums, slow cookers, headphones, coffee makers and more - Yahoo",
-      "description": "Major markdowns include a cordless vacuum for $47, a Crock-Pot for $32 and pillows for just $5.",
-      "url": "https://shopping.yahoo.com/deals/breaking-news/article/walmart-cyber-monday-deals-save-up-to-60-on-vacuums-slow-cookers-headphones-coffee-makers-and-more-095143280.html",
-      "urlToImage": "https://s.yimg.com/lo/mysterio/api/d26bf210b6f795987ad27165a60b3af486d489d01b5409197babbe08154d2ceb/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2Fuser-uploaded%2F3x3-square-2_3921.png",
-      "publishedAt": "2026-11-30T09:51:43Z",
-      "content": "Sponsored by Walmart\r\nStill have a few things on your list after Black Friday? You've still got time, as Cyber Monday savings at Walmart's deals event give you another chance to grab some big discoun… [+21118 chars]"
-    },
-    {
-      "source": {
-        "id": null,
-        "name": "Financial Times"
+        "name": "BBC News"
       },
       "author": null,
-      "title": "US tech stocks set to rise at end of bruising month - Financial Times",
-      "description": "November has been marked by volatile trading as conviction in AI trade comes under strain",
-      "url": "https://www.ft.com/content/b6501c1e-5296-4214-925a-55032304816a?syn-25a6b1a6\\\\u003d1",
-      "urlToImage": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F18cfd3d6-f917-44f3-a474-e6ddd3652a9e.jpg?source=next-barrier-page&fit=scale-down&quality=highest&width=700&dpr=1",
-      "publishedAt": "2026-11-30T09:33:48Z",
-      "content": "Then $75 per month. Complete digital access to quality FT journalism on any device. Cancel anytime during your trial."
-    },
-    {
-      "source": {
-        "id": "the-wall-street-journal",
-        "name": "The Wall Street Journal"
-      },
-      "author": "WSJ",
-      "title": "SpaceX and Tesla Close In on Merger to Consolidate Musk’s Empire - WSJ",
-      "description": null,
-      "url": "https://www.wsj.com/business/deals/spacex-and-tesla-close-in-on-merger-to-consolidate-musks-empire-3c294f3e",
-      "urlToImage": null,
-      "publishedAt": "2026-11-30T08:14:49Z",
-      "content": null
+      "title": "Jensen Huang tells lawmakers he doesn't believe he gave sensitive information to alleged China spy - BBC",
+      "description": "The Nvidia CEO will face questions from members of two congressional committees on Capitol Hill today.",
+      "url": "https://www.bbc.com/news/articles/cj5y12ge4rd3o",
+      "urlToImage": "https://ichef.bbci.co.uk/news/1024/branded_news/bc9f/live/72c2ae60-ed94-11f1-99b6-a35a62fa4264.jpg",
+      "publishedAt": "2026-12-01T15:22:43Z",
+      "content": "\"I was unfaithful to my wife. My actions hurt her, our children, and our families. I hope they will heal,\" his statement reads, adding that his extramarital affairs \"brought turmoil to the company th… [+47 chars]"
     },
     {
       "source": {
         "id": null,
-        "name": "Simple Flying"
+        "name": "Barron's"
       },
-      "author": "Aaron Bailey",
-      "title": "Dallas-Bound Qantas Boeing 787 Flies 8.5 Hours To Nowhere After Shedding Debris On Takeoff - Simple Flying",
-      "description": "QF21 returned to Melbourne after evidence showed parts detached during climb, leaving the Dreamliner grounded for checks.",
-      "url": "https://simpleflying.com/qantas-boeing-787-dallas-flight-to-nowhere-shedding-runway-debris/",
-      "urlToImage": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/11/qantas-boeing-787-9-on-approach.jpg?w=1600&h=900&fit=crop",
-      "publishedAt": "2026-11-30T08:12:14Z",
-      "content": "This article was updated on Monday, November 30, 2026, to include updates on the Boeing 787 involved and replacement flight details. It was originally published on Sunday, November 29, 2026.\r\nA Qanta… [+5634 chars]"
+      "author": "Adam Clark, Nate Wolf",
+      "title": "Nvidia Stock Gains as Trump Gets Serious on Government Stake Ahead of Huang Testimony - Barron's",
+      "description": "Nvidia stock is set to react to any news from CEO Jensen Huang's testimony before Congress members. But watch these other events as well.",
+      "url": "https://www.barrons.com/articles/nvidia-stock-price-huang-kress-289a27a5",
+      "urlToImage": "https://images.barrons.com/im-23208996/social",
+      "publishedAt": "2026-12-01T13:58:19Z",
+      "content": "Iren stock is offering an attractive entry point after tumbling 78%, according to a Wall Street firm."
+    },
+    {
+      "source": {
+        "id": "usa-today",
+        "name": "USA Today"
+      },
+      "author": "Amaris Encinas",
+      "title": "Tiffany Trump's Thanksgiving photos feature unexpected dinner guest - USA Today",
+      "description": "Guess who joined President Donald Trump and his family for Thanksgiving? A familiar face graced the Trump family's bash at Mar-a-Lago.",
+      "url": "https://www.usatoday.com/story/news/politics/2026/11/30/trump-elon-musk-thanksgiving-mar-a-lago-photos/93019158007/",
+      "urlToImage": "https://www.usatoday.com/gcdn/authoring/authoring-images/2026/11/30/USAT/93024748007-getty-images-1228203039.jpg?crop=1023,576,x0,y41&width=1023&height=576&format=pjpg&auto=webp",
+      "publishedAt": "2026-12-01T13:34:00Z",
+      "content": "A familiar face has returned to the Trump fold.\r\nDays after Tesla CEO and SpaceX founder Elon Musk publicly distanced himself from the \"Make America Great Again\" political slogan and movement, the te… [+2095 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Investor's Business Daily"
+      },
+      "author": null,
+      "title": "Bloom Energy Rockets On Huge SpaceX AI Data Center Order - Investor's Business Daily",
+      "description": "The S&P 500's top performer Monday is still racing higher early Tuesday.",
+      "url": "https://www.investors.com/news/bloom-energy-stock-rockets-spacex-ai-data-center-order-sp-500/",
+      "urlToImage": "https://www.investors.com/wp-content/uploads/2025/08/SNAPSHOT_datacenter_082225_shutter.jpg",
+      "publishedAt": "2026-12-01T13:24:00Z",
+      "content": "Information in Investors Business Daily is for informational and educational purposes only and should not be construed as an offer, recommendation, solicitation, or rating to buy or sell securities. … [+1064 chars]"
     }
   ],
   "bbc": [
     {
       "source": "BBC",
-      "title": "Los Angeles braces for 'life-threatening' storms and flash floods",
-      "description": "Los Angeles is bracing for a powerful winter storm just days after California was rocked by a powerful earthquake and record-high tidal waves.",
-      "url": "https://www.bbc.co.uk/news/articles/cvze760e47ddo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Tue, 01 Dec 2026 02:05:08 GMT"
+      "title": "Rubio warns Ukraine war risks spreading into other countries",
+      "description": "The US Secretary of State was speaking at a Nato summit in Brussels, as concern mounts among allies that hostile actions could be spreading on Nato territory.",
+      "url": "https://www.bbc.co.uk/news/articles/cqe85n2mmkg3o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Wed, 02 Dec 2026 15:39:51 GMT"
     },
     {
       "source": "BBC",
-      "title": "Nvidia's Huang faces national security questions from Congress over alleged China spy",
-      "description": "The Nvidia CEO's questioning could become a politically tricky subject for Donald Trump.",
-      "url": "https://www.bbc.co.uk/news/articles/cv5y1l4k1gwdo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Tue, 01 Dec 2026 07:59:30 GMT"
+      "title": "Asbestos in the air: Russian strikes spark fears of hidden health crisis in Ukraine",
+      "description": "The UN estimates that some 70% of Ukraine's roofs contain asbestos, a deadly carcinogenic material.",
+      "url": "https://www.bbc.co.uk/news/articles/cmedqgwegjzqo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Wed, 02 Dec 2026 00:23:36 GMT"
     },
     {
       "source": "BBC",
-      "title": "US judge pauses planned firing squad execution of Fort Hood attacker",
-      "description": "Nidal Hasan was scheduled to be executed 3 December for the 2009 attack, during which he shot and killed 13 unarmed soldiers and injured dozens of others.",
-      "url": "https://www.bbc.co.uk/news/articles/cw30gv1myq3vo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Tue, 01 Dec 2026 00:21:48 GMT"
+      "title": "South Africa police investigate funeral parlour fraud after 122 bodies found in Cape Town",
+      "description": "Investigators believe some of the bodies had been cremated two years ago, but were subsequently discovered at the facility.",
+      "url": "https://www.bbc.co.uk/news/articles/ck7v2mqd93mgo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Wed, 02 Dec 2026 14:53:53 GMT"
     },
     {
       "source": "BBC",
-      "title": "Estonia's border shutdown with Russia poses dilemma for families",
-      "description": "Estonia has shut its road and pedestrian border crossings with Russia for at least six months over national security concerns.",
-      "url": "https://www.bbc.co.uk/news/articles/ck0531v1551yo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Mon, 30 Nov 2026 22:03:24 GMT"
+      "title": "US considering new Arctic strategy that would push allies to ramp up security spending",
+      "description": "It would pressure Canada, the UK and others to increase spending in the region, according to a draft of the plan obtained by the BBC.",
+      "url": "https://www.bbc.co.uk/news/articles/c6y80j3yexgyo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Wed, 02 Dec 2026 10:18:44 GMT"
     },
     {
       "source": "BBC",
-      "title": "Pakistan asks Netflix to block Indian content in tit-for-tat move",
-      "description": "The move comes days after a controversy in India over Netflix's first Pakistani original series Jo Bachay Hain Sang Samait Lo.",
-      "url": "https://www.bbc.co.uk/news/articles/c9n70e4g3r7yo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Tue, 01 Dec 2026 07:33:52 GMT"
+      "title": "Obama and Clinton lead tributes after billionaire investor Warren Buffett dies aged 96",
+      "description": "Buffett was the world's seventh-richest man, according to Forbes – and was well known for promising to give most of it away.",
+      "url": "https://www.bbc.co.uk/news/articles/cm1dvznyq7eko?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Wed, 02 Dec 2026 09:37:40 GMT"
     },
     {
       "source": "BBC",
-      "title": "New Israeli government is opportunity for reset, Unrwa chief tells BBC",
-      "description": "Christian Saunders also says that a pilot project to allow a so-called International Stabilisation Force into Gaza could work if done properly.",
-      "url": "https://www.bbc.co.uk/news/articles/cm2l5pxvw0xlo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Mon, 30 Nov 2026 18:41:40 GMT"
+      "title": "North Korea and China pledged closer ties in Kim's first state visit",
+      "description": "Trump is known to covet a meeting with Kim Jong Un, who has so far rebuffed the US president's overtures.",
+      "url": "https://www.bbc.co.uk/news/articles/c6j9myvpx1xvo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Wed, 02 Dec 2026 05:04:02 GMT"
     },
     {
       "source": "BBC",
-      "title": "Rihanna speaks about 'terrifying' drive-by shooting at her home for first time",
-      "description": "A 36-year-old woman has been charged with attempted murder for the shooting in March.",
-      "url": "https://www.bbc.co.uk/news/articles/cr0jxd6w5zevo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Mon, 30 Nov 2026 20:25:07 GMT"
+      "title": "EU force boards suspected Russian 'shadow fleet' ship in Arabian Sea",
+      "description": "Analysis of shipping data by BBC Verify shows the tanker also has longstanding links with Iran.",
+      "url": "https://www.bbc.co.uk/news/articles/ckvg2j1ze5xzo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Wed, 02 Dec 2026 13:50:57 GMT"
     },
     {
       "source": "BBC",
-      "title": "Eight people arrested in Australia for allegedly assisting fugitive who gunned down police",
-      "description": "Eight people have been arrested across three Australian states for helping fugitive murderer Dezi Freeman.",
-      "url": "https://www.bbc.co.uk/news/articles/cqx2el4knly2o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Tue, 01 Dec 2026 06:41:45 GMT"
+      "title": "Paraguay's ex-first lady arrested in wake of bank collapse",
+      "description": "Leticia Ocampos, wife of jailed former President Santiago Peña, is suspected of money laundering, which she denies.",
+      "url": "https://www.bbc.co.uk/news/articles/c62058qv7nx9o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Wed, 02 Dec 2026 15:24:09 GMT"
     },
     {
       "source": "BBC",
-      "title": "Nvidia's Huang faces national security questions from Congress over alleged China spy",
-      "description": "The Nvidia CEO's questioning could become a politically tricky subject for Donald Trump.",
-      "url": "https://www.bbc.co.uk/news/articles/cv5y1l4k1gwdo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Tue, 01 Dec 2026 07:59:30 GMT"
+      "title": "Decision on Rosebank oil field likely to be pushed into next year, MPs believe",
+      "description": "The debate over whether to approve the oil field is proving to be highly divisive among Labour MPs.",
+      "url": "https://www.bbc.co.uk/news/articles/ck7823xn27q9o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Wed, 02 Dec 2026 14:50:22 GMT"
     },
     {
       "source": "BBC",
-      "title": "How gaming chip maker Nvidia became an AI giant worth trillions – in charts",
-      "description": "In just a few years, the chipmaker has grown to become one of the world's most important technology companies. The BBC breaks down its spectacular rise.",
-      "url": "https://www.bbc.co.uk/news/articles/cmlywr43871do?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Tue, 01 Dec 2026 00:04:39 GMT"
+      "title": "Open second bank account in case of cyber shutdown, Britons told",
+      "description": "The AI minister tells the BBC people should consider having two bank accounts as a precaution.",
+      "url": "https://www.bbc.co.uk/news/articles/c9j3k88vmek7o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Wed, 02 Dec 2026 14:48:03 GMT"
     },
     {
       "source": "BBC",
-      "title": "Thames Water's lenders submit last ditch rescue plan",
-      "description": "The lenders offer to write off 40% of Thames Water's £17bn debt, inject new funds and set aside £1.5bn to pay for future fines.",
-      "url": "https://www.bbc.co.uk/news/articles/cqy4jpx8l1g3o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Tue, 01 Dec 2026 08:31:24 GMT"
+      "title": "Where will Warren Buffett's billions go?",
+      "description": "Widely regarded as the world's most successful investor, Buffett pledged to donate more than 99% of his wealth to philanthropy.",
+      "url": "https://www.bbc.co.uk/news/articles/c6vg2r1k37k4o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Wed, 02 Dec 2026 13:11:25 GMT"
     },
     {
       "source": "BBC",
-      "title": "Post Office Horizon scandal investigation focused on 15 suspects, police say",
-      "description": "More than 900 sub-postmasters were wrongly prosecuted due to incorrect information provided by the Horizon computer system.",
-      "url": "https://www.bbc.co.uk/news/articles/cw9876v28l8no?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Tue, 01 Dec 2026 07:19:57 GMT"
+      "title": "Obama and Clinton lead tributes after billionaire investor Warren Buffett dies aged 96",
+      "description": "Buffett was the world's seventh-richest man, according to Forbes – and was well known for promising to give most of it away.",
+      "url": "https://www.bbc.co.uk/news/articles/cm1dvznyq7eko?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Wed, 02 Dec 2026 09:37:40 GMT"
     },
     {
       "source": "BBC",
-      "title": "US issues rare warning over risks of doing business in China",
-      "description": "The move comes despite Donald Trump touting his strong ties with his Chinese counterpart Xi Jinping.",
-      "url": "https://www.bbc.co.uk/news/articles/cm8x012rged9o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Tue, 01 Dec 2026 01:55:03 GMT"
+      "title": "Warren Buffett: 'The world's greatest investor' who pledged to give his fortune away",
+      "description": "The US philanthropist nicknamed the \"Sage of Omaha\" urged fellow billionaires to donate large parts of their wealth.",
+      "url": "https://www.bbc.co.uk/news/articles/cjqqwk5j03ko?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Wed, 02 Dec 2026 00:09:36 GMT"
     },
     {
       "source": "BBC",
-      "title": "Below-inflation public sector pay would be a 'disgrace', union says",
-      "description": "The Treasury has warned government departments against offering more than they can afford next year.",
-      "url": "https://www.bbc.co.uk/news/articles/cw8083nzje0jo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Tue, 01 Dec 2026 04:33:47 GMT"
+      "title": "Could hackers take control of your car?",
+      "description": "Automotive security experts warn that cars are increasingly likely to be attacked by hackers.",
+      "url": "https://www.bbc.co.uk/news/articles/cm98x37pn9z2o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Wed, 02 Dec 2026 00:49:42 GMT"
     },
     {
       "source": "BBC",
-      "title": "Three questions facing Nvidia's Jensen Huang as he appears before Congress",
-      "description": "The reinstated boss of the AI chipmaking company will be grilled by US lawmakers behind closed doors.",
-      "url": "https://www.bbc.co.uk/news/articles/c6174w90yr4eo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Mon, 30 Nov 2026 10:17:10 GMT"
+      "title": "Inside billionaire Buffett's frugal lifestyle - from McDonald's breakfasts to modest cars",
+      "description": "Buffett's plainspoken approach to life and business set him apart from his peers - both in the world of finance and among the super-rich.",
+      "url": "https://www.bbc.co.uk/news/articles/c5y4jxy0lj0jo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Wed, 02 Dec 2026 15:15:51 GMT"
     },
     {
       "source": "BBC",
-      "title": "Should I fix my energy bill? Four things to consider as prices soar",
-      "description": "Household energy bills are about to increase but there are ways to keep a lid on your expenditure.",
-      "url": "https://www.bbc.co.uk/news/articles/crm4rygl4m3o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Mon, 30 Nov 2026 10:13:20 GMT"
+      "title": "Republicans say Huang was evasive in testimony and had 'wilful blindness' in China spy scandal",
+      "description": "The Nvidia CEO was questioned by lawmakers for about 12 hours and is meeting with the House Intelligence panel on Wednesday.",
+      "url": "https://www.bbc.co.uk/news/articles/ckjrej1x8zdno?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Wed, 02 Dec 2026 15:50:37 GMT"
     }
   ],
   "reuters": [],
   "trends": {
-    "finance_keywords": {
-      "AI stocks": 1,
-      "GLP-1": 3,
-      "Iran oil": 1,
-      "Federal Reserve": 1,
-      "Bitcoin": 88
-    },
+    "finance_keywords": {},
     "trending_searches": []
   },
   "market": {
     "NASDAQ": {
-      "price": 24479.21,
-      "change_pct": 3.79,
+      "price": 24611.7,
+      "change_pct": 0.54,
       "symbol": "^IXIC"
     },
     "S&P 500": {
-      "price": 7344.73,
-      "change_pct": 2.25,
+      "price": 7395.55,
+      "change_pct": 0.69,
       "symbol": "^GSPC"
     },
     "道瓊斯": {
-      "price": 50823.73,
-      "change_pct": 1.28,
+      "price": 51233.0,
+      "change_pct": 0.81,
       "symbol": "^DJI"
     },
     "黃金": {
-      "price": 3677.0,
-      "change_pct": 0.31,
+      "price": 3674.2,
+      "change_pct": 1.28,
       "symbol": "GC=F"
     },
     "WTI 原油": {
-      "price": 83.39,
-      "change_pct": 1.2,
+      "price": 87.58,
+      "change_pct": 1.35,
       "symbol": "CL=F"
     },
     "比特幣": {
-      "price": 60859.72,
-      "change_pct": 2.22,
+      "price": 59495.49,
+      "change_pct": -0.21,
       "symbol": "BTC-USD"
     },
     "英鎊/美元": {
-      "price": 1.31,
-      "change_pct": -0.16,
+      "price": 1.3,
+      "change_pct": -0.12,
       "symbol": "GBPUSD=X"
     },
     "美元/人民幣": {
-      "price": 6.66,
-      "change_pct": -0.11,
+      "price": 6.65,
+      "change_pct": -0.22,
       "symbol": "CNY=X"
     }
   }
