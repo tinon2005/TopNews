@@ -1,238 +1,238 @@
 {
-  "date": "2026年12月04日",
-  "date_iso": "2026-12-04",
-  "generated_at": "2026-12-04T04:23:48.143682+08:00",
+  "date": "2026年12月05日",
+  "date_iso": "2026-12-05",
+  "generated_at": "2026-12-05T10:13:19.849228+08:00",
   "newsapi": [
     {
       "source": {
-        "id": null,
-        "name": "Yahoo Entertainment"
+        "id": "associated-press",
+        "name": "Associated Press"
       },
-      "author": "Grace O'Donnell",
-      "title": "Stock market today: Dow, S&P 500 rise as investors mourn Warren Buffett, AI rally stalls - Yahoo Finance",
-      "description": "Investors reflected on the life and legacy of Berkshire Hathaway (BRK-B, BRK-A) frontman Warren Buffett, who died on Tuesday at age 96, as well as market con...",
-      "url": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-rise-nasdaq-falls-as-nvidia-shares-sink-185835779.html",
-      "urlToImage": "https://s.yimg.com/lo/mysterio/api/22e929eac7dc55c51ed08ad86d1e33c257c16f6c1702616e11988b8089571c86/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-12%2Fa4c0b408-f19f-42a3-b4c0-3be79c6cf300",
-      "publishedAt": "2026-12-02T18:15:13Z",
-      "content": "America's biggest business leaders paid tribute to Warren Buffett, the legendary investor who died on Tuesday at age 96, citing his integrity, acuity, kindness, and enduring belief in the American sp… [+1603 chars]"
-    },
-    {
-      "source": {
-        "id": "google-news",
-        "name": "Google News"
-      },
-      "author": "MS NOW",
-      "title": "Trump and Jensen Huang considering joint appearance following week of congressional scrutiny - MS NOW",
-      "description": null,
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5sdmxLNkVPdkNRMFF4dGtvQmc1Vm1YbWJFSDRhb3hLa3JhZ1FncnQzSEdyUXVDbWNjQUV3SmFPVFk4N3RZMGNRRUtWSTJBMmJWd3p1M19jQ3RmbU1CTjFxSkZsOUJpdTdzY2NJNlNwYmhpeDlvcVJPdDdfUUlaQQ?oc=5",
-      "urlToImage": null,
-      "publishedAt": "2026-12-02T17:49:17Z",
-      "content": null
-    },
-    {
-      "source": {
-        "id": "bloomberg",
-        "name": "Bloomberg"
-      },
-      "author": "Rita Nazareth",
-      "title": "US Stocks Mixed as Chipmakers Halt Blistering Run: Markets Wrap - Bloomberg.com",
-      "description": "Wall Street traders drove a rotation out of chipmakers and into a broader category of stocks on bets that a strong economy will keep powering corporate earnings.",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-01/stock-market-today-dow-s-p-live-updates",
-      "urlToImage": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/i7mjeEMJbxAc/v0/1200x800.jpg",
-      "publishedAt": "2026-12-02T17:47:31Z",
-      "content": "Wall Street traders drove a rotation out of chipmakers and into a broader category of stocks on bets that a strong economy will keep powering corporate earnings.\r\nArtificial-intelligence winners halt… [+192 chars]"
-    },
-    {
-      "source": {
-        "id": "nbc-news",
-        "name": "NBC News"
-      },
-      "author": "Brian Cheung, Steve Kopack",
-      "title": "Justice Dept. served Nvidia subpoenas related to Megaspeed, formerly run by Alice Huang - NBC News",
-      "description": "The Justice Department has served Nvidia with subpoenas during the last two to three weeks as part of a probe into potential violations of U.S. export controls.",
-      "url": "https://www.nbcnews.com/business/corporations/justice-huang-nvidia-subpoenas-megaspeed-rcna612280",
-      "urlToImage": "https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1200-630,f_auto,q_auto:best/rockcms/2026-11/261124-nvidia-rs-bc5b3d.jpg",
-      "publishedAt": "2026-12-02T16:37:00Z",
-      "content": "The Justice Department has served Nvidia with subpoenas during the last two to three weeks as part of a probe into potential violations of U.S. export controls, a person familiar with the matter told… [+3990 chars]"
+      "author": "Lisa Mascaro, Christopher Rugaber",
+      "title": "Takeaways from a combative Senate hearing for Nvidia CEO Jensen Huang - AP News",
+      "description": "Jensen Huang, one of the world’s richest men and CEO of one of the world’s most valuable companies, has faced over three hours of brutal questioning by Democratic and Republican senators. It was a remarkable grilling of a man whose advanced chips are at the c…",
+      "url": "https://apnews.com/article/nvidia-huang-senate-hearing-12fa076ae441296b2a8f456869eb0a30",
+      "urlToImage": "https://dims.apnews.com/dims4/default/9ebd29f/2147483647/strip/true/crop/4896x3262+0+0/resize/1200x800!/quality/90/?url=https%3A%2F%2Fassets.apnews.com%2F6f%2Fc6%2F0202d791a27025d3bf9196feeaf4%2F65069b54acd64ecd9fe46086e3bade2e",
+      "publishedAt": "2026-12-03T23:23:00Z",
+      "content": "WASHINGTON (AP) Jensen Huang, one of the worlds richest men and CEO of one of the worlds most valuable companies, endured more than three hours of hostile questioning Thursday by Democratic and Repub… [+7215 chars]"
     },
     {
       "source": {
         "id": null,
-        "name": "Abcnews.com"
+        "name": "TheStreet"
       },
-      "author": "ABC News - Breaking News, Latest News and Videos",
-      "title": "Illinois bank teller tells alleged serial robber 'not today;' wife identifies suspect to investigators: FBI - ABC News - Breaking News, Latest News and Videos",
+      "author": "TheStreet",
+      "title": "Jim Cramer sends strong signal to Anthropic stock investors - TheStreet",
       "description": null,
-      "url": "https://abcnews.com/US/illinois-bank-teller-tells-alleged-serial-robber-today/story?id\\\\u003d138602525",
+      "url": "https://www.thestreet.com/investing/stocks/jim-cramer-says-anthropic-ant-is-bellwether-stock-investors",
       "urlToImage": null,
-      "publishedAt": "2026-12-02T16:19:37Z",
+      "publishedAt": "2026-12-03T22:21:31Z",
       "content": null
+    },
+    {
+      "source": {
+        "id": "techcrunch",
+        "name": "TechCrunch"
+      },
+      "author": "Tim De Chant",
+      "title": "Tesla and SpaceX aren’t merging yet. ‘We cannot guarantee that we will.’ - TechCrunch",
+      "description": "Tesla and SpaceX aren't close to reaching a deal to merge, Tesla board chair Robin Denholm said.",
+      "url": "https://techcrunch.com/2026/12/03/tesla-and-spacex-arent-merging-yet-we-cannot-guarantee-that-we-will/",
+      "urlToImage": "https://techcrunch.com/wp-content/uploads/2026/12/elon-musk-tesla-shareholder-meeting-2026.jpg?resize=1200,628",
+      "publishedAt": "2026-12-03T21:58:21Z",
+      "content": "At Tesla’s shareholder meeting on Thursday at its Gigafactory outside Austin, Texas, board chair Robyn Denholm said the automaker isn’t merging with SpaceX just yet.\r\n“While we are making progress, w… [+2233 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "CoinDesk"
+      },
+      "author": "Stephen Alpher",
+      "title": "Bitcoin Core developers promise quantum fix proposals by end of January 2027 - CoinDesk",
+      "description": "\"We are making the availability of post-quantum signatures in Bitcoin our top priority,\" said a group of Bitcoin Core developers.",
+      "url": "https://www.coindesk.com/markets/2026/12/03/bitcoin-core-developers-promise-quantum-fix-proposals-by-end-january-2027",
+      "urlToImage": "https://cdn.sanity.io/images/s3y3vcno/production/f73895cc36cbca99e291573a884486974fbacff0-2280x1284.png?auto=format&fit=crop&crop=focalpoint&w=1200&h=675&q=75",
+      "publishedAt": "2026-12-03T21:53:19Z",
+      "content": "Following Thursdays quantum panic in Bitcoin, a group of Bitcoin Core developers promised to make post-quantum signatures their top priority.\r\nWork on this has been going on for some time: there are … [+1011 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "CNBC"
+      },
+      "author": "Jeff Cox",
+      "title": "The big November jobs report will be released Friday. Here's what to expect - CNBC",
+      "description": "Nonfarm payrolls likely expanded by 86,000 during the month, following the October surge of 165,000.",
+      "url": "https://www.cnbc.com/2026/12/03/jobs-report-november-2026-expectation.html",
+      "urlToImage": "https://image.cnbcfm.com/api/v1/image/108561027-1796071026298-gettyimages-2307115851-CYBER_MONDAY_2026.jpeg?v=1796071069&w=1920&h=1080",
+      "publishedAt": "2026-12-03T21:28:10Z",
+      "content": "A steady-as-she-goes labor market is expected to show much of the same for November, though the details beneath the surface of Friday's jobs report could tell a more important story.\r\nNonfarm payroll… [+3190 chars]"
     }
   ],
   "bbc": [
     {
       "source": "BBC",
-      "title": "Tech companies issue urgent call for advanced security over AI threat",
-      "description": "Major tech firms are calling for encryption upgrades after a warning from US security agency the NSA.",
-      "url": "https://www.bbc.co.uk/news/articles/cm9w9xrkqk5no?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Thu, 03 Dec 2026 14:55:41 GMT"
+      "title": "Five killed in explosion at Russian nuclear centre, officials say",
+      "description": "Emergency officials say there is \"no threat\" after the incident at the nuclear weapons development and research facility.",
+      "url": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Fri, 04 Dec 2026 18:19:52 GMT"
     },
     {
       "source": "BBC",
-      "title": "Naval chief was killed during Saudi exercise, Syria says, as Houthis claim attack",
-      "description": "Syrian officials tell Reuters news agency they were killed in a strike by Yemen's Houthis, who say they attacked two Saudi bases.",
-      "url": "https://www.bbc.co.uk/news/articles/cmwy8161dg59o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Thu, 03 Dec 2026 19:10:57 GMT"
+      "title": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
+      "description": "The US president called chips \"the most powerful weapon in the world\" and said Huang must be protected.",
+      "url": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Fri, 04 Dec 2026 21:13:36 GMT"
     },
     {
       "source": "BBC",
-      "title": "Ethiopia backs plans for Prime Minister Abiy to become president",
-      "description": "Under the changes, he would be sworn in next April for a six-year term and could stand for re-election once.",
-      "url": "https://www.bbc.co.uk/news/articles/cwkgrj32pmm1o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Thu, 03 Dec 2026 18:50:25 GMT"
+      "title": "Ex-Trump adviser John Bolton jailed for mishandling classified material",
+      "description": "Trump's former national security adviser is sentenced to six months for sharing diary entries covering high-level briefings and meetings with his family.",
+      "url": "https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Fri, 04 Dec 2026 22:26:29 GMT"
     },
     {
       "source": "BBC",
-      "title": "China seeks to regulate relationships between humans and robots",
-      "description": "The proposed rules aim to stop people falling in love with robots and curb \"excessive emotional companionship\".",
-      "url": "https://www.bbc.co.uk/news/articles/ckpdwyxg0nn7o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Thu, 03 Dec 2026 18:53:03 GMT"
+      "title": "She spent millions on her ex-husband and his family - then they brutally killed her",
+      "description": "The murder of Abby Choi is one of the most notorious murder cases to ever shake Hong Kong.",
+      "url": "https://www.bbc.co.uk/news/articles/cw987pe0mj3go?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Fri, 04 Dec 2026 19:02:19 GMT"
     },
     {
       "source": "BBC",
-      "title": "Russia strikes shopping centre as wave of deadly attacks causes chaos in Kyiv",
-      "description": "The volume of drones and missiles has overwhelmed air defences and caused bloodshed in Kyiv.",
-      "url": "https://www.bbc.co.uk/news/articles/ck879rx3ywxxo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Thu, 03 Dec 2026 20:08:37 GMT"
+      "title": "Russia's claims of Burnham-Macron call 'a new low', say UK and France",
+      "description": "The two governments condemn Moscow's claims of a leaked call between their leaders and the summoning of their ambassadors.",
+      "url": "https://www.bbc.co.uk/news/articles/ck987p066nllo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Fri, 04 Dec 2026 18:34:47 GMT"
     },
     {
       "source": "BBC",
-      "title": "'Seven of my relatives secretly left on a boat from Senegal for Europe, they all died'",
-      "description": "A record 15,754 migrants reached Spain's Canary Islands by boat from West Africa in November, according to Spain's interior ministry.",
-      "url": "https://www.bbc.co.uk/news/articles/c63egdj4p3wqo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Thu, 03 Dec 2026 16:46:35 GMT"
+      "title": "Nvidia shares tumble and US markets slide on ongoing AI concerns",
+      "description": "Several key issues in the tech and AI were weighing on investors, driving down key AI shares and broader US markets.",
+      "url": "https://www.bbc.co.uk/news/articles/cqgm340l8x41o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Fri, 04 Dec 2026 21:14:42 GMT"
     },
     {
       "source": "BBC",
-      "title": "Race to form new Israeli governing coalition hit by ultimatum",
-      "description": "Naftali Bennett says he will not join a government that relies on an Arab party's support and set tough conditions for ultra-Orthodox Jewish parties to join.",
-      "url": "https://www.bbc.co.uk/news/articles/cxr5g723j55ro?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Thu, 03 Dec 2026 13:51:18 GMT"
+      "title": "Botswana Star diamond set for world tour before it is cut up and auctioned",
+      "description": "The 1,098-carat diamond was formed more than 100 miles beneath the Earth's surface and is one of the world's largest.",
+      "url": "https://www.bbc.co.uk/news/articles/c6j4rlg0ln0jo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Fri, 04 Dec 2026 14:55:25 GMT"
     },
     {
       "source": "BBC",
-      "title": "Record-breaking El Niño pushes global temperatures to new heights",
-      "description": "This year's El Niño is the strongest since records began in 1950, the UN's weather and climate agency says.",
-      "url": "https://www.bbc.co.uk/news/articles/cklyexwdev96o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Thu, 03 Dec 2026 09:49:12 GMT"
+      "title": "Cuba condemns plane dropping leaflets for 'violation' of its airspace",
+      "description": "President Miguel Diaz Canel said the incident in Cuba's capital Havana was \"a clear counterrevolutionary provocation\".",
+      "url": "https://www.bbc.co.uk/news/articles/cm894q94xy08o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Fri, 04 Dec 2026 20:54:46 GMT"
     },
     {
       "source": "BBC",
-      "title": "Electricity grid operator boss resigns as government backs fresh leadership",
-      "description": "The government says it supports the decision by Neso's board that fresh leadership was needed",
-      "url": "https://www.bbc.co.uk/news/articles/cr20vzlgq2z5o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Thu, 03 Dec 2026 17:49:22 GMT"
+      "title": "Nvidia shares tumble and US markets slide on ongoing AI concerns",
+      "description": "Several key issues in the tech and AI were weighing on investors, driving down key AI shares and broader US markets.",
+      "url": "https://www.bbc.co.uk/news/articles/cqgm340l8x41o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Fri, 04 Dec 2026 21:14:42 GMT"
     },
     {
       "source": "BBC",
-      "title": "Petrol prices fall 16p in November in biggest monthly drop on record",
-      "description": "Despite the reduction, petrol and diesel prices remain much more expensive than before the US-Israel conflict with Iran.",
-      "url": "https://www.bbc.co.uk/news/articles/c6jrejp0x2pyo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Thu, 03 Dec 2026 07:12:58 GMT"
+      "title": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
+      "description": "The US president called chips \"the most powerful weapon in the world\" and said Huang must be protected.",
+      "url": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Fri, 04 Dec 2026 21:13:36 GMT"
     },
     {
       "source": "BBC",
-      "title": "Tech companies issue urgent call for advanced security over AI threat",
-      "description": "Major tech firms are calling for encryption upgrades after a warning from US security agency the NSA.",
-      "url": "https://www.bbc.co.uk/news/articles/cm9w9xrkqk5no?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Thu, 03 Dec 2026 14:55:41 GMT"
+      "title": "Surprise 6,000 fall in US jobs in November ahead of Fed rate decision",
+      "description": "Economists had expected the economy to add 90,000 in the month.",
+      "url": "https://www.bbc.co.uk/news/articles/c5y4jgzp8n3mo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Fri, 04 Dec 2026 14:59:42 GMT"
     },
     {
       "source": "BBC",
-      "title": "Suspected China spy Alice Huang asked Jensen Huang for Nvidia job, says lawmaker",
-      "description": "The revelation came from Democratic congressman Gregory Meeks ahead of more testimony on Thursday by Jensen Huang.",
-      "url": "https://www.bbc.co.uk/news/articles/ckqx5ywn9r5lo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Thu, 03 Dec 2026 10:18:30 GMT"
+      "title": "Wall Street to launch all-night share trading",
+      "description": "Round the clock trading will kick off this Sunday for five US stock exchanges, including the tech-heavy Nasdaq.",
+      "url": "https://www.bbc.co.uk/news/articles/c94gnlype6g8o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Fri, 04 Dec 2026 13:26:00 GMT"
     },
     {
       "source": "BBC",
-      "title": "'It used to be against my morals': The young defence entrepreneurs",
-      "description": "The war in Ukraine has sparked a global growth in young people forming defence sector start-ups.",
-      "url": "https://www.bbc.co.uk/news/articles/c6wy070x0j8do?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Thu, 03 Dec 2026 00:08:05 GMT"
+      "title": "OECD upgrades UK growth outlook but  says inflation risks remain",
+      "description": "The research organisation says higher energy costs and weather volatility could undermine growth next year.",
+      "url": "https://www.bbc.co.uk/news/articles/ckj05n9p4v3mo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Fri, 04 Dec 2026 12:17:21 GMT"
     },
     {
       "source": "BBC",
-      "title": "China seeks to regulate relationships between humans and robots",
-      "description": "The proposed rules aim to stop people falling in love with robots and curb \"excessive emotional companionship\".",
-      "url": "https://www.bbc.co.uk/news/articles/ckpdwyxg0nn7o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Thu, 03 Dec 2026 18:53:03 GMT"
+      "title": "Why people see totally different social media comments",
+      "description": "Why do Facebook and Instagram show different comments to different people and does it matter?",
+      "url": "https://www.bbc.co.uk/news/articles/cwn70dlxn31vo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Fri, 04 Dec 2026 00:14:54 GMT"
     },
     {
       "source": "BBC",
-      "title": "Made in Chelsea's Jamie Laing: It took me a long time to gain credibility",
-      "description": "The Candy Kittens founder on the cost of taking shortcuts, and building a personal brand.",
-      "url": "https://www.bbc.co.uk/news/articles/crlyex48927go?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Thu, 03 Dec 2026 00:01:33 GMT"
+      "title": "State pension and child maintenance sites back online after cyber-attack",
+      "description": "Millions were affected by services being pulled offline, with officials slowly restoring systems.",
+      "url": "https://www.bbc.co.uk/news/articles/c64gnrgdxex7o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Fri, 04 Dec 2026 19:29:18 GMT"
     },
     {
       "source": "BBC",
-      "title": "Huang's Nvidia comeback sends troubling message to women, tech leaders say",
-      "description": "The tech boss returned to lead Nvidia again on 23 November, after being forced to resign last month.",
-      "url": "https://www.bbc.co.uk/news/articles/cr62pdz2d67eo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Thu, 03 Dec 2026 00:31:07 GMT"
+      "title": "Chancellor confirms £1.2bn miners' pension cash move",
+      "description": "Michelle Welsh, Sherwood Forest MP, describes it as \"the last hurdle we needed to overcome\".",
+      "url": "https://www.bbc.co.uk/news/articles/cm4gnvnw4890o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Fri, 04 Dec 2026 20:51:29 GMT"
     }
   ],
   "reuters": [],
   "trends": {
     "finance_keywords": {
       "AI stocks": 0,
-      "GLP-1": 3,
+      "GLP-1": 2,
       "Iran oil": 0,
-      "Federal Reserve": 1,
-      "Bitcoin": 99
+      "Federal Reserve": 0,
+      "Bitcoin": 70
     },
     "trending_searches": []
   },
   "market": {
     "NASDAQ": {
-      "price": 24760.27,
-      "change_pct": -0.16,
+      "price": 24186.78,
+      "change_pct": -2.03,
       "symbol": "^IXIC"
     },
     "S&P 500": {
-      "price": 7401.98,
-      "change_pct": -0.03,
+      "price": 7297.07,
+      "change_pct": -1.41,
       "symbol": "^GSPC"
     },
     "道瓊斯": {
-      "price": 51118.15,
-      "change_pct": 0.36,
+      "price": 50760.79,
+      "change_pct": -0.97,
       "symbol": "^DJI"
     },
     "黃金": {
-      "price": 3779.9,
-      "change_pct": 2.73,
+      "price": 3820.1,
+      "change_pct": 1.3,
       "symbol": "GC=F"
     },
     "WTI 原油": {
-      "price": 84.36,
-      "change_pct": -3.02,
+      "price": 83.07,
+      "change_pct": -1.53,
       "symbol": "CL=F"
     },
     "比特幣": {
-      "price": 52372.06,
-      "change_pct": -11.03,
+      "price": 44604.46,
+      "change_pct": -1.79,
       "symbol": "BTC-USD"
     },
     "英鎊/美元": {
       "price": 1.3,
-      "change_pct": -0.34,
+      "change_pct": -0.22,
       "symbol": "GBPUSD=X"
     },
     "美元/人民幣": {
-      "price": 6.66,
-      "change_pct": -0.06,
+      "price": 6.67,
+      "change_pct": 0.14,
       "symbol": "CNY=X"
     }
   }
