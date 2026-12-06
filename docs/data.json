@@ -1,109 +1,117 @@
 {
-  "date": "2026年12月05日",
-  "date_iso": "2026-12-05",
-  "generated_at": "2026-12-05T10:13:19.849228+08:00",
+  "date": "2026年12月06日",
+  "date_iso": "2026-12-06",
+  "generated_at": "2026-12-06T09:26:06.196646+08:00",
   "newsapi": [
     {
       "source": {
-        "id": "associated-press",
-        "name": "Associated Press"
+        "id": "nbc-news",
+        "name": "NBC News"
       },
-      "author": "Lisa Mascaro, Christopher Rugaber",
-      "title": "Takeaways from a combative Senate hearing for Nvidia CEO Jensen Huang - AP News",
-      "description": "Jensen Huang, one of the world’s richest men and CEO of one of the world’s most valuable companies, has faced over three hours of brutal questioning by Democratic and Republican senators. It was a remarkable grilling of a man whose advanced chips are at the c…",
-      "url": "https://apnews.com/article/nvidia-huang-senate-hearing-12fa076ae441296b2a8f456869eb0a30",
-      "urlToImage": "https://dims.apnews.com/dims4/default/9ebd29f/2147483647/strip/true/crop/4896x3262+0+0/resize/1200x800!/quality/90/?url=https%3A%2F%2Fassets.apnews.com%2F6f%2Fc6%2F0202d791a27025d3bf9196feeaf4%2F65069b54acd64ecd9fe46086e3bade2e",
-      "publishedAt": "2026-12-03T23:23:00Z",
-      "content": "WASHINGTON (AP) Jensen Huang, one of the worlds richest men and CEO of one of the worlds most valuable companies, endured more than three hours of hostile questioning Thursday by Democratic and Repub… [+7215 chars]"
-    },
-    {
-      "source": {
-        "id": null,
-        "name": "TheStreet"
-      },
-      "author": "TheStreet",
-      "title": "Jim Cramer sends strong signal to Anthropic stock investors - TheStreet",
-      "description": null,
-      "url": "https://www.thestreet.com/investing/stocks/jim-cramer-says-anthropic-ant-is-bellwether-stock-investors",
-      "urlToImage": null,
-      "publishedAt": "2026-12-03T22:21:31Z",
-      "content": null
-    },
-    {
-      "source": {
-        "id": "techcrunch",
-        "name": "TechCrunch"
-      },
-      "author": "Tim De Chant",
-      "title": "Tesla and SpaceX aren’t merging yet. ‘We cannot guarantee that we will.’ - TechCrunch",
-      "description": "Tesla and SpaceX aren't close to reaching a deal to merge, Tesla board chair Robin Denholm said.",
-      "url": "https://techcrunch.com/2026/12/03/tesla-and-spacex-arent-merging-yet-we-cannot-guarantee-that-we-will/",
-      "urlToImage": "https://techcrunch.com/wp-content/uploads/2026/12/elon-musk-tesla-shareholder-meeting-2026.jpg?resize=1200,628",
-      "publishedAt": "2026-12-03T21:58:21Z",
-      "content": "At Tesla’s shareholder meeting on Thursday at its Gigafactory outside Austin, Texas, board chair Robyn Denholm said the automaker isn’t merging with SpaceX just yet.\r\n“While we are making progress, w… [+2233 chars]"
+      "author": "Steve Kopack",
+      "title": "Meeting Alice, deleted messages, a call from Vance: Highlights from Jensen Huang’s House testimony - NBC News",
+      "description": "The House Foreign Affairs Committee on Friday released the transcript of Nvidia CEO Jensen Huang’s closed-door testimony.",
+      "url": "https://www.nbcnews.com/business/corporations/house-releases-transcript-jensen-huangs-closed-door-testimony-nvidia-rcna612897",
+      "urlToImage": "https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1200-630,f_auto,q_auto:best/rockcms/2026-12/261201-Jensen-Huangew-422p-336b73.jpg",
+      "publishedAt": "2026-12-05T00:01:00Z",
+      "content": "The House Foreign Affairs Committee on Friday released the transcript of Nvidia CEO Jensen Huangs closed-door testimony.\r\nHuang, who spoke on Tuesday behind closed doors with leaders of the foreign a… [+6226 chars]"
     },
     {
       "source": {
         "id": null,
         "name": "CoinDesk"
       },
-      "author": "Stephen Alpher",
-      "title": "Bitcoin Core developers promise quantum fix proposals by end of January 2027 - CoinDesk",
-      "description": "\"We are making the availability of post-quantum signatures in Bitcoin our top priority,\" said a group of Bitcoin Core developers.",
-      "url": "https://www.coindesk.com/markets/2026/12/03/bitcoin-core-developers-promise-quantum-fix-proposals-by-end-january-2027",
-      "urlToImage": "https://cdn.sanity.io/images/s3y3vcno/production/f73895cc36cbca99e291573a884486974fbacff0-2280x1284.png?auto=format&fit=crop&crop=focalpoint&w=1200&h=675&q=75",
-      "publishedAt": "2026-12-03T21:53:19Z",
-      "content": "Following Thursdays quantum panic in Bitcoin, a group of Bitcoin Core developers promised to make post-quantum signatures their top priority.\r\nWork on this has been going on for some time: there are … [+1011 chars]"
+      "author": "Nikhilesh De",
+      "title": "Trump Media reportedly hit by margin call on bitcoin-backed $200 million loan - CoinDesk",
+      "description": "Trump Media borrowed $200 million from Blockchain.com earlier this week, but bitcoin's steep plunge since triggered a $25 million margin call on Friday evening, Reuters reported.",
+      "url": "https://www.coindesk.com/markets/2026/12/04/trump-media-hit-reportedly-hit-by-margin-call-on-bitcoin-backed-usd200-million-loan",
+      "urlToImage": "https://cdn.sanity.io/images/s3y3vcno/production/bdc3e99d8e18ce0244ef24e5c52d4f58eb05f3cc-5242x3496.jpg?auto=format&fit=crop&crop=focalpoint&w=1200&h=675&q=75",
+      "publishedAt": "2026-12-04T23:52:40Z",
+      "content": "Trump Media &amp; Technology Group (DJT), the parent company of the Truth Social social media platform, was hit with a margin call on a $200 million bitcoin-backed loan from Blockchain.com Friday eve… [+799 chars]"
     },
     {
       "source": {
-        "id": null,
-        "name": "CNBC"
+        "id": "nbc-news",
+        "name": "NBC News"
       },
-      "author": "Jeff Cox",
-      "title": "The big November jobs report will be released Friday. Here's what to expect - CNBC",
-      "description": "Nonfarm payrolls likely expanded by 86,000 during the month, following the October surge of 165,000.",
-      "url": "https://www.cnbc.com/2026/12/03/jobs-report-november-2026-expectation.html",
-      "urlToImage": "https://image.cnbcfm.com/api/v1/image/108561027-1796071026298-gettyimages-2307115851-CYBER_MONDAY_2026.jpeg?v=1796071069&w=1920&h=1080",
-      "publishedAt": "2026-12-03T21:28:10Z",
-      "content": "A steady-as-she-goes labor market is expected to show much of the same for November, though the details beneath the surface of Friday's jobs report could tell a more important story.\r\nNonfarm payroll… [+3190 chars]"
+      "author": "Kyla Guilfoil",
+      "title": "Jensen Huang lost his security clearance and is ‘unlikely’ to get it back, Trump official says - NBC News",
+      "description": "Energy Secretary Chris Wright said “no one’s made a request” to reinstate the NVIDIA CEO’s clearance, which gave him access to national security projects.",
+      "url": "https://www.nbcnews.com/politics/national-security/jensen-huang-lost-security-clearance-unlikely-get-back-chris-wright-rcna612905",
+      "urlToImage": "https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1200-630,f_auto,q_auto:best/rockcms/2026-12/261203-Jensen-Huang-ew-343p-6394ef.jpg",
+      "publishedAt": "2026-12-04T23:12:44Z",
+      "content": "Energy Secretary Chris Wright said Friday there are no plans to reinstate embattled Nvidia CEO Jensen Huangs security clearance to government labs that include sensitive nuclear information.\r\nIt was … [+2995 chars]"
+    },
+    {
+      "source": {
+        "id": "business-insider",
+        "name": "Business Insider"
+      },
+      "author": "Lloyd Lee",
+      "title": "Nvidia delays SEC filing after Jensen Huang probe uncovered reporting failures - Business Insider",
+      "description": "Nvidia said it was delaying a key quarterly filing after its probe into its CEO showed \"material weaknesses\" in its financial reporting safeguards.",
+      "url": "https://www.businessinsider.com/nvidia-jensen-huang-investigation-sec-filing-delays-material-weaknesses-2026-12#article",
+      "urlToImage": "https://i.insider.com/6b133c131565447b48ed19a5?width=1200&format=jpeg",
+      "publishedAt": "2026-12-04T22:50:00Z",
+      "content": "Nvidia said it was delaying a key quarterly filing after an investigation into CEO Jensen Huang's relationship with a former Megaspeed executive uncovered failures in how the company disclosed and es… [+2592 chars]"
     }
   ],
   "bbc": [
     {
       "source": "BBC",
-      "title": "Five killed in explosion at Russian nuclear centre, officials say",
-      "description": "Emergency officials say there is \"no threat\" after the incident at the nuclear weapons development and research facility.",
-      "url": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Fri, 04 Dec 2026 18:19:52 GMT"
+      "title": "US military executes Fort Hood attacker by firing squad",
+      "description": "The execution, the first carried out by the US military since 1961, had been the subject of a years-long legal battle.",
+      "url": "https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Sat, 05 Dec 2026 21:48:29 GMT"
     },
     {
       "source": "BBC",
-      "title": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
-      "description": "The US president called chips \"the most powerful weapon in the world\" and said Huang must be protected.",
-      "url": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Fri, 04 Dec 2026 21:13:36 GMT"
+      "title": "Three foreigners among eight killed in militant attack on Pakistan mine",
+      "description": "Dozens more were held hostage in the attack on the Reko Diq mining project in Balochistan.",
+      "url": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Sat, 05 Dec 2026 23:09:51 GMT"
     },
     {
       "source": "BBC",
-      "title": "Ex-Trump adviser John Bolton jailed for mishandling classified material",
-      "description": "Trump's former national security adviser is sentenced to six months for sharing diary entries covering high-level briefings and meetings with his family.",
-      "url": "https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Fri, 04 Dec 2026 22:26:29 GMT"
+      "title": "From 'Signalgate' to White House press secretary: Who is Trump's new spokesman Mike Waltz?",
+      "description": "Waltz is set to take over in January, after the role was left vacant following Katie Zacharia's five-day tenure in October.",
+      "url": "https://www.bbc.co.uk/news/articles/cwvg2vqem094o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Sat, 05 Dec 2026 10:04:08 GMT"
     },
     {
       "source": "BBC",
-      "title": "She spent millions on her ex-husband and his family - then they brutally killed her",
-      "description": "The murder of Abby Choi is one of the most notorious murder cases to ever shake Hong Kong.",
-      "url": "https://www.bbc.co.uk/news/articles/cw987pe0mj3go?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Fri, 04 Dec 2026 19:02:19 GMT"
+      "title": "Luigi Mangione's lawyers ask for 25-year maximum prison sentence",
+      "description": "Luigi Mangione, 28, pleaded guilty in August to federal charges for the 2024 murder of UnitedHealthcare CEO Brian Thompson.",
+      "url": "https://www.bbc.co.uk/news/articles/crgj3zn13qy1o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Sat, 05 Dec 2026 20:46:13 GMT"
     },
     {
       "source": "BBC",
-      "title": "Russia's claims of Burnham-Macron call 'a new low', say UK and France",
-      "description": "The two governments condemn Moscow's claims of a leaked call between their leaders and the summoning of their ambassadors.",
-      "url": "https://www.bbc.co.uk/news/articles/ck987p066nllo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Fri, 04 Dec 2026 18:34:47 GMT"
+      "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
+      "description": "Donald Trump says the pilot \"is in great shape\" and \"nobody knows exactly what happened to the plane\".",
+      "url": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Sat, 05 Dec 2026 19:04:15 GMT"
+    },
+    {
+      "source": "BBC",
+      "title": "Hezbollah says it is launching political movement to defend its existence",
+      "description": "It comes after days of protests by Hezbollah supporters, marking a significant escalation of political tensions in Lebanon.",
+      "url": "https://www.bbc.co.uk/news/articles/cklyezl0e366o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Sat, 05 Dec 2026 18:55:01 GMT"
+    },
+    {
+      "source": "BBC",
+      "title": "Trump renames California forest after film star John Wayne",
+      "description": "Trump's renaming of the San Bernardino National Forest comes after the actor's name was stripped from a nearby airport.",
+      "url": "https://www.bbc.co.uk/news/articles/c67423j09vwzo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Sat, 05 Dec 2026 16:59:38 GMT"
+    },
+    {
+      "source": "BBC",
+      "title": "Greece tax site temporarily taken offline over cyber-attack",
+      "description": "Greek authorities are investigating the extent and the origins of the hack, which targeted government systems.",
+      "url": "https://www.bbc.co.uk/news/articles/c615ex72kw9ko?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Sat, 05 Dec 2026 20:16:36 GMT"
     },
     {
       "source": "BBC",
@@ -114,31 +122,10 @@
     },
     {
       "source": "BBC",
-      "title": "Botswana Star diamond set for world tour before it is cut up and auctioned",
-      "description": "The 1,098-carat diamond was formed more than 100 miles beneath the Earth's surface and is one of the world's largest.",
-      "url": "https://www.bbc.co.uk/news/articles/c6j4rlg0ln0jo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Fri, 04 Dec 2026 14:55:25 GMT"
-    },
-    {
-      "source": "BBC",
-      "title": "Cuba condemns plane dropping leaflets for 'violation' of its airspace",
-      "description": "President Miguel Diaz Canel said the incident in Cuba's capital Havana was \"a clear counterrevolutionary provocation\".",
-      "url": "https://www.bbc.co.uk/news/articles/cm894q94xy08o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Fri, 04 Dec 2026 20:54:46 GMT"
-    },
-    {
-      "source": "BBC",
-      "title": "Nvidia shares tumble and US markets slide on ongoing AI concerns",
-      "description": "Several key issues in the tech and AI were weighing on investors, driving down key AI shares and broader US markets.",
-      "url": "https://www.bbc.co.uk/news/articles/cqgm340l8x41o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Fri, 04 Dec 2026 21:14:42 GMT"
-    },
-    {
-      "source": "BBC",
       "title": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
       "description": "The US president called chips \"the most powerful weapon in the world\" and said Huang must be protected.",
       "url": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Fri, 04 Dec 2026 21:13:36 GMT"
+      "publishedAt": "Sat, 05 Dec 2026 02:34:15 GMT"
     },
     {
       "source": "BBC",
@@ -187,10 +174,10 @@
   "trends": {
     "finance_keywords": {
       "AI stocks": 0,
-      "GLP-1": 2,
+      "GLP-1": 1,
       "Iran oil": 0,
       "Federal Reserve": 0,
-      "Bitcoin": 70
+      "Bitcoin": 42
     },
     "trending_searches": []
   },
@@ -211,18 +198,18 @@
       "symbol": "^DJI"
     },
     "黃金": {
-      "price": 3820.1,
-      "change_pct": 1.3,
+      "price": 3783.3,
+      "change_pct": 0.33,
       "symbol": "GC=F"
     },
     "WTI 原油": {
-      "price": 83.07,
-      "change_pct": -1.53,
+      "price": 83.15,
+      "change_pct": -1.43,
       "symbol": "CL=F"
     },
     "比特幣": {
-      "price": 44604.46,
-      "change_pct": -1.79,
+      "price": 43452.37,
+      "change_pct": 1.01,
       "symbol": "BTC-USD"
     },
     "英鎊/美元": {
@@ -231,8 +218,8 @@
       "symbol": "GBPUSD=X"
     },
     "美元/人民幣": {
-      "price": 6.67,
-      "change_pct": 0.14,
+      "price": 6.65,
+      "change_pct": -0.09,
       "symbol": "CNY=X"
     }
   }
