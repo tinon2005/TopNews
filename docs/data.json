@@ -1,75 +1,110 @@
 {
-  "date": "2026年12月08日",
-  "date_iso": "2026-12-08",
-  "generated_at": "2026-12-08T14:37:48.890636+08:00",
+  "date": "2026年12月09日",
+  "date_iso": "2026-12-09",
+  "generated_at": "2026-12-09T12:30:51.627778+08:00",
   "newsapi": [
+    {
+      "source": {
+        "id": "business-insider",
+        "name": "Business Insider"
+      },
+      "author": "Sarah E. Needleman",
+      "title": "He spent 4 decades climbing Accenture's career ladder. Then he got fired. - Business Insider",
+      "description": "Walsh spent 40 years at Accenture before being fired. The firm said he'd violated policy by having an undisclosed relationship with a colleague.",
+      "url": "https://www.businessinsider.com/john-walsh-accenture-americas-ceo-career-fired-2026-12#article",
+      "urlToImage": "https://i.insider.com/6b1757c4d21ca442db6d1188?width=1200&format=jpeg",
+      "publishedAt": "2026-12-07T23:59:00Z",
+      "content": "John Walsh spent 40 years climbing the ranks at Accenture, rising from a young marketing graduate to one of the consulting giant's most powerful executives.\r\nNow, he's out of a job, as the company na… [+6401 chars]"
+    },
+    {
+      "source": {
+        "id": "associated-press",
+        "name": "Associated Press"
+      },
+      "author": "Bernard Condon, Alex Veiga",
+      "title": "Nvidia agreed to ‘non public’ conditions with China to get key technology, testimony shows - AP News",
+      "description": "Nvidia agreed to “non public” conditions with Chinese regulators in order to get them to approve a key deal for the U.S. company. According to a transcript of testimony to Congress made public Monday, Nvidia’s top lawyer said the company made a concession to …",
+      "url": "https://apnews.com/article/nvidia-jensen-huang-congress-61bd6158b61db4a93d3865bf7333578f",
+      "urlToImage": "https://dims.apnews.com/dims4/default/4506f6c/2147483647/strip/true/crop/6000x4000+0+0/resize/1200x800!/quality/90/?url=https%3A%2F%2Fassets.apnews.com%2Fda%2Fc2%2F8ebccb8528d3f091535dfbb400fa%2Ff98914686581429d91a9c57ef248803b",
+      "publishedAt": "2026-12-07T23:50:00Z",
+      "content": "Nvidia agreed to non public conditions with Chinese regulators in order to get them to approve a key deal for the U.S. company, according to a transcript of congressional testimony from the companys … [+7096 chars]"
+    },
     {
       "source": {
         "id": null,
         "name": "CNBC"
       },
-      "author": "Lee Ying Shan, Tanaya Macheel",
-      "title": "Nasdaq futures fall as traders eye tech trade and wait for Fed rate decision: Live updates - CNBC",
-      "description": "Traders are watching for fresh signals on the path of interest rates in 2027.",
-      "url": "https://www.cnbc.com/2026/12/06/stock-market-today-live-updates.html",
-      "urlToImage": "https://image.cnbcfm.com/api/v1/image/108562718-1796235839613-gettyimages-2307322582-PETROBRAS_NYSE.jpeg?v=1796235879&w=1920&h=1080",
-      "publishedAt": "2026-12-07T04:39:48Z",
-      "content": "Stock futures fell as traders braced for Wednesday's Federal Reserve decision and fresh clues on the 2027 rate outlook.\r\nTraders were also monitoring the technology trade with AI security concerns we… [+3150 chars]"
-    },
-    {
-      "source": {
-        "id": "bloomberg",
-        "name": "Bloomberg"
-      },
-      "author": "Annie Lee, Hyonhee Shin",
-      "title": "LG Energy Suspends Global Battery Output After Cyberattack - Bloomberg",
-      "description": "South Korean battery maker LG Energy Solution Ltd. suspended output across its global production sites after a cyberattack over the weekend, an incident that raises concerns about a recent spate of AI-led security breaches spilling over into manufacturing.",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-07/lg-energy-halts-all-global-output-after-cyberattack-shares-drop",
-      "urlToImage": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/i1kI5_6iHq1Y/v0/1200x800.jpg",
-      "publishedAt": "2026-12-07T02:41:00Z",
-      "content": "South Korean battery maker LG Energy Solution Ltd. suspended output across its global production sites after a cyberattack over the weekend, an incident that raises concerns about a recent spate of A… [+339 chars]"
-    },
-    {
-      "source": {
-        "id": "bloomberg",
-        "name": "Bloomberg"
-      },
-      "author": "Anand Krishnamoorthy, Winnie Hsu",
-      "title": "Asia Stocks May Track US Peers Lower on AI Worries: Markets Wrap - Bloomberg",
-      "description": "Global equities retreated for a second day as concerns about the artificial intelligence trade intensified amid the deepening scandal at chip bellwether Nvidia Corp. Treasuries edged lower, while Bitcoin steadied following its recent plunge.",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-06/asia-stocks-may-track-us-peers-lower-on-ai-worries-markets-wrap",
-      "urlToImage": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/iv7A7hzZj7bw/v1/1200x800.jpg",
-      "publishedAt": "2026-12-07T02:30:00Z",
-      "content": "Global equities retreated for a second day as concerns about the artificial intelligence trade intensified amid the deepening scandal at chip bellwether Nvidia Corp. Treasuries edged lower, while Bit… [+328 chars]"
+      "author": "Lora Kolodny",
+      "title": "Tesla under pressure to find new growth driver as SpaceX merger talks hit wall - CNBC",
+      "description": "With a SpaceX merger off the table at least for now, Tesla investors need other reasons to buy Elon Musk's automaker.",
+      "url": "https://www.cnbc.com/2026/12/07/tesla-under-pressure-to-find-growth-with-spacex-merger-talks-on-ice.html",
+      "urlToImage": "https://image.cnbcfm.com/api/v1/image/108408835-1791987962972-gettyimages-2297261280-TRUMP_AMERICAGOV.jpeg?v=1791987994&w=1920&h=1080",
+      "publishedAt": "2026-12-07T23:33:35Z",
+      "content": "Elon Musk, chief executive officer of Tesla Inc., during the launch of America.gov in Washington, DC, US, on Tuesday, Sept. 29, 2026. \r\nWith Tesla and SpaceX announcing an end to merger talks on Mond… [+5477 chars]"
     },
     {
       "source": {
         "id": null,
-        "name": "KGW.com"
+        "name": "Autonocion.com"
       },
       "author": null,
-      "title": "Goodwill stores across metro area temporarily close Sunday - KGW",
-      "description": "A Goodwill spokesperson confirmed to KGW that stores across the metro area were closed Sunday because of a disruption to the company's retail network.",
-      "url": "https://www.kgw.com/article/money/business/goodwill-stores-metro-area-temporarily-close-sunday/283-6f5867e5-d89c-4e51-93fe-e41cc9fa6b99",
-      "urlToImage": "https://media.kgw.com/assets/KGW/images/baea546a-e5ec-42fa-b382-3707e9435eec/20260903T141458/baea546a-e5ec-42fa-b382-3707e9435eec_1920x1080.jpg",
-      "publishedAt": "2026-12-07T01:56:00Z",
-      "content": "PORTLAND, Oregon Goodwill stores across the Portland metro area were closed Sunday, after a disruption to the organization's retail network temporarily affected operations, a company spokesperson con… [+646 chars]"
+      "title": "A Massed Modular Aircraft built to haul a 2,800-pound payload went into design at seven companies, including the one that builds the 66-foot MQ-9 Reaper, and Air Force leaders said in September they want the bare airframe at about $10 million - Autonocion.com",
+      "description": "The Air Force and DIU awarded seven firms Dec. 5 to design a Massed Modular Aircraft around a 2,800-pound payload, with a $10 million bare-airframe target.",
+      "url": "https://www.autonocion.com/us/massed-modular-aircraft-2800-pound-payload/",
+      "urlToImage": "https://www.autonocion.com/us/wp-content/uploads/2026/12/swarm-aero-gamera-massed-modular-aircraft-front-rendering.jpg",
+      "publishedAt": "2026-12-07T23:30:00Z",
+      "content": "Are you deep into military drone news? If you are a military drone nerd at all, youve probably seen the MQ-9 Reaper over the past 15 years or so. Its the gray one with the long, skinny wings, the bul… [+8634 chars]"
     }
   ],
   "bbc": [
     {
       "source": "BBC",
-      "title": "Two years after Assad, optimism gives way to realism in Syria",
-      "description": "It may be more stable and secure, but many Syrians say life is now harder than it was under the Assads.",
-      "url": "https://www.bbc.co.uk/news/articles/c6kgremdd4rdo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Tue, 08 Dec 2026 05:53:15 GMT"
+      "title": "World on borrowed time with AI safety, Microsoft warns",
+      "description": "Microsoft president Brad Smith says the world should not wait for \"something truly catastrophic\" before acting.",
+      "url": "https://www.bbc.co.uk/news/articles/c5vg2zxnz743o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Tue, 08 Dec 2026 17:47:05 GMT"
     },
     {
       "source": "BBC",
-      "title": "Pentagon prepares to pull troops from Europe and halt Ukraine aid if US government shuts down",
-      "description": "The move is intended to pressure Democrats and Republicans to come to an agreement on a budget by the 11 December deadline.",
-      "url": "https://www.bbc.co.uk/news/articles/cmn503dlkgezo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Tue, 08 Dec 2026 03:23:34 GMT"
+      "title": "Far right takes power in German state for first time since World War Two",
+      "description": "Germany's chancellor warns of a \"profound turning-point\" after the AfD's Ulrich Siegmund becomes leader of Saxony-Anhalt.",
+      "url": "https://www.bbc.co.uk/news/articles/cj5y177legd0o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Tue, 08 Dec 2026 16:56:50 GMT"
+    },
+    {
+      "source": "BBC",
+      "title": "Executive linked to Megaspeed charged with diverting Nvidia chips worth billions to China",
+      "description": "Megaspeed is a Singaporean firm at the heart of the ongoing scandal surrounding Nvidia.",
+      "url": "https://www.bbc.co.uk/news/articles/cm3wg2131z7yo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Tue, 08 Dec 2026 18:58:15 GMT"
+    },
+    {
+      "source": "BBC",
+      "title": "Batman and Daredevil comic book author Frank Miller dies at 69",
+      "description": "Best known for his acclaimed comic book series, including Sin City and 300, Miller died from a cardiovascular-related condition, his family said in a statement.",
+      "url": "https://www.bbc.co.uk/news/articles/crgj3p5z121eo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Tue, 08 Dec 2026 19:15:56 GMT"
+    },
+    {
+      "source": "BBC",
+      "title": "Estonia questions whether Nato ready to fend off Russian threat by 2030",
+      "description": "Estonia's defence minister has questioned whether Nato would be ready to fend off a Russian attack before 2030.",
+      "url": "https://www.bbc.co.uk/news/articles/ckvg2zlnn99po?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Tue, 08 Dec 2026 17:18:43 GMT"
+    },
+    {
+      "source": "BBC",
+      "title": "French right-winger Lisnard shakes up presidential race and challenges front-runners",
+      "description": "David Lisnard, the mayor of Cannes, is challenging the two frontrunners from the hard right and hard left, ahead of elections in the spring.",
+      "url": "https://www.bbc.co.uk/news/articles/cr930x87qz7go?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Tue, 08 Dec 2026 15:16:32 GMT"
+    },
+    {
+      "source": "BBC",
+      "title": "Alexandria Ocasio-Cortez to run for Senate in 2028",
+      "description": "She is seeking to replace Senate Minority Leader Chuck Schumer, who recently announced he will retire.",
+      "url": "https://www.bbc.co.uk/news/articles/c6rmgpnrznwmo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Wed, 09 Dec 2026 02:54:35 GMT"
     },
     {
       "source": "BBC",
@@ -80,146 +115,105 @@
     },
     {
       "source": "BBC",
-      "title": "Eisenkot's plan could make him Israel's next PM - but it's a gamble",
-      "description": "The divided parliament must approve Gadi Eisenkot's new government in a precarious confidence vote in the next seven days.",
-      "url": "https://www.bbc.co.uk/news/articles/c6n839em4570o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Mon, 07 Dec 2026 13:10:26 GMT"
+      "title": "Millions of people will get a £10 Christmas bonus - who gets it and when?",
+      "description": "Nearly 19 million people will receive a small amount of free money from the government in the run-up Christmas.",
+      "url": "https://www.bbc.co.uk/news/articles/cv8e08le9z0eo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Wed, 09 Dec 2026 00:00:11 GMT"
     },
     {
       "source": "BBC",
-      "title": "Nvidia shares fall further as Huang's affair delays financial filing",
-      "description": "Nvidia said it found \"material weaknesses\" in its internal controls over financial reporting related to Huang's affair.",
-      "url": "https://www.bbc.co.uk/news/articles/cmvg2ljp9lrdo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Mon, 07 Dec 2026 21:16:30 GMT"
+      "title": "Executive linked to Megaspeed charged with diverting Nvidia chips worth billions to China",
+      "description": "Megaspeed is a Singaporean firm at the heart of the ongoing scandal surrounding Nvidia.",
+      "url": "https://www.bbc.co.uk/news/articles/cm3wg2131z7yo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Tue, 08 Dec 2026 18:58:15 GMT"
     },
     {
       "source": "BBC",
-      "title": "Belgian murderer swaps clothes with daughter to escape prison",
-      "description": "Jessica Lancini was serving 30 years in prison near Brussels for the murder of her ex-husband in 2019.",
-      "url": "https://www.bbc.co.uk/news/articles/cw23j99l87y8o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Mon, 07 Dec 2026 17:08:23 GMT"
+      "title": "Anthropic restricts new AI models over hacking fears as cyber-security warnings grow",
+      "description": "Tech giants have urged organisations to beef up cyber-security measures over fears of AI attacks.",
+      "url": "https://www.bbc.co.uk/news/articles/cmg46px4gee7o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Wed, 09 Dec 2026 01:52:49 GMT"
     },
     {
       "source": "BBC",
-      "title": "White House uses $300m in settlement funds for Trump's DC projects",
-      "description": "Vice-President JD Vance says the money is being used to \"benefit\" the American people but some experts are questioning the move.",
-      "url": "https://www.bbc.co.uk/news/articles/cwj05vd72g18o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Mon, 07 Dec 2026 20:59:09 GMT"
+      "title": "Ferrari boss says controversial EV was launched in wrong colour",
+      "description": "The luxury car brand faced a fierce fan backlash when the Luce was unveiled in May.",
+      "url": "https://www.bbc.co.uk/news/articles/c6qj5pe2znj9o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Wed, 09 Dec 2026 04:23:48 GMT"
     },
     {
       "source": "BBC",
-      "title": "Search for MH370 plane which vanished 12 years ago resumes as families cling to hope",
-      "description": "The Malaysia Airlines jet vanished in 2014, sparking one of the largest search operations in aviation history.",
-      "url": "https://www.bbc.co.uk/news/articles/cmz9d05ypvzqo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Mon, 07 Dec 2026 11:28:46 GMT"
+      "title": "'Knock louder!' - Parcel delivery firms may face stricter rules",
+      "description": "Regulator Ofcom says too many customers are experiencing difficulties with parcel deliveries.",
+      "url": "https://www.bbc.co.uk/news/articles/cwrkgp42n6rpo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Tue, 08 Dec 2026 13:37:16 GMT"
     },
     {
       "source": "BBC",
-      "title": "'Not good' - Nvidia's top lawyer details finding out about Jensen Huang's affair with alleged spy",
-      "description": "Nvidia's top lawyer Tim Teter made a series of revelations when he was questioned by Congress last week about the Jensen Huang affair.",
-      "url": "https://www.bbc.co.uk/news/articles/cqpv9xw7dg8zo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Tue, 08 Dec 2026 01:09:29 GMT"
+      "title": "A resurgence for the soap that grows on trees",
+      "description": "After centuries of use as a cleaning product, start-ups want to use soapnuts on a commercial scale.",
+      "url": "https://www.bbc.co.uk/news/articles/cmx29j2918xro?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Wed, 09 Dec 2026 00:00:08 GMT"
     },
     {
       "source": "BBC",
-      "title": "Social media to be banned for under-16s from May",
-      "description": "The government estimates around 200 services could meet its criteria for the ban, including YouTube, Facebook, Instagram, Snapchat and TikTok.",
-      "url": "https://www.bbc.co.uk/news/articles/c6ly59eq830po?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Mon, 07 Dec 2026 22:30:03 GMT"
+      "title": "Call to speed up botched insulation repairs over fears it could take 10 years",
+      "description": "Just 2,227 properties have had repair works completed since the government launched a remediation programme last year.",
+      "url": "https://www.bbc.co.uk/news/articles/c699ekxd7kpzo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Tue, 08 Dec 2026 15:47:05 GMT"
     },
     {
       "source": "BBC",
-      "title": "Retail giant Woolworths' websites down in Australia after new suspected cyberattack",
-      "description": "It comes days after the firm said a database with the information of 14 million customers was breached.",
-      "url": "https://www.bbc.co.uk/news/articles/ckn90q9y3geyo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Tue, 08 Dec 2026 06:17:23 GMT"
-    },
-    {
-      "source": "BBC",
-      "title": "Nvidia shares fall further as Huang's affair delays financial filing",
-      "description": "Nvidia said it found \"material weaknesses\" in its internal controls over financial reporting related to Huang's affair.",
-      "url": "https://www.bbc.co.uk/news/articles/cmvg2ljp9lrdo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Mon, 07 Dec 2026 21:16:30 GMT"
-    },
-    {
-      "source": "BBC",
-      "title": "Moment French billionaire is slapped in the face as he arrives at court",
-      "description": "French billionaire Vincent Bolloré was hit in the face by a bystander, as he entered a court in Paris to stand trial on corruption and breach of trust charges.",
-      "url": "https://www.bbc.co.uk/news/videos/cx24e80149deo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Tue, 08 Dec 2026 02:05:35 GMT"
-    },
-    {
-      "source": "BBC",
-      "title": "Elon Musk's Tesla and SpaceX call off talks over mega-merger",
-      "description": "A combination of the two companies would have marked one of the largest mergers in history.",
-      "url": "https://www.bbc.co.uk/news/articles/cmq5v9qpz638o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Mon, 07 Dec 2026 14:50:45 GMT"
-    },
-    {
-      "source": "BBC",
-      "title": "New 23-hour-a-day Wall Street trading kicks off",
-      "description": "Investors in key Asian financial hubs can now more easily trade US shares during their own working day.",
-      "url": "https://www.bbc.co.uk/news/articles/cm7025epy6n3o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Mon, 07 Dec 2026 11:56:44 GMT"
-    },
-    {
-      "source": "BBC",
-      "title": "Warning ticket prices will rise if more budget airlines collapse",
-      "description": "Airlines are struggling with a deep and sustained rise in fuel costs triggered by the  Middle East conflict.",
-      "url": "https://www.bbc.co.uk/news/articles/cklyew7pg22go?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Mon, 07 Dec 2026 09:09:20 GMT"
+      "title": "World on borrowed time with AI safety, Microsoft warns",
+      "description": "Microsoft president Brad Smith says the world should not wait for \"something truly catastrophic\" before acting.",
+      "url": "https://www.bbc.co.uk/news/articles/c5vg2zxnz743o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Tue, 08 Dec 2026 17:47:05 GMT"
     }
   ],
   "reuters": [],
   "trends": {
-    "finance_keywords": {
-      "AI stocks": 0,
-      "GLP-1": 1,
-      "Iran oil": 0,
-      "Federal Reserve": 0,
-      "Bitcoin": 26
-    },
+    "finance_keywords": {},
     "trending_searches": []
   },
   "market": {
     "NASDAQ": {
-      "price": 23826.03,
-      "change_pct": -3.82,
+      "price": 24026.1,
+      "change_pct": -0.66,
       "symbol": "^IXIC"
     },
     "S&P 500": {
-      "price": 7222.54,
-      "change_pct": -2.48,
+      "price": 7257.08,
+      "change_pct": -0.55,
       "symbol": "^GSPC"
     },
     "道瓊斯": {
-      "price": 50420.61,
-      "change_pct": -1.44,
+      "price": 50738.8,
+      "change_pct": -0.04,
       "symbol": "^DJI"
     },
     "黃金": {
-      "price": 3810.0,
-      "change_pct": 0.67,
+      "price": 3807.0,
+      "change_pct": 0.59,
       "symbol": "GC=F"
     },
     "WTI 原油": {
-      "price": 81.22,
-      "change_pct": -0.45,
+      "price": 82.3,
+      "change_pct": 0.87,
       "symbol": "CL=F"
     },
     "比特幣": {
-      "price": 47575.08,
-      "change_pct": 0.37,
+      "price": 47369.61,
+      "change_pct": 0.16,
       "symbol": "BTC-USD"
     },
     "英鎊/美元": {
       "price": 1.3,
-      "change_pct": 0.05,
+      "change_pct": 0.16,
       "symbol": "GBPUSD=X"
     },
     "美元/人民幣": {
       "price": 6.67,
-      "change_pct": 0.02,
+      "change_pct": 0.11,
       "symbol": "CNY=X"
     }
   }
