@@ -1,219 +1,225 @@
 {
-  "date": "2026年12月09日",
-  "date_iso": "2026-12-09",
-  "generated_at": "2026-12-09T12:30:51.627778+08:00",
+  "date": "2026年12月10日",
+  "date_iso": "2026-12-10",
+  "generated_at": "2026-12-10T16:41:43.268996+08:00",
   "newsapi": [
     {
       "source": {
-        "id": "business-insider",
-        "name": "Business Insider"
+        "id": "the-wall-street-journal",
+        "name": "The Wall Street Journal"
       },
-      "author": "Sarah E. Needleman",
-      "title": "He spent 4 decades climbing Accenture's career ladder. Then he got fired. - Business Insider",
-      "description": "Walsh spent 40 years at Accenture before being fired. The firm said he'd violated policy by having an undisclosed relationship with a colleague.",
-      "url": "https://www.businessinsider.com/john-walsh-accenture-americas-ceo-career-fired-2026-12#article",
-      "urlToImage": "https://i.insider.com/6b1757c4d21ca442db6d1188?width=1200&format=jpeg",
-      "publishedAt": "2026-12-07T23:59:00Z",
-      "content": "John Walsh spent 40 years climbing the ranks at Accenture, rising from a young marketing graduate to one of the consulting giant's most powerful executives.\r\nNow, he's out of a job, as the company na… [+6401 chars]"
+      "author": "WSJ",
+      "title": "Samsung to Buy Modexus Solutions - WSJ",
+      "description": null,
+      "url": "https://www.wsj.com/business/deals/samsung-to-buy-modexus-solutions-9bd09d37",
+      "urlToImage": null,
+      "publishedAt": "2026-12-09T08:14:00Z",
+      "content": null
+    },
+    {
+      "source": {
+        "id": "cbs-news",
+        "name": "CBS News"
+      },
+      "author": null,
+      "title": "Vietnam unveils plan for 86-story Trump Tower in Hanoi as it negotiates deal to reduce trade tariffs - CBS News",
+      "description": "The announcement of plans for a Trump Tower in Hanoi comes weeks after the U.S. said it was planning to impose 35% tariffs on Vietnamese imports.",
+      "url": "https://www.cbsnews.com/news/vietnam-trump-tower-trade-deal-tariffs/",
+      "urlToImage": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/08/dcf55f22-dcbd-47f5-8e07-c30079339ca2/thumbnail/1200x630/5e03feb122a9560d65e650e950b0c294/gettyimages-2210024037.jpg",
+      "publishedAt": "2026-12-09T06:52:16Z",
+      "content": "Vietnam unveiled plans Monday for the construction of an 86-story Trump Tower in Hanoi, which would dominate the capital's skyline as its tallest skyscraper.\r\nHanoi Department of Finance documents se… [+2203 chars]"
     },
     {
       "source": {
         "id": "associated-press",
         "name": "Associated Press"
       },
-      "author": "Bernard Condon, Alex Veiga",
-      "title": "Nvidia agreed to ‘non public’ conditions with China to get key technology, testimony shows - AP News",
-      "description": "Nvidia agreed to “non public” conditions with Chinese regulators in order to get them to approve a key deal for the U.S. company. According to a transcript of testimony to Congress made public Monday, Nvidia’s top lawyer said the company made a concession to …",
-      "url": "https://apnews.com/article/nvidia-jensen-huang-congress-61bd6158b61db4a93d3865bf7333578f",
-      "urlToImage": "https://dims.apnews.com/dims4/default/4506f6c/2147483647/strip/true/crop/6000x4000+0+0/resize/1200x800!/quality/90/?url=https%3A%2F%2Fassets.apnews.com%2Fda%2Fc2%2F8ebccb8528d3f091535dfbb400fa%2Ff98914686581429d91a9c57ef248803b",
-      "publishedAt": "2026-12-07T23:50:00Z",
-      "content": "Nvidia agreed to non public conditions with Chinese regulators in order to get them to approve a key deal for the U.S. company, according to a transcript of congressional testimony from the companys … [+7096 chars]"
+      "author": "Christopher Rugaber, Aamer Madhani",
+      "title": "Trump reportedly emails Federal Reserve governors directly to press for lower interest rates - AP News",
+      "description": "President Donald Trump reportedly emailed members of the Federal Reserve’s board of governors over the weekend, arguing that U.S. interest rates are too high and should be lowered, just days before the central bank is widely expected to raise them Wednesday. …",
+      "url": "https://apnews.com/article/inflation-federal-reserve-rates-trump-0fc218e17a32a2ec3a4d9d17aee0137b",
+      "urlToImage": "https://dims.apnews.com/dims4/default/73139dc/2147483647/strip/true/crop/8165x5443+0+0/resize/1200x800!/quality/90/?url=https%3A%2F%2Fassets.apnews.com%2Fbe%2F01%2F587f0361a9798bcc37fdbc83b6a5%2F2c8adcfc78444150b81972e8f5af811d",
+      "publishedAt": "2026-12-09T05:35:00Z",
+      "content": "WASHINGTON (AP) President Donald Trump reportedly emailed members of the Federal Reserves board of governors over the weekend, arguing that U.S. interest rates are too high and should be lowered, jus… [+6603 chars]"
     },
     {
       "source": {
-        "id": null,
-        "name": "CNBC"
+        "id": "google-news",
+        "name": "Google News"
       },
-      "author": "Lora Kolodny",
-      "title": "Tesla under pressure to find new growth driver as SpaceX merger talks hit wall - CNBC",
-      "description": "With a SpaceX merger off the table at least for now, Tesla investors need other reasons to buy Elon Musk's automaker.",
-      "url": "https://www.cnbc.com/2026/12/07/tesla-under-pressure-to-find-growth-with-spacex-merger-talks-on-ice.html",
-      "urlToImage": "https://image.cnbcfm.com/api/v1/image/108408835-1791987962972-gettyimages-2297261280-TRUMP_AMERICAGOV.jpeg?v=1791987994&w=1920&h=1080",
-      "publishedAt": "2026-12-07T23:33:35Z",
-      "content": "Elon Musk, chief executive officer of Tesla Inc., during the launch of America.gov in Washington, DC, US, on Tuesday, Sept. 29, 2026. \r\nWith Tesla and SpaceX announcing an end to merger talks on Mond… [+5477 chars]"
-    },
-    {
-      "source": {
-        "id": null,
-        "name": "Autonocion.com"
-      },
-      "author": null,
-      "title": "A Massed Modular Aircraft built to haul a 2,800-pound payload went into design at seven companies, including the one that builds the 66-foot MQ-9 Reaper, and Air Force leaders said in September they want the bare airframe at about $10 million - Autonocion.com",
-      "description": "The Air Force and DIU awarded seven firms Dec. 5 to design a Massed Modular Aircraft around a 2,800-pound payload, with a $10 million bare-airframe target.",
-      "url": "https://www.autonocion.com/us/massed-modular-aircraft-2800-pound-payload/",
-      "urlToImage": "https://www.autonocion.com/us/wp-content/uploads/2026/12/swarm-aero-gamera-massed-modular-aircraft-front-rendering.jpg",
-      "publishedAt": "2026-12-07T23:30:00Z",
-      "content": "Are you deep into military drone news? If you are a military drone nerd at all, youve probably seen the MQ-9 Reaper over the past 15 years or so. Its the gray one with the long, skinny wings, the bul… [+8634 chars]"
+      "author": "New York Post",
+      "title": "Mega Millions ticket holder in Illinois wins $781 million jackpot - New York Post",
+      "description": null,
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNYTBYWDJoOWd6M01wVlh3eHBwT1ZyWEE2RzdSenBJc2RuVm1FMG1YblNMYm5HdE95Z2xhT09hbzd4WWtDdHRvQnN1MmxOZG1WVU5XeEthMm9ZUVRWajFRdW5ZMkV5WHRXMlVlQ0RkcUl3MFRPdDdqSUhja29KM2RHbHd1Y05RTHFRUENmWmE1SnU2ckNDcFc3U3I1Y0Zjbm5mLVowUW5JYw?oc=5",
+      "urlToImage": null,
+      "publishedAt": "2026-12-09T05:18:00Z",
+      "content": null
     }
   ],
   "bbc": [
     {
       "source": "BBC",
-      "title": "World on borrowed time with AI safety, Microsoft warns",
-      "description": "Microsoft president Brad Smith says the world should not wait for \"something truly catastrophic\" before acting.",
-      "url": "https://www.bbc.co.uk/news/articles/c5vg2zxnz743o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Tue, 08 Dec 2026 17:47:05 GMT"
+      "title": "Israeli parliament expected to approve new government with Eisenkot replacing Netanyahu as PM",
+      "description": "Gadi Eisenkot only needs a simple majority in the confidence vote on Thursday to oust Israel's longest-serving prime minister.",
+      "url": "https://www.bbc.co.uk/news/articles/ck868dxzxpgyo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Thu, 10 Dec 2026 05:49:20 GMT"
     },
     {
       "source": "BBC",
-      "title": "Far right takes power in German state for first time since World War Two",
-      "description": "Germany's chancellor warns of a \"profound turning-point\" after the AfD's Ulrich Siegmund becomes leader of Saxony-Anhalt.",
-      "url": "https://www.bbc.co.uk/news/articles/cj5y177legd0o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Tue, 08 Dec 2026 16:56:50 GMT"
+      "title": "Why this super El Niño is raising new questions about our changing climate",
+      "description": "A whopper, a monster, and on steroids. But is human-caused climate change making El Niño stronger?",
+      "url": "https://www.bbc.co.uk/news/articles/cv36g2y2pl0po?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Thu, 10 Dec 2026 00:27:23 GMT"
     },
     {
       "source": "BBC",
-      "title": "Executive linked to Megaspeed charged with diverting Nvidia chips worth billions to China",
-      "description": "Megaspeed is a Singaporean firm at the heart of the ongoing scandal surrounding Nvidia.",
-      "url": "https://www.bbc.co.uk/news/articles/cm3wg2131z7yo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Tue, 08 Dec 2026 18:58:15 GMT"
+      "title": "Nvidia cuts Jensen Huang's pay to $1 and warns of potential fines after alleged China spy scandal",
+      "description": "Huang's conduct has led to several investigations into Nvidia's operations.",
+      "url": "https://www.bbc.co.uk/news/articles/cw62pd2vdv0go?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Thu, 10 Dec 2026 03:59:52 GMT"
     },
     {
       "source": "BBC",
-      "title": "Batman and Daredevil comic book author Frank Miller dies at 69",
-      "description": "Best known for his acclaimed comic book series, including Sin City and 300, Miller died from a cardiovascular-related condition, his family said in a statement.",
-      "url": "https://www.bbc.co.uk/news/articles/crgj3p5z121eo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Tue, 08 Dec 2026 19:15:56 GMT"
+      "title": "Gunmen kill teacher and abduct 25 students in Nigeria school raid",
+      "description": "The latest abduction adds to growing concerns over the safety of schoolchildren in Nigeria, where armed groups have repeatedly targeted schools.",
+      "url": "https://www.bbc.co.uk/news/articles/cvlyjxkx377go?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Thu, 10 Dec 2026 07:27:46 GMT"
     },
     {
       "source": "BBC",
-      "title": "Estonia questions whether Nato ready to fend off Russian threat by 2030",
-      "description": "Estonia's defence minister has questioned whether Nato would be ready to fend off a Russian attack before 2030.",
-      "url": "https://www.bbc.co.uk/news/articles/ckvg2zlnn99po?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Tue, 08 Dec 2026 17:18:43 GMT"
+      "title": "Can $34,000 buy you a decent job in China? This family thought so",
+      "description": "Chinese graduates have lost tens of millions of dollars to recruitment rackets, a BBC investigation finds.",
+      "url": "https://www.bbc.co.uk/news/articles/cwx2e13md5k8o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Wed, 09 Dec 2026 23:05:22 GMT"
     },
     {
       "source": "BBC",
-      "title": "French right-winger Lisnard shakes up presidential race and challenges front-runners",
-      "description": "David Lisnard, the mayor of Cannes, is challenging the two frontrunners from the hard right and hard left, ahead of elections in the spring.",
-      "url": "https://www.bbc.co.uk/news/articles/cr930x87qz7go?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Tue, 08 Dec 2026 15:16:32 GMT"
+      "title": "Rubio calls Ukraine's Zelensky 'ungrateful' for questioning Trump's support",
+      "description": "In an interview, Zelensky had accused the Trump administration of not wanting Ukraine to win the war against Russia.",
+      "url": "https://www.bbc.co.uk/news/articles/c68943jnvq82o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Wed, 09 Dec 2026 19:25:51 GMT"
     },
     {
       "source": "BBC",
-      "title": "Alexandria Ocasio-Cortez to run for Senate in 2028",
-      "description": "She is seeking to replace Senate Minority Leader Chuck Schumer, who recently announced he will retire.",
-      "url": "https://www.bbc.co.uk/news/articles/c6rmgpnrznwmo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Wed, 09 Dec 2026 02:54:35 GMT"
+      "title": "Federal Reserve hikes US interest rate and signals further rises likely in 2027",
+      "description": "It comes after Trump called higher interest rates \"very unfair\" and said lower rates would help the government pay down its debt.",
+      "url": "https://www.bbc.co.uk/news/articles/cxlylp5lg25vo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Wed, 09 Dec 2026 21:02:37 GMT"
     },
     {
       "source": "BBC",
-      "title": "North Koreans told to use app to donate for warships",
-      "description": "North Korea officially ended its tax system in 1974, but the government imposes fundraising contributions, reports say.",
-      "url": "https://www.bbc.co.uk/news/articles/c9gkl0ekemjko?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Tue, 08 Dec 2026 04:19:33 GMT"
+      "title": "Has Australia's under-16s social media ban worked, one year on?",
+      "description": "One year on from the world-first of under-16s on social media, the BBC's Katy Watson looks at how effective it has been.",
+      "url": "https://www.bbc.co.uk/news/videos/c6x201w832edo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Wed, 09 Dec 2026 23:09:13 GMT"
     },
     {
       "source": "BBC",
-      "title": "Millions of people will get a £10 Christmas bonus - who gets it and when?",
-      "description": "Nearly 19 million people will receive a small amount of free money from the government in the run-up Christmas.",
-      "url": "https://www.bbc.co.uk/news/articles/cv8e08le9z0eo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Wed, 09 Dec 2026 00:00:11 GMT"
+      "title": "Nvidia cuts Jensen Huang's pay to $1 and warns of potential fines after alleged China spy scandal",
+      "description": "Huang's conduct has led to several investigations into Nvidia's operations.",
+      "url": "https://www.bbc.co.uk/news/articles/cw62pd2vdv0go?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Thu, 10 Dec 2026 03:59:52 GMT"
     },
     {
       "source": "BBC",
-      "title": "Executive linked to Megaspeed charged with diverting Nvidia chips worth billions to China",
-      "description": "Megaspeed is a Singaporean firm at the heart of the ongoing scandal surrounding Nvidia.",
-      "url": "https://www.bbc.co.uk/news/articles/cm3wg2131z7yo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Tue, 08 Dec 2026 18:58:15 GMT"
+      "title": "Ofcom not 'shying away from fight' with tech firms on under-16s social media ban",
+      "description": "The regulator is laying out draft guidance for sites to stop under-16s accessing sites from 26 May.",
+      "url": "https://www.bbc.co.uk/news/articles/c84gnypv12qxo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Thu, 10 Dec 2026 08:18:07 GMT"
     },
     {
       "source": "BBC",
-      "title": "Anthropic restricts new AI models over hacking fears as cyber-security warnings grow",
-      "description": "Tech giants have urged organisations to beef up cyber-security measures over fears of AI attacks.",
-      "url": "https://www.bbc.co.uk/news/articles/cmg46px4gee7o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Wed, 09 Dec 2026 01:52:49 GMT"
+      "title": "Federal Reserve hikes US interest rate and signals further rises likely in 2027",
+      "description": "It comes after Trump called higher interest rates \"very unfair\" and said lower rates would help the government pay down its debt.",
+      "url": "https://www.bbc.co.uk/news/articles/cxlylp5lg25vo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Wed, 09 Dec 2026 21:02:37 GMT"
     },
     {
       "source": "BBC",
-      "title": "Ferrari boss says controversial EV was launched in wrong colour",
-      "description": "The luxury car brand faced a fierce fan backlash when the Luce was unveiled in May.",
-      "url": "https://www.bbc.co.uk/news/articles/c6qj5pe2znj9o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Wed, 09 Dec 2026 04:23:48 GMT"
+      "title": "Businesses told to patch systems over vulnerability in Microsoft software",
+      "description": "The NCSC says the weakness could allow malicious actors to remotely execute code on a computer.",
+      "url": "https://www.bbc.co.uk/news/articles/c6j9mpxz8e7go?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Wed, 09 Dec 2026 19:05:08 GMT"
     },
     {
       "source": "BBC",
-      "title": "'Knock louder!' - Parcel delivery firms may face stricter rules",
-      "description": "Regulator Ofcom says too many customers are experiencing difficulties with parcel deliveries.",
-      "url": "https://www.bbc.co.uk/news/articles/cwrkgp42n6rpo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Tue, 08 Dec 2026 13:37:16 GMT"
+      "title": "NI numbers and account information stolen in Hargreaves Lansdown cyber-attack",
+      "description": "Other personal information including names and dates of birth was compromised in the incident.",
+      "url": "https://www.bbc.co.uk/news/articles/c6vg2zw3z7wqo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Wed, 09 Dec 2026 19:19:54 GMT"
     },
     {
       "source": "BBC",
-      "title": "A resurgence for the soap that grows on trees",
-      "description": "After centuries of use as a cleaning product, start-ups want to use soapnuts on a commercial scale.",
-      "url": "https://www.bbc.co.uk/news/articles/cmx29j2918xro?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Wed, 09 Dec 2026 00:00:08 GMT"
+      "title": "More teetotallers, more trade wars - the woes facing California's wine industry",
+      "description": "Sales of the state's wines have been falling, but dynamic smaller producers are still growing.",
+      "url": "https://www.bbc.co.uk/news/articles/crx20e1vw5gno?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Thu, 10 Dec 2026 00:00:10 GMT"
     },
     {
       "source": "BBC",
-      "title": "Call to speed up botched insulation repairs over fears it could take 10 years",
-      "description": "Just 2,227 properties have had repair works completed since the government launched a remediation programme last year.",
-      "url": "https://www.bbc.co.uk/news/articles/c699ekxd7kpzo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Tue, 08 Dec 2026 15:47:05 GMT"
+      "title": "Can $34,000 buy you a decent job in China? This family thought so",
+      "description": "Chinese graduates have lost tens of millions of dollars to recruitment rackets, a BBC investigation finds.",
+      "url": "https://www.bbc.co.uk/news/articles/cwx2e13md5k8o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Wed, 09 Dec 2026 23:05:22 GMT"
     },
     {
       "source": "BBC",
-      "title": "World on borrowed time with AI safety, Microsoft warns",
-      "description": "Microsoft president Brad Smith says the world should not wait for \"something truly catastrophic\" before acting.",
-      "url": "https://www.bbc.co.uk/news/articles/c5vg2zxnz743o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Tue, 08 Dec 2026 17:47:05 GMT"
+      "title": "Fed raises interest rates as Trump demands a cut - here's what it means",
+      "description": "The Federal Reserve's interest rate decisions affect everything from mortgages to car loans",
+      "url": "https://www.bbc.co.uk/news/articles/cr15jxzv4w24o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Wed, 09 Dec 2026 21:05:59 GMT"
     }
   ],
   "reuters": [],
   "trends": {
-    "finance_keywords": {},
+    "finance_keywords": {
+      "AI stocks": 0,
+      "GLP-1": 0,
+      "Iran oil": 0,
+      "Federal Reserve": 1,
+      "Bitcoin": 22
+    },
     "trending_searches": []
   },
   "market": {
     "NASDAQ": {
-      "price": 24026.1,
-      "change_pct": -0.66,
+      "price": 24063.38,
+      "change_pct": 1.0,
       "symbol": "^IXIC"
     },
     "S&P 500": {
-      "price": 7257.08,
-      "change_pct": -0.55,
+      "price": 7258.07,
+      "change_pct": 0.49,
       "symbol": "^GSPC"
     },
     "道瓊斯": {
-      "price": 50738.8,
-      "change_pct": -0.04,
+      "price": 50735.17,
+      "change_pct": 0.62,
       "symbol": "^DJI"
     },
     "黃金": {
-      "price": 3807.0,
-      "change_pct": 0.59,
+      "price": 3793.6,
+      "change_pct": -0.22,
       "symbol": "GC=F"
     },
     "WTI 原油": {
-      "price": 82.3,
-      "change_pct": 0.87,
+      "price": 81.68,
+      "change_pct": -0.4,
       "symbol": "CL=F"
     },
     "比特幣": {
-      "price": 47369.61,
-      "change_pct": 0.16,
+      "price": 47928.94,
+      "change_pct": -4.94,
       "symbol": "BTC-USD"
     },
     "英鎊/美元": {
       "price": 1.3,
-      "change_pct": 0.16,
+      "change_pct": -0.03,
       "symbol": "GBPUSD=X"
     },
     "美元/人民幣": {
       "price": 6.67,
-      "change_pct": 0.11,
+      "change_pct": -0.02,
       "symbol": "CNY=X"
     }
   }
