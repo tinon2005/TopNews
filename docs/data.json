@@ -1,173 +1,186 @@
 {
-  "date": "2026年12月10日",
-  "date_iso": "2026-12-10",
-  "generated_at": "2026-12-10T16:41:43.268996+08:00",
+  "date": "2026年12月11日",
+  "date_iso": "2026-12-11",
+  "generated_at": "2026-12-11T17:57:23.835777+08:00",
   "newsapi": [
     {
       "source": {
-        "id": "the-wall-street-journal",
-        "name": "The Wall Street Journal"
+        "id": null,
+        "name": "CNBC"
       },
-      "author": "WSJ",
-      "title": "Samsung to Buy Modexus Solutions - WSJ",
-      "description": null,
-      "url": "https://www.wsj.com/business/deals/samsung-to-buy-modexus-solutions-9bd09d37",
-      "urlToImage": null,
-      "publishedAt": "2026-12-09T08:14:00Z",
-      "content": null
+      "author": "Lee Ying Shan, Fred Imbert",
+      "title": "Nasdaq futures tumble over 1% as traders assess Fed's hawkish rate outlook: Live updates - CNBC",
+      "description": "The Fed hiked its overnight benchmark rate by a quarter-percentage point, as was expected.",
+      "url": "https://www.cnbc.com/2026/12/09/stock-market-today-live-updates.html",
+      "urlToImage": "https://image.cnbcfm.com/api/v1/image/108565659-1796657199004-gettyimages-2308164792-AFP_D9QY3XZ.jpeg?v=1796657236&w=1920&h=1080",
+      "publishedAt": "2026-12-10T08:28:18Z",
+      "content": "Stock futures fell early Thursday, as traders assessed the latest monetary policy decision from the Federal Reserve along with a more aggressive rate outlook. \r\nS&amp;P 500 futures declined 0.72% and… [+2226 chars]"
     },
     {
       "source": {
-        "id": "cbs-news",
-        "name": "CBS News"
+        "id": null,
+        "name": "Stocktwits.com"
       },
-      "author": null,
-      "title": "Vietnam unveils plan for 86-story Trump Tower in Hanoi as it negotiates deal to reduce trade tariffs - CBS News",
-      "description": "The announcement of plans for a Trump Tower in Hanoi comes weeks after the U.S. said it was planning to impose 35% tariffs on Vietnamese imports.",
-      "url": "https://www.cbsnews.com/news/vietnam-trump-tower-trade-deal-tariffs/",
-      "urlToImage": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/08/dcf55f22-dcbd-47f5-8e07-c30079339ca2/thumbnail/1200x630/5e03feb122a9560d65e650e950b0c294/gettyimages-2210024037.jpg",
-      "publishedAt": "2026-12-09T06:52:16Z",
-      "content": "Vietnam unveiled plans Monday for the construction of an 86-story Trump Tower in Hanoi, which would dominate the capital's skyline as its tallest skyscraper.\r\nHanoi Department of Finance documents se… [+2203 chars]"
+      "author": "Shivani Kumaresan",
+      "title": "Michael Burry Says Adobe’s Weak Revenue Outlook Is ‘Feeding The Doom Loop’ – But Sees A ‘Competitive Advantage In All That Complexity’ - Yahoo Finance",
+      "description": "Michael Burry defended Adobe’s results despite weak guidance, saying its business could remain resilient against AI competition.",
+      "url": "https://stocktwits.com/news-articles/markets/equity/michael-burry-adobe-weak-outlook-competitive-advantage-ai/cN5ZpyiR9Dl",
+      "urlToImage": "https://s.yimg.com/lo/mysterio/api/bddfa17dc40159874a4bae6ade706c8e797ee33108dfdad6981a96b5ef3f8a70/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fstocktwits_383%2F52803883b60ca490d3cfbc4d37210823",
+      "publishedAt": "2026-12-10T04:40:00Z",
+      "content": "<ul><li>Michael Burry said Adobe's Q4 results were solid, with earnings and revenue beating estimates.\r\n</li><li>However, Adobe's 2027 revenue guidance of $27.90 billion-$28.10 billion was below the … [+3811 chars]"
     },
     {
       "source": {
         "id": "associated-press",
         "name": "Associated Press"
       },
-      "author": "Christopher Rugaber, Aamer Madhani",
-      "title": "Trump reportedly emails Federal Reserve governors directly to press for lower interest rates - AP News",
-      "description": "President Donald Trump reportedly emailed members of the Federal Reserve’s board of governors over the weekend, arguing that U.S. interest rates are too high and should be lowered, just days before the central bank is widely expected to raise them Wednesday. …",
-      "url": "https://apnews.com/article/inflation-federal-reserve-rates-trump-0fc218e17a32a2ec3a4d9d17aee0137b",
-      "urlToImage": "https://dims.apnews.com/dims4/default/73139dc/2147483647/strip/true/crop/8165x5443+0+0/resize/1200x800!/quality/90/?url=https%3A%2F%2Fassets.apnews.com%2Fbe%2F01%2F587f0361a9798bcc37fdbc83b6a5%2F2c8adcfc78444150b81972e8f5af811d",
-      "publishedAt": "2026-12-09T05:35:00Z",
-      "content": "WASHINGTON (AP) President Donald Trump reportedly emailed members of the Federal Reserves board of governors over the weekend, arguing that U.S. interest rates are too high and should be lowered, jus… [+6603 chars]"
+      "author": "Geoff Mulvihill",
+      "title": "AI attacks hit at least 17 states’ unemployment systems and 7 take portals offline, AP source says - AP News",
+      "description": "At least seven states have taken down their unemployment insurance web portals amid artificial intelligence attacks over the last six days. That's according to a government official in an affected state who was not authorized to speak publicly about the situa…",
+      "url": "https://apnews.com/article/unemployment-systems-offline-cyberattacks-dcaa6e2515043c3442e8b0be5e305b6e",
+      "urlToImage": "https://dims.apnews.com/dims4/default/d1100d6/2147483647/strip/true/crop/6000x4000+0+0/resize/1200x800!/quality/90/?url=https%3A%2F%2Fassets.apnews.com%2F98%2Fbb%2F47ac88cb4d649c17b154547ef7a2%2Fap26111413968008.jpg",
+      "publishedAt": "2026-12-10T03:20:00Z",
+      "content": "Artificial intelligence attacks hit at least 17 states unemployment systems over the last six days, causing at least seven to take their portals offline, a government official told The Associated Pre… [+2471 chars]"
     },
     {
       "source": {
-        "id": "google-news",
-        "name": "Google News"
+        "id": null,
+        "name": "Fox Business"
       },
-      "author": "New York Post",
-      "title": "Mega Millions ticket holder in Illinois wins $781 million jackpot - New York Post",
-      "description": null,
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNYTBYWDJoOWd6M01wVlh3eHBwT1ZyWEE2RzdSenBJc2RuVm1FMG1YblNMYm5HdE95Z2xhT09hbzd4WWtDdHRvQnN1MmxOZG1WVU5XeEthMm9ZUVRWajFRdW5ZMkV5WHRXMlVlQ0RkcUl3MFRPdDdqSUhja29KM2RHbHd1Y05RTHFRUENmWmE1SnU2ckNDcFc3U3I1Y0Zjbm5mLVowUW5JYw?oc=5",
-      "urlToImage": null,
-      "publishedAt": "2026-12-09T05:18:00Z",
-      "content": null
+      "author": "Michael Sinkewicz",
+      "title": "Lucky Illinois lottery player lands massive $783 million Mega Millions jackpot - Fox Business",
+      "description": "A Mega Millions ticket sold at Casey's General Store in Wood River, Illinois, won Tuesday's $783 million jackpot, the game's 11th largest in history.",
+      "url": "https://www.foxbusiness.com/lifestyle/lucky-illinois-lottery-player-lands-massive-783-million-mega-millions-jackpot",
+      "urlToImage": "https://a57.foxnews.com/static.foxbusiness.com/foxbusiness.com/content/uploads/2026/12/0/0/mega-millions-lottery-tickets.jpg?ve=1&tl=1",
+      "publishedAt": "2026-12-10T01:55:00Z",
+      "content": "A lucky lottery player in Illinois will have a memorable holiday season after a ticket sold in the Land of Lincoln matched all six winning numbers in Tuesday's Mega Millions drawing for the $783 mill… [+2610 chars]"
+    },
+    {
+      "source": {
+        "id": "nbc-news",
+        "name": "NBC News"
+      },
+      "author": "Steve Kopack, Christine Romans, Kayla Steinberg",
+      "title": "Federal Reserve ignores Trump’s demands, votes unanimously to raise interest rates - NBC News",
+      "description": "The Federal Reserve raised interest rates for the second time this year, ignoring President Donald Trump’s demands for a cut, as inflation remains high.",
+      "url": "https://www.nbcnews.com/business/economy/federal-reserve-interest-rate-decision-rcna613372",
+      "urlToImage": "https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1200-630,f_auto,q_auto:best/rockcms/2026-10/261028-kevin-warsh-ew-318p-d23699.jpg",
+      "publishedAt": "2026-12-09T21:36:13Z",
+      "content": "The Federal Reserve on Wednesday raised interest rates for the second time this year, ignoring President Donald Trumps demands for a cut, as inflation remains high.\r\nThe U.S. central bank raised thos… [+4277 chars]"
     }
   ],
   "bbc": [
     {
       "source": "BBC",
-      "title": "Israeli parliament expected to approve new government with Eisenkot replacing Netanyahu as PM",
-      "description": "Gadi Eisenkot only needs a simple majority in the confidence vote on Thursday to oust Israel's longest-serving prime minister.",
-      "url": "https://www.bbc.co.uk/news/articles/ck868dxzxpgyo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Thu, 10 Dec 2026 05:49:20 GMT"
+      "title": "Trump congratulates new Israeli PM Eisenkot, as Netanyahu vows to fight on",
+      "description": "The US president invites Gadi Eisenkot to visit the White House as the new Israeli government takes office after ousting Benjamin Netanyahu.",
+      "url": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Fri, 11 Dec 2026 09:53:07 GMT"
     },
     {
       "source": "BBC",
-      "title": "Why this super El Niño is raising new questions about our changing climate",
-      "description": "A whopper, a monster, and on steroids. But is human-caused climate change making El Niño stronger?",
-      "url": "https://www.bbc.co.uk/news/articles/cv36g2y2pl0po?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Thu, 10 Dec 2026 00:27:23 GMT"
+      "title": "Gadi Eisenkot is Israel's new PM – how could it change the country?",
+      "description": "The former military chief has led the most diverse coalition in Israel's history to remove Benjamin Netanyahu from power.",
+      "url": "https://www.bbc.co.uk/news/articles/cw1mdyp0z55po?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Fri, 11 Dec 2026 00:12:22 GMT"
     },
     {
       "source": "BBC",
-      "title": "Nvidia cuts Jensen Huang's pay to $1 and warns of potential fines after alleged China spy scandal",
-      "description": "Huang's conduct has led to several investigations into Nvidia's operations.",
-      "url": "https://www.bbc.co.uk/news/articles/cw62pd2vdv0go?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Thu, 10 Dec 2026 03:59:52 GMT"
+      "title": "India-Bangladesh water treaty set to expire with no deal in sight",
+      "description": "Bangladesh accuses India of stalling negotiations to renew the water-sharing treaty that expires this week.",
+      "url": "https://www.bbc.co.uk/news/articles/cm62p1xjx365o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Fri, 11 Dec 2026 00:42:04 GMT"
     },
     {
       "source": "BBC",
-      "title": "Gunmen kill teacher and abduct 25 students in Nigeria school raid",
-      "description": "The latest abduction adds to growing concerns over the safety of schoolchildren in Nigeria, where armed groups have repeatedly targeted schools.",
-      "url": "https://www.bbc.co.uk/news/articles/cvlyjxkx377go?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Thu, 10 Dec 2026 07:27:46 GMT"
+      "title": "'We don't need cowardly public figures': China celebrities urged to condemn killing of New York chef",
+      "description": "Chinese social media users want celebrities to speak up for Liang Jie Cai - or face sanction from China's lucrative market.",
+      "url": "https://www.bbc.co.uk/news/articles/c8vg2e9znv1go?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Thu, 10 Dec 2026 23:43:05 GMT"
     },
     {
       "source": "BBC",
-      "title": "Can $34,000 buy you a decent job in China? This family thought so",
-      "description": "Chinese graduates have lost tens of millions of dollars to recruitment rackets, a BBC investigation finds.",
-      "url": "https://www.bbc.co.uk/news/articles/cwx2e13md5k8o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Wed, 09 Dec 2026 23:05:22 GMT"
+      "title": "Cyclone lashes Maldives after triggering floods in Sri Lanka",
+      "description": "The Maldives has declared a state of national disaster ahead of Cyclone Kaani.",
+      "url": "https://www.bbc.co.uk/news/articles/cw8082m5ydx7o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Fri, 11 Dec 2026 04:17:38 GMT"
     },
     {
       "source": "BBC",
-      "title": "Rubio calls Ukraine's Zelensky 'ungrateful' for questioning Trump's support",
-      "description": "In an interview, Zelensky had accused the Trump administration of not wanting Ukraine to win the war against Russia.",
-      "url": "https://www.bbc.co.uk/news/articles/c68943jnvq82o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Wed, 09 Dec 2026 19:25:51 GMT"
+      "title": "Huang says Nvidia will overhaul chip sales model amid smuggling concerns",
+      "description": "Huang's remarks to US lawmakers come just days after he admitted that the firm's AI chips were smuggled into China, fuelling concerns over national security.",
+      "url": "https://www.bbc.co.uk/news/articles/cmglr31p7w87o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Fri, 11 Dec 2026 02:42:20 GMT"
     },
     {
       "source": "BBC",
-      "title": "Federal Reserve hikes US interest rate and signals further rises likely in 2027",
-      "description": "It comes after Trump called higher interest rates \"very unfair\" and said lower rates would help the government pay down its debt.",
-      "url": "https://www.bbc.co.uk/news/articles/cxlylp5lg25vo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Wed, 09 Dec 2026 21:02:37 GMT"
+      "title": "Canada has been quietly building its first ever foreign spy service, Carney says",
+      "description": "Canada is the only G7 nation without its own dedicate foreign spy service like the CIA or MI6, and has relied on intelligence collected from allies.",
+      "url": "https://www.bbc.co.uk/news/articles/cmqj51yddq10o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Thu, 10 Dec 2026 18:01:01 GMT"
     },
     {
       "source": "BBC",
-      "title": "Has Australia's under-16s social media ban worked, one year on?",
-      "description": "One year on from the world-first of under-16s on social media, the BBC's Katy Watson looks at how effective it has been.",
-      "url": "https://www.bbc.co.uk/news/videos/c6x201w832edo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Wed, 09 Dec 2026 23:09:13 GMT"
+      "title": "Buyer of Princess Diana's $5.8m 'revenge dress' revealed",
+      "description": "The buyer plans to display the iconic dress that Princess Diana wore in 1994 as part of an exhibit in Paris next summer.",
+      "url": "https://www.bbc.co.uk/news/articles/c3x29kng1j7vo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Thu, 10 Dec 2026 21:05:53 GMT"
     },
     {
       "source": "BBC",
-      "title": "Nvidia cuts Jensen Huang's pay to $1 and warns of potential fines after alleged China spy scandal",
-      "description": "Huang's conduct has led to several investigations into Nvidia's operations.",
-      "url": "https://www.bbc.co.uk/news/articles/cw62pd2vdv0go?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Thu, 10 Dec 2026 03:59:52 GMT"
+      "title": "UK economy stalls in October but overall growth robust",
+      "description": "The economy failed to grow in October, which was weaker than analysts had expected.",
+      "url": "https://www.bbc.co.uk/news/articles/c34gnyrvexzpo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Fri, 11 Dec 2026 09:00:30 GMT"
     },
     {
       "source": "BBC",
-      "title": "Ofcom not 'shying away from fight' with tech firms on under-16s social media ban",
-      "description": "The regulator is laying out draft guidance for sites to stop under-16s accessing sites from 26 May.",
-      "url": "https://www.bbc.co.uk/news/articles/c84gnypv12qxo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Thu, 10 Dec 2026 08:18:07 GMT"
+      "title": "Drivers charged up to 12p more per litre for petrol in 'blackspots'",
+      "description": "The competition regulator said garages charged more in areas where there were fewer retailers competing.",
+      "url": "https://www.bbc.co.uk/news/articles/cky97rvwd9eyo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Fri, 11 Dec 2026 08:45:53 GMT"
     },
     {
       "source": "BBC",
-      "title": "Federal Reserve hikes US interest rate and signals further rises likely in 2027",
-      "description": "It comes after Trump called higher interest rates \"very unfair\" and said lower rates would help the government pay down its debt.",
-      "url": "https://www.bbc.co.uk/news/articles/cxlylp5lg25vo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Wed, 09 Dec 2026 21:02:37 GMT"
+      "title": "Should you always go to work socials?",
+      "description": "Whether it's an informal drink or meal, or an organised work social or Christmas party, spending time with your colleagues outside of work can divide opinion.",
+      "url": "https://www.bbc.co.uk/news/articles/cm62y945g52wo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Fri, 11 Dec 2026 00:01:36 GMT"
     },
     {
       "source": "BBC",
-      "title": "Businesses told to patch systems over vulnerability in Microsoft software",
-      "description": "The NCSC says the weakness could allow malicious actors to remotely execute code on a computer.",
-      "url": "https://www.bbc.co.uk/news/articles/c6j9mpxz8e7go?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Wed, 09 Dec 2026 19:05:08 GMT"
+      "title": "Construction jobs shielded as visa rules tightened further",
+      "description": "It will become harder to hire workers in 32 roles but jobs linked to construction are spared major changes.",
+      "url": "https://www.bbc.co.uk/news/articles/cw143yg8x843o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Thu, 10 Dec 2026 19:49:11 GMT"
     },
     {
       "source": "BBC",
-      "title": "NI numbers and account information stolen in Hargreaves Lansdown cyber-attack",
-      "description": "Other personal information including names and dates of birth was compromised in the incident.",
-      "url": "https://www.bbc.co.uk/news/articles/c6vg2zw3z7wqo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Wed, 09 Dec 2026 19:19:54 GMT"
+      "title": "What GWR renationalisation means for passengers",
+      "description": "GWR is returning to public ownership, but will fares, delays and overcrowding improve?",
+      "url": "https://www.bbc.co.uk/news/articles/cm62pr935z04o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Fri, 11 Dec 2026 06:20:05 GMT"
     },
     {
       "source": "BBC",
-      "title": "More teetotallers, more trade wars - the woes facing California's wine industry",
-      "description": "Sales of the state's wines have been falling, but dynamic smaller producers are still growing.",
-      "url": "https://www.bbc.co.uk/news/articles/crx20e1vw5gno?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Thu, 10 Dec 2026 00:00:10 GMT"
+      "title": "Why packaging is becoming collectable",
+      "description": "Packaging is becoming more elaborate as shoppers look for something to keep or to show off online.",
+      "url": "https://www.bbc.co.uk/news/articles/cv4g171z0e99o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Fri, 11 Dec 2026 00:02:31 GMT"
     },
     {
       "source": "BBC",
-      "title": "Can $34,000 buy you a decent job in China? This family thought so",
-      "description": "Chinese graduates have lost tens of millions of dollars to recruitment rackets, a BBC investigation finds.",
-      "url": "https://www.bbc.co.uk/news/articles/cwx2e13md5k8o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Wed, 09 Dec 2026 23:05:22 GMT"
+      "title": "Huang says Nvidia will overhaul chip sales model amid smuggling concerns",
+      "description": "Huang's remarks to US lawmakers come just days after he admitted that the firm's AI chips were smuggled into China, fuelling concerns over national security.",
+      "url": "https://www.bbc.co.uk/news/articles/cmglr31p7w87o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Fri, 11 Dec 2026 02:42:20 GMT"
     },
     {
       "source": "BBC",
-      "title": "Fed raises interest rates as Trump demands a cut - here's what it means",
-      "description": "The Federal Reserve's interest rate decisions affect everything from mortgages to car loans",
-      "url": "https://www.bbc.co.uk/news/articles/cr15jxzv4w24o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Wed, 09 Dec 2026 21:05:59 GMT"
+      "title": "Who is Time Person of The Year Dario Amodei?",
+      "description": "It comes as advances made by AI are triggering increased concerns about the technology.",
+      "url": "https://www.bbc.co.uk/news/articles/c6d71w0v1030o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Fri, 11 Dec 2026 04:44:15 GMT"
     }
   ],
   "reuters": [],
@@ -176,50 +189,50 @@
       "AI stocks": 0,
       "GLP-1": 0,
       "Iran oil": 0,
-      "Federal Reserve": 1,
+      "Federal Reserve": 0,
       "Bitcoin": 22
     },
     "trending_searches": []
   },
   "market": {
     "NASDAQ": {
-      "price": 24063.38,
-      "change_pct": 1.0,
+      "price": 23334.34,
+      "change_pct": -2.88,
       "symbol": "^IXIC"
     },
     "S&P 500": {
-      "price": 7258.07,
-      "change_pct": 0.49,
+      "price": 7046.57,
+      "change_pct": -2.9,
       "symbol": "^GSPC"
     },
     "道瓊斯": {
-      "price": 50735.17,
-      "change_pct": 0.62,
+      "price": 49148.59,
+      "change_pct": -3.13,
       "symbol": "^DJI"
     },
     "黃金": {
-      "price": 3793.6,
-      "change_pct": -0.22,
+      "price": 3751.3,
+      "change_pct": 0.15,
       "symbol": "GC=F"
     },
     "WTI 原油": {
-      "price": 81.68,
-      "change_pct": -0.4,
+      "price": 77.96,
+      "change_pct": -4.82,
       "symbol": "CL=F"
     },
     "比特幣": {
-      "price": 47928.94,
-      "change_pct": -4.94,
+      "price": 46809.56,
+      "change_pct": -0.14,
       "symbol": "BTC-USD"
     },
     "英鎊/美元": {
       "price": 1.3,
-      "change_pct": -0.03,
+      "change_pct": -0.7,
       "symbol": "GBPUSD=X"
     },
     "美元/人民幣": {
-      "price": 6.67,
-      "change_pct": -0.02,
+      "price": 6.68,
+      "change_pct": 0.04,
       "symbol": "CNY=X"
     }
   }
