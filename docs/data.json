@@ -1,137 +1,144 @@
 {
-  "date": "2026年12月13日",
-  "date_iso": "2026-12-13",
-  "generated_at": "2026-12-13T16:21:12.708982+08:00",
+  "date": "2026年12月14日",
+  "date_iso": "2026-12-14",
+  "generated_at": "2026-12-14T16:51:47.155857+08:00",
   "newsapi": [
     {
       "source": {
-        "id": "the-wall-street-journal",
-        "name": "The Wall Street Journal"
+        "id": null,
+        "name": "Gothamist"
       },
-      "author": "WSJ",
-      "title": "SoftBank Sold Data-Center Startup Over Possible Alice Huang Link - WSJ",
-      "description": null,
-      "url": "https://www.wsj.com/tech/softbank-sold-data-center-startup-over-possible-alice-huang-link-17683e1e",
-      "urlToImage": null,
-      "publishedAt": "2026-12-12T04:40:15Z",
-      "content": null
-    },
-    {
-      "source": {
-        "id": "nbc-news",
-        "name": "NBC News"
-      },
-      "author": "Steve Kopack",
-      "title": "‘Unusual’ cyber activity causes states to take health insurance marketplaces offline - NBC News",
-      "description": "A cybersecurity issue on Friday led to the health care insurance marketplace websites across multiple states being taken offline.",
-      "url": "https://www.nbcnews.com/tech/security/unusual-cyber-activity-causes-states-take-health-insurance-marketplace-rcna614175",
-      "urlToImage": "https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1200-630,f_auto,q_auto:best/rockcms/2026-12/261203-ai-cybersecurity-mb-0801-babc0b.jpg",
-      "publishedAt": "2026-12-12T03:33:00Z",
-      "content": "A cybersecurity issue on Friday led to the health care insurance marketplace websites across multiple states being taken offline.\r\nAs of Friday night, at least nine states websites were showing error… [+3443 chars]"
-    },
-    {
-      "source": {
-        "id": "the-washington-post",
-        "name": "The Washington Post"
-      },
-      "author": "Cat Zakrzewski",
-      "title": "Trump orders accelerated effort to use AI to protect against cyberattacks - The Washington Post",
-      "description": "Increasingly sophisticated AI models can identify vulnerabilities, allowing hackers to launch attacks on an unprecedented scale.",
-      "url": "https://www.washingtonpost.com/politics/2026/12/11/trump-orders-accelerated-ai-effort-protect-against-cyberattacks/",
-      "urlToImage": "https://www.washingtonpost.com/wp-apps/imrs.php?src=https%3A%2F%2Farc-anglerfish-washpost-prod-washpost.s3.amazonaws.com%2Fpublic%2FEBO2S6O55EXMISTVYRQYBNF75U_size-normalized.jpg&w=1200",
-      "publishedAt": "2026-12-12T03:13:02Z",
-      "content": "Rep.-elect Anthony Constantino, who has built an online brand of hostility toward journalists, directed expletive-laden rants at a reporter who was asking about his rap album collaborators criminal r… [+1564 chars]"
+      "author": "https://gothamist.com/staff/stephen-nessen",
+      "title": "We hardly knew Z: MTA announces big changes to J train service - Gothamist",
+      "description": "The Z train will be retired entirely, and the J express is being eliminated, joining the 9 train in the great trainyard in the sky.",
+      "url": "https://gothamist.com/news/we-hardly-knew-z-mta-announces-big-changes-to-j-train-service",
+      "urlToImage": "https://api-prod.gothamist.com/images/362852/fill-1200x650|format-webp|webpquality-85/",
+      "publishedAt": "2026-12-13T01:15:00Z",
+      "content": "J train riders had better start getting their steps in theyll soon be doing their own version of the G train shuffle.\r\nStarting next spring, the MTA will begin running some shorter J trains at night … [+3432 chars]"
     },
     {
       "source": {
         "id": null,
-        "name": "TheStreet"
+        "name": "Rochester Democrat and Chronicle"
       },
-      "author": "Faizan Farooque",
-      "title": "Amazon's $5 delivery warning puts shoppers on alert - Yahoo Finance",
-      "description": "A Dec. 17 vote could significantly affect one of the retailer’s most popular services.",
-      "url": "https://www.thestreet.com/investing/amazons-5-dollar-delivery-warning",
-      "urlToImage": "https://s.yimg.com/lo/mysterio/api/dfafa0f5dbb3945dd2067402a22d9adcdc30b933b0ef677b4f76100b15612fc7/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthestreet_881%2Ff2f172216ed4730e038a242a2ad5c7db.jpg",
-      "publishedAt": "2026-12-12T01:37:00Z",
-      "content": "For millions of Americans, an Amazon Prime membership is now a routine family cost.\r\nThe membership costs $139 a year and lets customers buy everything from household goods to gadgets without paying … [+5093 chars]"
+      "author": "Victoria E. Freile",
+      "title": "Powerball winning numbers for Saturday, Dec. 12, 2026 - Democrat and Chronicle",
+      "description": "The Powerball jackpot was an estimated $20 million with a cash option of $8.6 million for Saturday night's drawing, according to the Powerball website.",
+      "url": "https://www.democratandchronicle.com/story/news/2026/12/12/powerball-winning-numbers-saturday-dec-12-2026/93205538007/",
+      "urlToImage": "https://www.democratandchronicle.com/gcdn/authoring/authoring-images/2026/04/02/PNJM/89429677007-20251223-t-231802-z-1121805438-rc-2-mmiafatag-rtrmadp-3-usapowerball.JPG?crop=4719,2656,x0,y245&width=3200&height=1802&format=pjpg&auto=webp",
+      "publishedAt": "2026-12-13T01:00:00Z",
+      "content": "The Powerball jackpot was an estimated $20 million with a cash option of $8.6 million for Saturday night's drawing, according to the Powerball website.\r\nPowerball winning numbers for Saturday, Dec. 1… [+2188 chars]"
     },
     {
       "source": {
         "id": null,
-        "name": "Fox Business"
+        "name": "BBC News"
       },
-      "author": "Landon Mion",
-      "title": "More than 31 million Nutribullet blenders recalled for burn, cut risks - Fox Business",
-      "description": "More than 31 million Nutribullet blenders were recalled over burn and laceration hazards and more than 330 reported injuries since 2012, regulators say.",
-      "url": "https://www.foxbusiness.com/economy/more-31-million-nutribullet-blenders-recalled-burn-cut-risks",
-      "urlToImage": "https://a57.foxnews.com/static.foxbusiness.com/foxbusiness.com/content/uploads/2026/12/0/0/nutribullet-blender-recall.png?ve=1&tl=1",
-      "publishedAt": "2026-12-12T01:17:39Z",
-      "content": "More than 31 million Nutribullet personal blenders are facing a recall in the U.S. over potential burn and laceration hazards, according to federal regulators.\r\nCapital Brands' recall affects about 3… [+2546 chars]"
+      "author": null,
+      "title": "China unemployment: A top student applies for 500 jobs but lands none - BBC",
+      "description": "For Chinese graduates, the belief that degrees will lead to a better life is crumbling in a slowing economy.",
+      "url": "https://www.bbc.com/news/articles/crwy4kgk9q32o",
+      "urlToImage": "https://ichef.bbci.co.uk/news/1024/branded_news/5425/live/63aaf7f0-f633-11f1-a11e-7d1d67700488.jpg",
+      "publishedAt": "2026-12-12T22:59:55Z",
+      "content": "So she began taking short-term jobs at different factories, reviewing the work, the hours, accommodation, toilets and canteen food. Last year she and another graduate, Xiao Yan, set up an agency matc… [+33 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Newser"
+      },
+      "author": "Jenn Gidman",
+      "title": "Homeowners Fight Invasive Plant That's 'Like Herpes' - Newser",
+      "description": "Aggressive hydrilla growth in Texas' Lake Austin spurs costly cleanups, carp release efforts",
+      "url": "https://www.newser.com/story/401363/homeowners-fight-invasive-plant-thats-like-herpes.html",
+      "urlToImage": "https://cdn.newser.com/image/1729518-12-20261212171302.jpeg",
+      "publishedAt": "2026-12-12T22:43:00Z",
+      "content": "Lake Austin homeowners are finding out just how costly a stubborn plant can be. The Wall Street Journal reports that hydrilla—an invasive aquatic weed that can form floating mats thick enough to stop… [+1380 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Medical Xpress"
+      },
+      "author": null,
+      "title": "Short-course immunotherapy eliminates detectable multiple myeloma in 92% of patients in clinical trial - Medical Xpress",
+      "description": "A short course of immunotherapy eliminated detectable residual cancer in 92% of patients with multiple myeloma in a phase 2 clinical trial led by researchers at Sylvester Comprehensive Cancer Center at the University of Miami Miller School of Medicine. All 10…",
+      "url": "https://medicalxpress.com/news/2026-12-short-immunotherapy-multiple-myeloma-patients.html",
+      "urlToImage": "https://scx2.b-cdn.net/gfx/news/hires/2026/multiple-myeloma-1.jpg",
+      "publishedAt": "2026-12-12T22:00:04Z",
+      "content": "A short course of immunotherapy eliminated detectable residual cancer in 92% of patients with multiple myeloma in a phase 2 clinical trial led by researchers at Sylvester Comprehensive Cancer Center … [+6008 chars]"
     }
   ],
   "bbc": [
     {
       "source": "BBC",
-      "title": "Volunteers give mattresses and food to those displaced by Serbian blast",
-      "description": "Thousands of people evacuated from the area around Barič were asked late on Saturday to stay away from their homes due to a potential risk of further explosions.",
-      "url": "https://www.bbc.co.uk/news/videos/cw0k6myvv1ldo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Sun, 13 Dec 2026 00:02:27 GMT"
+      "title": "China earthquake kills 61 as rescuers search for survivors in freezing weather",
+      "description": "Dozens are believed to be trapped as the quake in Gansu collapsed buildings and homes.",
+      "url": "https://www.bbc.co.uk/news/articles/c6p9d30727jro?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Mon, 14 Dec 2026 05:33:36 GMT"
     },
     {
       "source": "BBC",
-      "title": "Serbia explosion survivors describe waking to screams and blasts rocking homes",
-      "description": "Three days of national mourning have been declared after the overnight explosion in Barič near Belgrade.",
-      "url": "https://www.bbc.co.uk/news/articles/crjeqjz25z27o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Sat, 12 Dec 2026 19:36:43 GMT"
+      "title": "Burnham will call out Putin if he joins G20 via video",
+      "description": "The prime minister says he will demand an immediate ceasefire in Ukraine in any meeting with the Russian president.",
+      "url": "https://www.bbc.co.uk/news/articles/cmwy0zje01glo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Mon, 14 Dec 2026 08:13:56 GMT"
     },
     {
       "source": "BBC",
-      "title": "Family of slain chef Liang Jie Cai calls for unity as rallies honour him across US",
-      "description": "More than 100 rallies were held on Saturday in at least 84 cities as protesters demanded accountability for the killing of \"Jacky\" and better public safety.",
-      "url": "https://www.bbc.co.uk/news/articles/c9n70n1j32m6o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Sun, 13 Dec 2026 00:13:23 GMT"
+      "title": "Nigeria ranks world's second-deadliest conflict nation after Ukraine",
+      "description": "Violence has also raised concerns ahead of the January 2027 presidential election.",
+      "url": "https://www.bbc.co.uk/news/articles/crvg2yvdxqx8o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Mon, 14 Dec 2026 06:38:01 GMT"
     },
     {
       "source": "BBC",
-      "title": "500 applications and no luck: A top student's battle to find a job in China",
-      "description": "For Chinese graduates, the belief that degrees will lead to a better life is crumbling in a slowing economy.",
-      "url": "https://www.bbc.co.uk/news/articles/crwy4kgk9q32o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Sat, 12 Dec 2026 22:59:55 GMT"
+      "title": "Trump to host new Israeli PM in Florida next week",
+      "description": "It will be the first meeting with Trump the since the former military chief won enough support from Israeli MPs to form a government on Thursday.",
+      "url": "https://www.bbc.co.uk/news/articles/cqn7046m1k77o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Mon, 14 Dec 2026 05:17:58 GMT"
     },
     {
       "source": "BBC",
-      "title": "'My world fell apart' - Cuban migrant deported by US to Central African Republic",
-      "description": "The BBC's Tom Bateman looks at the impact of the Trump administration's so-called third country deportations programme, which deports migrants to countries they have no ties to.",
-      "url": "https://www.bbc.co.uk/news/videos/cq4gn63p2d35o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Sun, 13 Dec 2026 04:13:21 GMT"
+      "title": "Serbia explosion death toll rises to 14 as thousands still displaced",
+      "description": "The cause of the blast in Barič, which injured more than 1,700 people, remains unclear and officials have warned against speculation.",
+      "url": "https://www.bbc.co.uk/news/articles/cm4gn5dd5w29o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Sun, 13 Dec 2026 20:59:41 GMT"
     },
     {
       "source": "BBC",
-      "title": "Escaped tiger recaptured alive in India after a week on loose",
-      "description": "The escaped tiger triggered an intensive search using elephants, armed commandos, thermal drones and even live goats.",
-      "url": "https://www.bbc.co.uk/news/articles/c6eq4ee2e997o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Sun, 13 Dec 2026 02:25:54 GMT"
+      "title": "Somalia's national airline takes off again after 35 years on the ground",
+      "description": "Its return is part of wider efforts to rebuild Somalia's transport infrastructure and reconnect the country with the world.",
+      "url": "https://www.bbc.co.uk/news/articles/cq39gmrkx92do?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Mon, 14 Dec 2026 05:18:43 GMT"
     },
     {
       "source": "BBC",
-      "title": "Belgium's prime minister resigns after failed budget negotiations",
-      "description": "Bart De Wever quits after months of failed negotiations over the country's budget.",
-      "url": "https://www.bbc.co.uk/news/articles/c9772g3v4ng6o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Sat, 12 Dec 2026 19:03:04 GMT"
+      "title": "A year on from Bondi shooting, a divided Australia looks for hope",
+      "description": "Australia's image of itself - a harmonious, safe nation - remains shattered by the tragedy.",
+      "url": "https://www.bbc.co.uk/news/articles/c3dx1e4l99yno?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Sun, 13 Dec 2026 19:02:42 GMT"
     },
     {
       "source": "BBC",
-      "title": "Gaza doctors save baby delivered from mother killed in Israeli air strike",
-      "description": "The latest attacks have shattered a sense of cautious optimism at the arrival of Israel's new prime minister Gadi Eisenkot.",
-      "url": "https://www.bbc.co.uk/news/articles/c6y4jkvm2lkvo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Sat, 12 Dec 2026 12:44:39 GMT"
+      "title": "Israel's new foreign minister says suffering of Gazans is 'human tragedy'",
+      "description": "In his first major speech, Yair Lapid says the plight of Palestinians in the Strip \"contributed nothing to Israel's security\".",
+      "url": "https://www.bbc.co.uk/news/articles/c6p9d3n7981ro?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Sun, 13 Dec 2026 18:45:13 GMT"
     },
     {
       "source": "BBC",
-      "title": "Palace warning over Andrew bankers' North Korea links",
-      "description": "The Palace relayed information about ex-Prince Andrew's business associates to a foreign government.",
-      "url": "https://www.bbc.co.uk/news/articles/c64gnyz3ryepo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Sun, 13 Dec 2026 06:01:25 GMT"
+      "title": "BP agrees $3.6bn deal to exit North Sea after 60 years",
+      "description": "The move is likely to trigger fresh debate about Britain's energy strategy and the future of its oil and gas industry.",
+      "url": "https://www.bbc.co.uk/news/articles/c9zr5zyk16r5o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Mon, 14 Dec 2026 08:45:52 GMT"
+    },
+    {
+      "source": "BBC",
+      "title": "Anthropic boss says 'we don't know how' AI models work",
+      "description": "\"It's a little bit more like growing a plant than it is like designing a bridge,\" Amodei told the BBC's US news partner CBS.",
+      "url": "https://www.bbc.co.uk/news/articles/cr0qjxl5dkwdo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Mon, 14 Dec 2026 04:45:19 GMT"
     },
     {
       "source": "BBC",
@@ -142,45 +149,38 @@
     },
     {
       "source": "BBC",
+      "title": "'There's no stigma in asking': How to split the cost of Christmas dinner without falling out",
+      "description": "Sharing the cost can ease the financial burden, but asking guests to chip in may feel awkward.",
+      "url": "https://www.bbc.co.uk/news/articles/cm62p4rgnndeo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Mon, 14 Dec 2026 00:01:45 GMT"
+    },
+    {
+      "source": "BBC",
+      "title": "A £22 pigeon cap reveals how Britain's museums are changing - and embracing 'vibes'",
+      "description": "Museums have changed over the last 20 years, with an arguably greater focus on parties, shops and experiences.",
+      "url": "https://www.bbc.co.uk/news/articles/cw80820g2ppko?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Sun, 13 Dec 2026 00:03:30 GMT"
+    },
+    {
+      "source": "BBC",
+      "title": "Palace warning over Andrew bankers' North Korea links",
+      "description": "The Palace relayed information about ex-Prince Andrew's business associates to a foreign government.",
+      "url": "https://www.bbc.co.uk/news/articles/c64gnyz3ryepo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Sun, 13 Dec 2026 06:01:25 GMT"
+    },
+    {
+      "source": "BBC",
+      "title": "Should India's bank customers be worried about their money?",
+      "description": "Global attacks are fuelling customer fears, even as lenders strengthen safeguards.",
+      "url": "https://www.bbc.co.uk/news/articles/c6lym1534vj5o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Sun, 13 Dec 2026 23:34:11 GMT"
+    },
+    {
+      "source": "BBC",
       "title": "How to keep your parcels safe from thieves ahead of Christmas",
       "description": "Experts share tips on how to prevent doorstep parcel theft and what to do if your parcel is stolen.",
       "url": "https://www.bbc.co.uk/news/articles/cm8x028v5l2yo?at_medium=RSS&at_campaign=rss",
       "publishedAt": "Sun, 13 Dec 2026 01:30:35 GMT"
-    },
-    {
-      "source": "BBC",
-      "title": "Ryanair and Jet2 hit by data breach on 575,000 passengers",
-      "description": "Ryanair said the data breach was on about 500,000 passengers while Jet2 said 75,000 customers had their \"limited personal data\" impacted",
-      "url": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Sat, 12 Dec 2026 11:14:55 GMT"
-    },
-    {
-      "source": "BBC",
-      "title": "Jensen Huang was unsure if he had security clearance. How is that possible?",
-      "description": "The Nvidia boss's testimony to US lawmakers has raised more questions over his approach to national security issues.",
-      "url": "https://www.bbc.co.uk/news/articles/c3qj51gwwv2eo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Fri, 11 Dec 2026 21:49:15 GMT"
-    },
-    {
-      "source": "BBC",
-      "title": "Why packaging is becoming collectable",
-      "description": "Packaging is becoming more elaborate as shoppers look for something to keep or to show off online.",
-      "url": "https://www.bbc.co.uk/news/articles/cv4g171z0e99o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Fri, 11 Dec 2026 00:02:31 GMT"
-    },
-    {
-      "source": "BBC",
-      "title": "UK economy stalls in October but overall growth robust",
-      "description": "The economy failed to grow in October, which was weaker than analysts had expected.",
-      "url": "https://www.bbc.co.uk/news/articles/c34gnyrvexzpo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Fri, 11 Dec 2026 10:07:51 GMT"
-    },
-    {
-      "source": "BBC",
-      "title": "Lego owner set to take over UK theme park giant",
-      "description": "Lego parent company Kirkbi is set to acquire the 52.5% of Merlin shares it does not already own.",
-      "url": "https://www.bbc.co.uk/news/articles/cmn50nrwykewo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Sat, 12 Dec 2026 07:25:38 GMT"
     }
   ],
   "reuters": [],
@@ -190,7 +190,7 @@
       "GLP-1": 1,
       "Iran oil": 0,
       "Federal Reserve": 0,
-      "Bitcoin": 29
+      "Bitcoin": 43
     },
     "trending_searches": []
   },
@@ -211,28 +211,28 @@
       "symbol": "^DJI"
     },
     "黃金": {
-      "price": 3743.7,
-      "change_pct": 0.0,
+      "price": 3709.3,
+      "change_pct": -0.92,
       "symbol": "GC=F"
     },
     "WTI 原油": {
-      "price": 77.2,
-      "change_pct": 0.0,
+      "price": 77.92,
+      "change_pct": 0.93,
       "symbol": "CL=F"
     },
     "比特幣": {
-      "price": 48435.33,
-      "change_pct": 1.75,
+      "price": 47033.38,
+      "change_pct": -1.16,
       "symbol": "BTC-USD"
     },
     "英鎊/美元": {
       "price": 1.29,
-      "change_pct": -1.01,
+      "change_pct": -0.15,
       "symbol": "GBPUSD=X"
     },
     "美元/人民幣": {
-      "price": 6.68,
-      "change_pct": 0.03,
+      "price": 6.69,
+      "change_pct": 0.16,
       "symbol": "CNY=X"
     }
   }
