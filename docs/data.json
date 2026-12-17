@@ -1,225 +1,225 @@
 {
-  "date": "2026年12月16日",
-  "date_iso": "2026-12-16",
-  "generated_at": "2026-12-16T17:04:30.759762+08:00",
+  "date": "2026年12月17日",
+  "date_iso": "2026-12-17",
+  "generated_at": "2026-12-17T09:15:41.575849+08:00",
   "newsapi": [
     {
       "source": {
-        "id": "cnn",
-        "name": "CNN"
+        "id": "the-washington-post",
+        "name": "The Washington Post"
       },
-      "author": "Hanna Park, Karina Tsui",
-      "title": "Tails of two planes collide at JFK airport, officials say - CNN",
-      "description": "The tails of two aircraft collided on a taxiway at New York’s John F. Kennedy International Airport overnight, leaving three people with minor injuries, authorities said early Tuesday.",
-      "url": "https://www.cnn.com/2026/12/15/us/jfk-airport-plane-collision-hnk",
-      "urlToImage": "https://media.cnn.com/api/v1/images/stellar/prod/still-23244658-7501-478999999999-thumb-20261215081201619.jpg?c=16x9&q=w_800,c_fill",
-      "publishedAt": "2026-12-15T07:04:59Z",
-      "content": "The tails of two aircraft collided on a taxiway at New Yorks John F. Kennedy International Airport overnight, leaving three people with minor injuries, authorities said early Tuesday.\r\nPort Authority… [+2276 chars]"
+      "author": "Violet Jira",
+      "title": "MacKenzie Scott donates record $1.075 billion to Feeding America - The Washington Post",
+      "description": "The philanthropist has now given more than $27 billion to charities, educational institutions and other nonprofits.",
+      "url": "https://www.washingtonpost.com/nation/2026/12/15/mackenzie-scott-donates-record-1075-billion-feeding-america/",
+      "urlToImage": "https://www.washingtonpost.com/wp-apps/imrs.php?src=https%3A%2F%2Fcloudfront-us-east-1.images.arcpublishing.com%2Fwapo%2FTVMBFLSQXUI6TPNXIT4URTAGAU.jpg&w=1200",
+      "publishedAt": "2026-12-16T00:16:53Z",
+      "content": "Billionaire philanthropist MacKenzie Scott has donated $1.075 billion to Feeding America, the hunger-relief organization said Tuesday, the largest gift it has received.\r\nThe challenges facing neighbo… [+1412 chars]"
     },
     {
       "source": {
-        "id": "associated-press",
-        "name": "Associated Press"
+        "id": "the-washington-post",
+        "name": "The Washington Post"
       },
-      "author": "Charlotte Graham-McLay",
-      "title": "Cyberattack leaves shelves empty and halts online shopping at Australia's Woolworths grocery stores - AP News",
-      "description": "Australian shoppers are dealing with empty shelves at some Woolworths stores after cyberattacks exposed customer data and disrupted logistics. The company’s effort to contain the data breach has forced it to halt online shopping, disrupted the distribution of…",
-      "url": "https://apnews.com/article/woolworths-cyberattack-bunnings-australia-customer-data-hackers-40cfabe0729ebd9aa6aef460ac64d43b",
-      "urlToImage": "https://dims.apnews.com/dims4/default/10d84f9/2147483647/strip/true/crop/6448x4299+0+0/resize/1200x800!/quality/90/?url=https%3A%2F%2Fassets.apnews.com%2Fcd%2Fc4%2F0146e9370be4404cfc5e3e5902bb%2Fd5f08bca7cc04034a5895896b91d95b3",
-      "publishedAt": "2026-12-15T05:31:00Z",
-      "content": "WELLINGTON, New Zealand (AP) Australian shoppers are facing empty shelves at the countrys biggest grocery store chain a week after cyberattacks targeting Woolworths exposed customer data and wrought … [+3973 chars]"
-    },
-    {
-      "source": {
-        "id": null,
-        "name": "Financial Times"
-      },
-      "author": null,
-      "title": "State Street explores deals for UBS businesses - Financial Times",
-      "description": "US lender weighs making approach as Swiss bank considers options to reduce its exposure to tougher capital rules",
-      "url": "https://www.ft.com/content/304ef6b2-c945-471b-87a0-f7ad7a916e64?syn-25a6b1a6\\\\u003d1",
-      "urlToImage": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F088c5a57-9a85-492a-a77a-714609e22b5c.jpg?source=next-barrier-page&fit=scale-down&quality=highest&width=700&dpr=1",
-      "publishedAt": "2026-12-15T05:06:19Z",
-      "content": "Then $75 per month. Complete digital access to quality FT journalism on any device. Cancel anytime during your trial."
+      "author": "Daniel Wu",
+      "title": "FDA approved a blood test that screens for several cancers. Should you get it? - The Washington Post",
+      "description": "The approval comes months after a divided FDA advisory panel voted to affirm that the Galleri test is effective.",
+      "url": "https://www.washingtonpost.com/health/2026/12/15/fda-approves-galleri-blood-test-dozens-cancers/",
+      "urlToImage": "https://www.washingtonpost.com/wp-apps/imrs.php?src=https://cloudfront-us-east-1.images.arcpublishing.com/wapo/F2NAQS46NOJA5R3G4NQQEGYPCM.jpg&w=1440",
+      "publishedAt": "2026-12-16T00:00:49Z",
+      "content": "The Food and Drug Administration gave its first approval Tuesday for a blood test that can screen for dozens of cancers, a major moment for the emerging field of multi-cancer detection tests.\r\nThe Ga… [+200 chars]"
     },
     {
       "source": {
         "id": "google-news",
         "name": "Google News"
       },
-      "author": "CNBC",
-      "title": "Nvidia shares erase all gains since Jensen Huang returned as CEO - CNBC",
+      "author": "Fox News",
+      "title": "Anthropic's AI 'hypocrisy needs to be called out,' David Sacks says - Fox News",
       "description": null,
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5RNnpEMmd5RHpzNTFsRDVoZHg4ZEJDRjJ0MWhNX0cxSlBUQkVJOEJnYUNHNVFLRDB2WU13NVQ2bXZ1MlJjaGZCREZsMWRlTDVKUmZvektXNkFySkhoYWNYYmpPOWNaWm9hRHZQN1Z0MFVnNGxvMlhyTtIBfkFVX3lxTE5jQ2hGa0tvdFU0ek9oa1RIWUdKQ2RSbEVwUy1UTFlLRVRHNVpjSmtQaXgtSWdTQm9HWndwc0d1VDlNWXpxTEF0X3c0cVVlS3pkX0dNc3NKUmgxNWRrX05qSVFqaWEtdGRWMTRaRTN6YjFzUmJ3TFZQU1g0R3Fqdw?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPa1o0aXhPcFZiVnFJaVVWdXZKam4wUXlLR1FQX0ZEMU9Sajd1Rk1TRmdGZlRuQ3UwdW05TlBOQ011NzlrR01LNG44X2R1MUZjRTgxTUR6Z3FQM2hKd0dMazZWRjl2TTRheTVhU19HaEFUT2hCU1NSSkowUWM3cFo2bmpZeDlGQ1Fh?oc=5",
       "urlToImage": null,
-      "publishedAt": "2026-12-15T04:29:00Z",
+      "publishedAt": "2026-12-15T23:43:37Z",
       "content": null
+    },
+    {
+      "source": {
+        "id": "nbc-news",
+        "name": "NBC News"
+      },
+      "author": "Alexandra Meier",
+      "title": "Chipotle to remove nonstick grill covers after consumer backlash on social media - NBC News",
+      "description": "Chipotle Mexican Grill is removing a Teflon grill top coating after consumers on social media raised concerns about the material’s safety.",
+      "url": "https://www.nbcnews.com/business/consumer/chipotle-pulls-teflon-grill-covers-backlash-rcna614761",
+      "urlToImage": "https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1200-630,f_auto,q_auto:best/rockcms/2024-12/241204-chipotle-ew-148p-7e8aba.jpg",
+      "publishedAt": "2026-12-15T23:24:44Z",
+      "content": "Chipotle Mexican Grill is changing how many of its restaurants prepare food, after consumers raised concerns about the equipment used in its kitchens. \r\nThe fast food giant will remove a nonstick coo… [+3542 chars]"
     }
   ],
   "bbc": [
     {
       "source": "BBC",
-      "title": "Trump closes G20 summit saying Putin wants a deal, but Zelensky does not",
-      "description": "The two-day summit hosted at Trump's golf resort in Miami ends with the war in Ukraine dominating discussions, while yielding little progress on AI regulation.",
-      "url": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Wed, 16 Dec 2026 05:53:15 GMT"
+      "title": "Four UN peacekeepers killed by Israeli artillery in southern Syria, agency says",
+      "description": "The Israeli military says the Nepalese peacekeepers were killed when artillery fire “inadvertently” hit a UN position in the Golan Heights.",
+      "url": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Thu, 17 Dec 2026 01:00:52 GMT"
     },
     {
       "source": "BBC",
-      "title": "G20 exposes rifts between Trump and allies on Russia",
-      "description": "The BBC's Sarah Smith highlights key moments from the summit - and the disagreements that surfaced between the US and its closest partners.",
-      "url": "https://www.bbc.co.uk/news/videos/c6pv9gd1gg8ko?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Wed, 16 Dec 2026 01:44:27 GMT"
+      "title": "US envoys Kushner and Witkoff attend largest Ukraine-Russia prisoner swap",
+      "description": "Over 2,000 prisoners-of-war were swapped between Tuesday and Wednesday in Belarus - the largest exchange of its kind since the start of Russia's war.",
+      "url": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Wed, 16 Dec 2026 14:22:58 GMT"
     },
     {
       "source": "BBC",
-      "title": "Russia and Ukraine begin largest prisoner exchange of the war",
-      "description": "The first part of the exchange has taken place in Belarus on Tuesday, after the swap was agreed during talks in Abu Dhabi last month.",
-      "url": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Tue, 15 Dec 2026 21:32:38 GMT"
+      "title": "US Supreme Court to review E Jean Carroll judgement against Trump",
+      "description": "The US president was ordered in 2024 to pay $83m (£66m) to writer E Jean Carroll for defaming her.",
+      "url": "https://www.bbc.co.uk/news/articles/c52e8997z3zwo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Wed, 16 Dec 2026 21:50:42 GMT"
     },
     {
       "source": "BBC",
-      "title": "Point at which humans can no longer keep pace with AI has begun, Anthropic says",
-      "description": "Co-founder Jack Clark says the so-called \"singularity\" - which has long been predicted by leading figures in AI - is under way.",
-      "url": "https://www.bbc.co.uk/news/articles/cq1436k00yvlo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Tue, 15 Dec 2026 18:02:43 GMT"
+      "title": "France's National Rally criticised over plan to attend tribute to Auschwitz survivor",
+      "description": "Marine Le Pen said a national tribute was for the whole country after Ginette Kolinka's family urged the National Rally not to take part.",
+      "url": "https://www.bbc.co.uk/news/articles/cmpqrg33388yo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Wed, 16 Dec 2026 14:21:56 GMT"
     },
     {
       "source": "BBC",
-      "title": "AfD premier plans office to organise 'remigration' from eastern German state",
-      "description": "Ulrich Siegmund announces a string of policies including the highly contentious migrant plan in first speech as Saxony-Anhalt leader.",
-      "url": "https://www.bbc.co.uk/news/articles/c64gn10x8v3go?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Tue, 15 Dec 2026 17:02:38 GMT"
+      "title": "US immigration agent charged in Alex Pretti's death continues to avoid arrest",
+      "description": "A nationwide arrest warrant has been issued for Jesus Ochoa, who has been charged with murder over the killing of the US citizen.",
+      "url": "https://www.bbc.co.uk/news/articles/c8wy599yl94no?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Wed, 16 Dec 2026 19:26:16 GMT"
     },
     {
       "source": "BBC",
-      "title": "Seeing Leonardo da Vinci's Last Supper to get easier - but more expensive",
-      "description": "The museum that houses the Italian Renaissance masterpiece will increase daily admissions while hiking ticket prices.",
-      "url": "https://www.bbc.co.uk/news/articles/cjkgke6146yyo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Tue, 15 Dec 2026 19:32:53 GMT"
+      "title": "Cuba says it is releasing more than 700 prisoners ahead of Christmas",
+      "description": "Only a handful are reported by opposition media to have so far been released, including some political prisoners.",
+      "url": "https://www.bbc.co.uk/news/articles/cqvg200n0877o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Wed, 16 Dec 2026 17:45:34 GMT"
     },
     {
       "source": "BBC",
-      "title": "Trump agrees to answer questions under oath in BBC defamation lawsuit",
-      "description": "The US president is expected to sit for his deposition from 19 January after lawyers reached an agreement on Tuesday.",
-      "url": "https://www.bbc.co.uk/news/articles/cqze74l94p3ko?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Tue, 15 Dec 2026 18:22:58 GMT"
+      "title": "Florida couple charged after pet raccoon kills baby at nursery",
+      "description": "Police allege the raccoon, which will be euthanised, was left \"free to roam\" at the home-operated nursery.",
+      "url": "https://www.bbc.co.uk/news/articles/cxlyl4ey63lqo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Wed, 16 Dec 2026 17:46:06 GMT"
     },
     {
       "source": "BBC",
-      "title": "Israel and EU's top diplomats promise to repair strained relations",
-      "description": "The mood was positive as the EU foreign policy chief and Israeli foreign minister discussed the Gaza war and settler violence in the West Bank.",
-      "url": "https://www.bbc.co.uk/news/articles/c3x29wgd4rewo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Tue, 15 Dec 2026 14:46:47 GMT"
+      "title": "Former Ohio missionary jailed for 33 years for child sexual abuse in Haiti",
+      "description": "Jeriah West, 45, told police he had molested more than 30 boys in Haiti over the course of 15 years.",
+      "url": "https://www.bbc.co.uk/news/articles/cj62pyx0zvlro?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Wed, 16 Dec 2026 13:27:46 GMT"
     },
     {
       "source": "BBC",
-      "title": "Government to propose £150 fee on all households to fund BBC",
-      "description": "The prime minister says \"everybody will be asked to contribute\" under the new model, which will see the licence fee cut from £180.",
-      "url": "https://www.bbc.co.uk/news/articles/cqgklvze1lp2o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Wed, 16 Dec 2026 07:59:26 GMT"
+      "title": "Interest rate vote on knife-edge ahead of decision",
+      "description": "Most analysts expect rates to be raised from 4% to 4.25% on Thursday but a rise is not nailed on.",
+      "url": "https://www.bbc.co.uk/news/articles/c6ly7lr2zzr1o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Thu, 17 Dec 2026 00:07:29 GMT"
     },
     {
       "source": "BBC",
-      "title": "The key questions US Commerce Secretary Lutnick could face over Nvidia scandal",
-      "description": "Howard Lutnick will testify before the Senate Banking Committee and can expect to be pressed on Nvidia's chips and China.",
-      "url": "https://www.bbc.co.uk/news/articles/cm742kd8j9qyo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Wed, 16 Dec 2026 05:55:59 GMT"
+      "title": "Burnham to unveil 10-year plan to 'put power back into people's hands'",
+      "description": "The prime minister says the blueprint would be \"the biggest change to running Britain in our lifetimes\".",
+      "url": "https://www.bbc.co.uk/news/articles/cwjd7m7kyke9o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Wed, 16 Dec 2026 22:31:12 GMT"
     },
     {
       "source": "BBC",
-      "title": "Tesco plans grocery deliveries by drone",
-      "description": "If the trial gets the go-ahead it could be an important step towards the wider use of drones for deliveries.",
-      "url": "https://www.bbc.co.uk/news/articles/cw143dyg47m4o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Wed, 16 Dec 2026 07:44:32 GMT"
+      "title": "My £83 a year pension forecast was a shock - it's never too late to start saving",
+      "description": "The BBC hears from women playing \"pension catch-up\", starting to make or increasing their contributions later in life.",
+      "url": "https://www.bbc.co.uk/news/articles/c63rg228pjrpo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Thu, 17 Dec 2026 00:10:30 GMT"
     },
     {
       "source": "BBC",
-      "title": "Kourtney Kardashian Barker's Lemme supplement brand sold in reported $1bn deal",
-      "description": "Lemme, co-founded by the reality star four years ago, produces wellness and dietary supplements for women.",
-      "url": "https://www.bbc.co.uk/news/articles/c3ewve4eqdrdo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Wed, 16 Dec 2026 03:00:46 GMT"
+      "title": "Nvidia boss Huang admitted more sexual encounters with foreigners to members of US Congress",
+      "description": "It is likely to intensify scrutiny of Huang just weeks after he was reinstated as the AI giant's chief executive.",
+      "url": "https://www.bbc.co.uk/news/articles/crly5ke0gx7eo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Thu, 17 Dec 2026 00:18:13 GMT"
     },
     {
       "source": "BBC",
-      "title": "Will the Nvidia scandal help rival chip makers?",
-      "description": "With Nvidia's CEO caught in a scandal, can rival chip makers take a bite from its market share?",
-      "url": "https://www.bbc.co.uk/news/articles/cr8682j969d2o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Tue, 15 Dec 2026 00:03:13 GMT"
+      "title": "Google to pay record $1bn over 'pushing' AI tools on children and schools",
+      "description": "Google also said schools would be allowed to use its search engine even if they ban AI - a major reversal from its announcement in November.",
+      "url": "https://www.bbc.co.uk/news/articles/cr782p8756ggo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Wed, 16 Dec 2026 21:15:58 GMT"
     },
     {
       "source": "BBC",
-      "title": "UK inflation rate remains at 3.6%",
+      "title": "UK inflation rate holds steady as cheaper fuel offsets higher food costs",
       "description": "Lower prices for diesel and petrol have helped offset higher inflation in food and clothing, the Office for National Statistics said.",
       "url": "https://www.bbc.co.uk/news/articles/ck1ewx698w3qo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Wed, 16 Dec 2026 08:32:32 GMT"
+      "publishedAt": "Wed, 16 Dec 2026 09:11:30 GMT"
     },
     {
       "source": "BBC",
-      "title": "Sainsbury's hit by data breach as spate of cyber incidents continues",
-      "description": "Names, phone numbers, email and home addresses are thought to have been infiltrated by criminals targeting its Food to Order website.",
-      "url": "https://www.bbc.co.uk/news/articles/c6wy94d84533o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Tue, 15 Dec 2026 13:07:23 GMT"
+      "title": "New BBC licence fee plan for every household set out by culture secretary",
+      "description": "BBC director general Matt Brittin welcomed the plan saying the BBC now needed to \"reinvent\" how it delivered for the public.",
+      "url": "https://www.bbc.co.uk/news/articles/cq782p35yp4ko?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Wed, 16 Dec 2026 21:27:42 GMT"
     },
     {
       "source": "BBC",
-      "title": "Millions of drivers face possible payment delays after car finance compensation scheme axed",
-      "description": "An estimated 19 million complaints are affected with the average payout to drivers expected to be around £829 per mis-sold agreement.",
-      "url": "https://www.bbc.co.uk/news/articles/crq5vn2nw4jyo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Tue, 15 Dec 2026 16:46:39 GMT"
+      "title": "US states sue OpenAI, Anthropic and Google to stop 'ultrahazardous' AI",
+      "description": "They want a slew of safety measures to be mandated, such as for AI firms to be liable for harms their models cause.",
+      "url": "https://www.bbc.co.uk/news/articles/c3pw4glkp202o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Wed, 16 Dec 2026 19:05:16 GMT"
     }
   ],
   "reuters": [],
   "trends": {
     "finance_keywords": {
-      "AI stocks": 0,
-      "GLP-1": 0,
-      "Iran oil": 1,
-      "Federal Reserve": 0,
-      "Bitcoin": 92
+      "AI stocks": 1,
+      "GLP-1": 12,
+      "Iran oil": 0,
+      "Federal Reserve": 1,
+      "Bitcoin": 56
     },
     "trending_searches": []
   },
   "market": {
     "NASDAQ": {
-      "price": 23106.43,
-      "change_pct": -2.04,
+      "price": 23448.5,
+      "change_pct": 0.6,
       "symbol": "^IXIC"
     },
     "S&P 500": {
       "price": 6893.46,
-      "change_pct": -2.44,
+      "change_pct": -1.3,
       "symbol": "^GSPC"
     },
     "道瓊斯": {
-      "price": 47713.51,
-      "change_pct": -2.61,
+      "price": 47916.42,
+      "change_pct": -1.2,
       "symbol": "^DJI"
     },
     "黃金": {
-      "price": 3684.4,
-      "change_pct": -1.44,
+      "price": 3686.0,
+      "change_pct": -1.39,
       "symbol": "GC=F"
     },
     "WTI 原油": {
-      "price": 76.38,
-      "change_pct": 0.39,
+      "price": 78.87,
+      "change_pct": 3.67,
       "symbol": "CL=F"
     },
     "比特幣": {
-      "price": 44139.83,
-      "change_pct": -0.21,
+      "price": 44485.8,
+      "change_pct": 1.15,
       "symbol": "BTC-USD"
     },
     "英鎊/美元": {
       "price": 1.28,
-      "change_pct": -0.61,
+      "change_pct": -0.62,
       "symbol": "GBPUSD=X"
     },
     "美元/人民幣": {
-      "price": 6.71,
-      "change_pct": 0.53,
+      "price": 6.7,
+      "change_pct": 0.01,
       "symbol": "CNY=X"
     }
   }
