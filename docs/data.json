@@ -1,238 +1,225 @@
 {
-  "date": "2026年12月18日",
-  "date_iso": "2026-12-18",
-  "generated_at": "2026-12-18T07:18:53.282902+08:00",
+  "date": "2026年12月19日",
+  "date_iso": "2026-12-19",
+  "generated_at": "2026-12-19T07:18:25.874783+08:00",
   "newsapi": [
     {
       "source": {
-        "id": "the-washington-post",
-        "name": "The Washington Post"
-      },
-      "author": "Miriam Waldvogel",
-      "title": "States sue OpenAI, other AI firms alleging they launched dangerous technology - The Washington Post",
-      "description": "In sworn declarations, OpenAI employees claimed the company pushed to cut short safety tests before product releases.",
-      "url": "https://www.washingtonpost.com/technology/2026/12/16/openai-anthropic-google-others-sued-by-states-over-ai-safety/",
-      "urlToImage": "https://www.washingtonpost.com/wp-apps/imrs.php?src=https://cloudfront-us-east-1.images.arcpublishing.com/wapo/PHB7N6TQ3ND3VH2IUNTYO3RPEE.jpg&w=1440",
-      "publishedAt": "2026-12-16T22:02:38Z",
-      "content": "OpenAI pressed employees to cut downsafety tests before the launch of new artificial intelligence models, a former researcher alleged in a sworn declaration attached to a new lawsuit filed by four st… [+77 chars]"
-    },
-    {
-      "source": {
         "id": null,
-        "name": "CNBC"
+        "name": "Gothamist"
       },
-      "author": "Sean Conlon, Lee Ying Shan, Davis Giangiulio",
-      "title": "Dow jumps 200 points to snap 5-day slide; S&P 500 clings to 2026 gain as tech rebounds - CNBC",
-      "description": "The Dow Jones Industrial Average and Nasdaq Composite lost their 2026 gains in Tuesday's trading session.",
-      "url": "https://www.cnbc.com/2026/12/15/stock-market-today-live-updates.html",
-      "urlToImage": "https://image.cnbcfm.com/api/v1/image/108572265-17974387882026-12-16t163033z_1207300322_rc219pay2uiv_rtrmadp_0_usa-stocks.jpeg?v=1797438849&w=1920&h=1080",
-      "publishedAt": "2026-12-16T21:14:00Z",
-      "content": "Pressure is likely to remain in the homebuilder stocks, Ivy Zelman, co-founder at Zelman, a housing research firm, told CNBC's \"Power Lunch\" Wednesday.\r\n\"I do feel that the fundamentals are really pr… [+1099 chars]"
-    },
-    {
-      "source": {
-        "id": null,
-        "name": "CNBC"
-      },
-      "author": "Kate Dore, CFP®, EA, Sharon Epperson",
-      "title": "Principal CEO: Signs ‘AI was involved’ in cyberattack - CNBC",
-      "description": "Principal Financial Group CEO Deanna Strable, in an exclusive interview with CNBC, said an AI cyberattack led to 401(k) provider's roughly 12-day outage.",
-      "url": "https://www.cnbc.com/2026/12/16/principal-ceo-cyberattack-ai.html",
-      "urlToImage": "https://image.cnbcfm.com/api/v1/image/108572489-1797450480336-17_29_Deanna_Strable_Power_Lunch_RTR_RSA_2_13_261216-j125mxf.png?v=1797450608&w=1920&h=1080",
-      "publishedAt": "2026-12-16T19:07:24Z",
-      "content": "An artificial intelligence cyberattack led to the roughly 12-day outage at Principal Financial Group, one of the country's largest 401(k) providers, the company told CNBC on Wednesday.\r\n\"It was a cyb… [+3351 chars]"
+      "author": "https://gothamist.com/staff/giulia-heyward",
+      "title": "Google to let NYC schools opt out of AI search features under $1B settlement - Gothamist",
+      "description": "The reversal comes after a standoff with the Mamdani administration over the use of artificial intelligence in classrooms.",
+      "url": "https://gothamist.com/news/google-to-let-nyc-schools-opt-out-of-ai-search-features-under-1-billion-settlement",
+      "urlToImage": "https://api-prod.gothamist.com/images/362927/fill-1200x650|format-webp|webpquality-85/",
+      "publishedAt": "2026-12-17T21:34:00Z",
+      "content": "New York City school officials are declaring victory after Google agreed on Wednesday to let schools offer students access to its search engine without generative artificial intelligence features as … [+3395 chars]"
     },
     {
       "source": {
         "id": null,
         "name": "Yahoo Entertainment"
       },
-      "author": "Daniel Howley",
-      "title": "Cybersecurity experts say don't panic about recent AI announcements - Yahoo Finance",
-      "description": "Cyberattacks are on the rise, but experts say not to panic.",
-      "url": "https://finance.yahoo.com/technology/article/cybersecurity-experts-say-dont-panic-about-recent-ai-announcements-185251349.html",
-      "urlToImage": "https://s.yimg.com/lo/mysterio/api/c024e0c2b7d0d2c4567c38c585fcdbf8a5fcc5484d1622ac246f820828d2850d/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-12%2Fc5db4270-bcfa-4026-89a4-8d87a0965ae2",
-      "publishedAt": "2026-12-16T18:52:51Z",
-      "content": "A string of AI-assisted hacks, including on NASA and the Department of Energy, coupled with a warning from the National Security Agency (NSA) urging companies and government agencies to upgrade to st… [+4004 chars]"
+      "author": "Aaron McDade",
+      "title": "Micron stock falls despite handily topping estimates amid high expectations - Yahoo Finance",
+      "description": "Micron shares fell in extended trading Thursday despite the memory chipmaker's results and guidance beating estimates.",
+      "url": "https://finance.yahoo.com/markets/stocks/article/micron-stock-falls-despite-handily-topping-estimates-amid-high-expectations-212103405.html",
+      "urlToImage": "https://s.yimg.com/lo/mysterio/api/5bd87143b775d91ee622b3daf8a6d1cbc29628cd25c1321df9f18f1c5867c49d/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2Fuser-uploaded%2F16a40404-6a52-4589-93bb-70eb0bd8f9ca_1ceb6648a97b7dd54e485f3fa67401e806efb19deb0dd3bffbc44934dfc3f0ed.jpg",
+      "publishedAt": "2026-12-17T21:21:03Z",
+      "content": "Micron (MU) stock is falling after the memory chip giant beat estimates in its latest earnings report, but the chipmaker may not have delivered the lofty guidance investors were looking for.\r\nAfter T… [+4212 chars]"
+    },
+    {
+      "source": {
+        "id": "the-wall-street-journal",
+        "name": "The Wall Street Journal"
+      },
+      "author": "Isabella Simonetti, James Fanelli",
+      "title": "NYC Council Passes Law That Changes How Amazon Delivers Packages - WSJ",
+      "description": "Mamdani-backed legislation aims to make streets safer; Amazon warns of price increases",
+      "url": "https://www.wsj.com/business/retail/nyc-council-passes-law-that-changes-how-amazon-delivers-packages-6c7a2b80",
+      "urlToImage": "https://images.wsj.net/im-78048137/social",
+      "publishedAt": "2026-12-17T21:20:00Z",
+      "content": null
     },
     {
       "source": {
         "id": null,
-        "name": "NPR"
+        "name": "Page Six"
       },
-      "author": "Ava Berger",
-      "title": "A blue 5-gallon bucket went viral over the weekend. Yep, a bucket - NPR",
-      "description": "When<strong> </strong>26-year-old Carter Nelson's dad saw a problem with the classic 5-gallon bucket, Nelson, an entrepreneur in Minneapolis, got to work. He designed a new one — and now, social media can't get enough.",
-      "url": "https://www.npr.org/2026/12/16/nx-s1-6079958/bucket-viral-bluesky-multipail",
-      "urlToImage": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/7685x4323+0+338/resize/1400/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fa7%2F81%2F13d520a845e4921b317a24bf4d04%2Fphoto-apr-29-2026-11-24-26-am.jpg",
-      "publishedAt": "2026-12-16T18:37:36Z",
-      "content": "If you've made it past the headline, you're probably thinking to yourself a bucket? Really?\r\nBut have you seen this bucket? Once users on the social media app Bluesky feasted their eyes on the blue 5… [+3363 chars]"
+      "author": "Vanessa Serna",
+      "title": "Mark Zuckerberg and wife Priscilla Chan welcome baby No. 4 - Page Six",
+      "description": "The Meta CEO announced the sweet news via Instagram Thursday alongside a photo of himself cradling his newborn.",
+      "url": "https://pagesix.com/2026/12/17/parents/mark-zuckerberg-and-wife-priscilla-chan-welcome-baby-no-4/",
+      "urlToImage": "https://pagesix.com/wp-content/uploads/sites/3/2026/12/152493369.jpg?quality=75&strip=all&w=1200",
+      "publishedAt": "2026-12-17T20:15:00Z",
+      "content": "Mark Zuckerberg and his wife, Priscilla Chan, have welcomed their fourth child together.\r\n“Welcome baby Leo! ,” the Meta CEO wrote on Instagram Thursday alongside a photo of himself cradling the newb… [+2219 chars]"
     }
   ],
   "bbc": [
     {
       "source": "BBC",
-      "title": "New Epstein files bill becomes law after US Congress overrides Trump veto",
-      "description": "The rare rebuke of Trump came hours after he vetoed the bill, arguing it put victims' privacy at risk and opened officials to legal \"attack\".",
-      "url": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Thu, 17 Dec 2026 22:21:37 GMT"
+      "title": "Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO",
+      "description": "The sentence followed an emotional day in court where Brian Thompson's family detailed their heartbreak and Mangione offered a detailed apology in the targeted killing.",
+      "url": "https://www.bbc.co.uk/news/articles/ck1l00re22gyo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Fri, 18 Dec 2026 22:41:40 GMT"
     },
     {
       "source": "BBC",
-      "title": "Sara Duterte ousted as Philippines vice-president and banned from politics",
-      "description": "The Senate impeachment court convicts the 48-year-old of unexplained wealth.",
-      "url": "https://www.bbc.co.uk/news/articles/ck9d77qdlw15o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Thu, 17 Dec 2026 11:20:14 GMT"
+      "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
+      "description": "Train services were temporarily suspended, Russia's transport ministry said, but the extent of the damage is unclear.",
+      "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Fri, 18 Dec 2026 21:45:15 GMT"
     },
     {
       "source": "BBC",
-      "title": "Israel's new government condemned for advancing plans for 3,000 settler homes",
-      "description": "Palestinians and Israeli peace groups criticise Israel's new defence minister, who says the government is \"committed to strengthening settlements”.",
-      "url": "https://www.bbc.co.uk/news/articles/c5gm3327y983o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Thu, 17 Dec 2026 15:55:52 GMT"
+      "title": "Chinese chef Liang Jie Cai, who was killed in subway attack, remembered at NYC memorial",
+      "description": "\"We are standing here, not because of hatred but because of love,\" his cousin told the crowd, which included immigrants and people who'd never met \"Jacky\".",
+      "url": "https://www.bbc.co.uk/news/articles/c6greryl1xlvo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Fri, 18 Dec 2026 19:55:02 GMT"
     },
     {
       "source": "BBC",
-      "title": "Five countries first to receive cash from UN loss and damage climate fund",
-      "description": "Armenia, Ivory Coast, Jamaica, Somalia and Vanuatu are selected from among 119 countries by a UN fund.",
-      "url": "https://www.bbc.co.uk/news/articles/c699eeg377vgo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Thu, 17 Dec 2026 16:38:34 GMT"
+      "title": "Rihanna says her 'spirit just fell out of my body' during shooting at her house",
+      "description": "In newly unsealed court testimony, the singer recounts dropping to the ground and crawling as bullets flew through her Beverly Hills property.",
+      "url": "https://www.bbc.co.uk/news/articles/cm8686wjj5z7o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Fri, 18 Dec 2026 20:23:54 GMT"
     },
     {
       "source": "BBC",
-      "title": "US commerce secretary rejects blame for Nvidia chips going to China in fiery hearing",
-      "description": "The US commerce secretary said senators were citing \"fake news\" while one Republican told him: \"You're hurting your country.\"",
-      "url": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Thu, 17 Dec 2026 21:20:29 GMT"
+      "title": "Chile firefighters and forestry workers get long jail terms for starting deadly blazes",
+      "description": "Seven defendants are each jailed to between 20 and 38 years for starting fires that killed 138 people in 2024.",
+      "url": "https://www.bbc.co.uk/news/articles/cw7v2vep53yvo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Fri, 18 Dec 2026 21:18:24 GMT"
     },
     {
       "source": "BBC",
-      "title": "Police sent to HQ of Spain's far-right Vox party in EU fraud inquiry",
-      "description": "It comes as Vox continues talks on forming a potential coalition government as a junior partner.",
-      "url": "https://www.bbc.co.uk/news/articles/c6kgvvkj4q8vo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Thu, 17 Dec 2026 22:13:02 GMT"
+      "title": "Justin Timberlake tells documentary he was abused as a toddler",
+      "description": "A TV series about the pop star and actor says the abuse took place at a Baptist day care centre.",
+      "url": "https://www.bbc.co.uk/news/articles/cw05334vvlv8o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Fri, 18 Dec 2026 12:49:23 GMT"
     },
     {
       "source": "BBC",
-      "title": "At least 13 killed by mudslide in Peruvian Andes",
-      "description": "Excessive rain exacerbated by El Niño caused the landslip that buried houses in a three-storey torrent of mud and rocks.",
-      "url": "https://www.bbc.co.uk/news/articles/cmz6qq8qlj59o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Thu, 17 Dec 2026 20:51:07 GMT"
+      "title": "UN peacekeepers to phase out Lebanon withdrawal over next year",
+      "description": "The United Nations Security Council has voted to adopt a resolution that allows the peacekeeping mission in Lebanon to continue to carry out some activities after the end of the force's mandate.",
+      "url": "https://www.bbc.co.uk/news/articles/c65y1yde4ke1o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Fri, 18 Dec 2026 19:57:35 GMT"
     },
     {
       "source": "BBC",
-      "title": "Sicily to offer €500 a month to stop young people leaving",
-      "description": "The measure is the latest incentive aimed at stemming emigration from one of Italy's poorest regions.",
-      "url": "https://www.bbc.co.uk/news/articles/cmp3vvkwred1o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Thu, 17 Dec 2026 15:54:00 GMT"
+      "title": "German states back commission to assess possible ban on far-right AfD",
+      "description": "Twelve of Germany's 16 states have backed the move to examine whether a ban on the AfD would be possible under the constitution.",
+      "url": "https://www.bbc.co.uk/news/articles/cm7022219kl4o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Fri, 18 Dec 2026 15:51:58 GMT"
     },
     {
       "source": "BBC",
-      "title": "Interest rates held at 4% in knife-edge vote but February rise possible",
-      "description": "The decision to hold was a surprise, as many analysts had predicted a rate rise to try to curb rising prices.",
-      "url": "https://www.bbc.co.uk/news/articles/c6ly7lr2zzr1o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Thu, 17 Dec 2026 15:34:08 GMT"
+      "title": "Cartel of building firms overcharged for schools and hospitals, regulator says",
+      "description": "An illegal cartel in the construction industry rigged bids for public projects, the Competition and Markets Authority has found.",
+      "url": "https://www.bbc.co.uk/news/articles/c9n70004py6ko?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Fri, 18 Dec 2026 12:20:42 GMT"
     },
     {
       "source": "BBC",
-      "title": "House of Lords to be scrapped in Burnham's 10-year plan as Palace seeks assurances on details",
-      "description": "The PM says he is confident he can address concerns raised by Buckingham Palace about plans to replace the Lords with an indirectly elected senate.",
-      "url": "https://www.bbc.co.uk/news/articles/c50mddrpy3j4o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Thu, 17 Dec 2026 20:47:12 GMT"
+      "title": "Huge demand for Grand Theft Auto VI drives up shop sales",
+      "description": "Black Friday discounts also helped to boost demand, and sales volumes rose 0.3% in November from the previous month.",
+      "url": "https://www.bbc.co.uk/news/articles/ckvg22dl1nq2o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Fri, 18 Dec 2026 10:28:56 GMT"
     },
     {
       "source": "BBC",
-      "title": "Poundland rescued in last-minute deal that will save more than 10,000 jobs",
-      "description": "The deal comes after weeks of uncertainty for the discount retailer, which has about 600 stores in the UK and Ireland.",
-      "url": "https://www.bbc.co.uk/news/articles/cwkgrxjz08gmo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Thu, 17 Dec 2026 14:04:59 GMT"
+      "title": "Why some cyclists run red lights - and what could stop them",
+      "description": "What the evidence tell us about how best to tackle it - including a potential role for behavioural science.",
+      "url": "https://www.bbc.co.uk/news/articles/c6kgrr3kxl47o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Fri, 18 Dec 2026 00:01:55 GMT"
     },
     {
       "source": "BBC",
-      "title": "Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing",
-      "description": "The US commerce secretary said senators were citing \"fake news\" while one Republican told him: \"You're hurting your country.\"",
-      "url": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Thu, 17 Dec 2026 21:20:29 GMT"
+      "title": "We have never seen this many cyber-attacks. This is why they're happening",
+      "description": "There has been an explosion in hacking in the last two months, hitting services and big brands alike.",
+      "url": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Fri, 18 Dec 2026 16:25:48 GMT"
     },
     {
       "source": "BBC",
-      "title": "My £83 a year pension forecast was a shock - it's never too late to start saving",
-      "description": "The BBC hears from women playing \"pension catch-up\", starting to make or increasing their contributions later in life.",
-      "url": "https://www.bbc.co.uk/news/articles/c63rg228pjrpo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Thu, 17 Dec 2026 12:02:26 GMT"
+      "title": "Japan lifts interest rate again, ending the year with most hikes since 1989",
+      "description": "The move is the third time the BoJ has lifted borrowing costs this year as it grapples with controlling inflation.",
+      "url": "https://www.bbc.co.uk/news/articles/c5y4jj91yrlyo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Fri, 18 Dec 2026 08:12:12 GMT"
     },
     {
       "source": "BBC",
-      "title": "TikTok fined €1.9bn and told to stop 'addictive features'",
-      "description": "The social media platform said it strongly disagreed with the decision and would be appealing.",
-      "url": "https://www.bbc.co.uk/news/articles/cqe8770kw60go?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Thu, 17 Dec 2026 14:03:48 GMT"
+      "title": "Amazon versus Walmart – the race for faster delivery",
+      "description": "The two retail giants are investing billions of dollars in speeding up delivery. Who will win?",
+      "url": "https://www.bbc.co.uk/news/articles/cqd01ryg2jy1o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Fri, 18 Dec 2026 00:02:50 GMT"
     },
     {
       "source": "BBC",
-      "title": "What's happening to UK interest rates and what does it mean for mortgages?",
-      "description": "The interest rate set by the Bank of England affects mortgage, loan and savings rates for millions.",
-      "url": "https://www.bbc.co.uk/news/articles/c3dky111m40o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Thu, 17 Dec 2026 13:43:08 GMT"
+      "title": "Can the Avengers assemble more job opportunities in the UK's film industry?",
+      "description": "There are hopes this year's blockbuster productions could mean more jobs in film for young people.",
+      "url": "https://www.bbc.co.uk/news/articles/c6vg2y7zye99o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Fri, 18 Dec 2026 00:42:47 GMT"
     },
     {
       "source": "BBC",
-      "title": "US lawmakers vote to ban Chinese vehicle sales until 2042",
-      "description": "The measure is mostly symbolic as Chinese cars are already effectively banned in the US due to high tariffs.",
-      "url": "https://www.bbc.co.uk/news/articles/c6g7llryv48ko?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Thu, 17 Dec 2026 16:30:26 GMT"
+      "title": "Elizabeth Holmes seeks to overturn fraud conviction saying evidence was concealed",
+      "description": "Lawyers for the disgraced former Theranos CEO have alleged evidence \"central to Holmes' defence\" was \"suppressed\" by prosecutors.",
+      "url": "https://www.bbc.co.uk/news/articles/cqx2ee6evd8eo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Fri, 18 Dec 2026 07:48:21 GMT"
     }
   ],
   "reuters": [],
   "trends": {
     "finance_keywords": {
       "AI stocks": 1,
-      "GLP-1": 3,
-      "Iran oil": 0,
-      "Federal Reserve": 1,
-      "Bitcoin": 45
+      "GLP-1": 4,
+      "Iran oil": 1,
+      "Federal Reserve": 2,
+      "Bitcoin": 53
     },
     "trending_searches": []
   },
   "market": {
     "NASDAQ": {
-      "price": 24420.18,
-      "change_pct": 5.69,
+      "price": 24888.18,
+      "change_pct": 6.14,
       "symbol": "^IXIC"
     },
     "S&P 500": {
-      "price": 7196.6,
-      "change_pct": 4.4,
+      "price": 7301.33,
+      "change_pct": 4.69,
       "symbol": "^GSPC"
     },
     "道瓊斯": {
-      "price": 48973.79,
-      "change_pct": 2.64,
+      "price": 49574.63,
+      "change_pct": 3.46,
       "symbol": "^DJI"
     },
     "黃金": {
-      "price": 3713.4,
-      "change_pct": 2.05,
+      "price": 3675.1,
+      "change_pct": -1.59,
       "symbol": "GC=F"
     },
     "WTI 原油": {
-      "price": 80.52,
-      "change_pct": 2.78,
+      "price": 81.05,
+      "change_pct": -0.56,
       "symbol": "CL=F"
     },
     "比特幣": {
-      "price": 45447.17,
-      "change_pct": 3.32,
+      "price": 45636.79,
+      "change_pct": 1.93,
       "symbol": "BTC-USD"
     },
     "英鎊/美元": {
       "price": 1.28,
-      "change_pct": -0.39,
+      "change_pct": 0.08,
       "symbol": "GBPUSD=X"
     },
     "美元/人民幣": {
       "price": 6.7,
-      "change_pct": -0.04,
+      "change_pct": -0.24,
       "symbol": "CNY=X"
     }
   }
