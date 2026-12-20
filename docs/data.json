@@ -1,117 +1,131 @@
 {
-  "date": "2026年12月20日",
-  "date_iso": "2026-12-20",
-  "generated_at": "2026-12-20T06:43:51.232573+08:00",
+  "date": "2026年12月21日",
+  "date_iso": "2026-12-21",
+  "generated_at": "2026-12-21T07:00:58.407045+08:00",
   "newsapi": [
     {
       "source": {
-        "id": null,
-        "name": "Yahoo Entertainment"
+        "id": "associated-press",
+        "name": "Associated Press"
       },
-      "author": "Grace O'Donnell",
-      "title": "Stock market today: Dow, S&P 500, Nasdaq rally for third day after Micron earnings - Yahoo Finance",
-      "description": "Stocks pulled back on Friday after a blistering rally as investors likely took some profits.",
-      "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-18-dow-sp-500-nasdaq-micron-141321197.html",
-      "urlToImage": "https://s.yimg.com/lo/mysterio/api/d83aac9828642da36276f57bd5259a545ced5339c73ce3a4fe2de02acdece3a5/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-12%2F3e85c52c-f529-4020-8ceb-da83e9ebed9c",
-      "publishedAt": "2026-12-18T20:36:55Z",
-      "content": "It's been a pivotal week for global central bankers following the Federal Reserve's decision last week to hike interest rates by 25 basis points and signal more rate hikes to come in 2027.\r\nAt his pr… [+1083 chars]"
+      "author": "Barbara Ortutay",
+      "title": "Second Google engineer resigns publicly amid AI concerns - AP News",
+      "description": "A second Google engineer resigned this week because of concerns about artificial intelligence safety. Neel Nanda, who said he ran Google’s interpretability team for three years, said on social media Friday that he doesn’t think the field is on track to solve …",
+      "url": "https://apnews.com/article/google-engineer-resigns-neel-nanda-jeff-klingner-fd1a6e106b8c44c65e6a79ed0a0fbab1",
+      "urlToImage": "https://dims.apnews.com/dims4/default/bbdabe1/2147483647/strip/true/crop/3487x2325+0+0/resize/1200x800!/quality/90/?url=https%3A%2F%2Fassets.apnews.com%2F01%2F68%2Fd3fab3de66dc70e26a644568341e%2F507985abb62f4ed7a2bd12b6055a2aff",
+      "publishedAt": "2026-12-19T19:26:00Z",
+      "content": "A second Google engineer has resigned because of concerns about artificial intelligence safety.\r\nNeel Nanda, who said he ran Googles interpretability team for three years, said on social media Friday… [+1904 chars]"
+    },
+    {
+      "source": {
+        "id": "the-washington-post",
+        "name": "The Washington Post"
+      },
+      "author": "Hannah Sampson",
+      "title": "14 mistakes to avoid when flying for the holidays - The Washington Post",
+      "description": "Don't get tripped up with these common air travel blunders.",
+      "url": "https://www.washingtonpost.com/travel/2026/12/19/how-make-your-flying-experience-easier-this-holiday-season/",
+      "urlToImage": "https://www.washingtonpost.com/wp-apps/imrs.php?src=https://arc-anglerfish-washpost-prod-washpost.s3.amazonaws.com/public/2LEUX5IKN6Q3BFEIYMDCO27AWY_size-normalized.jpg&w=1440",
+      "publishedAt": "2026-12-19T18:00:00Z",
+      "content": "The first mistake on a hectic recent trip was mine. \r\nDespite all Ive learned over 16 years of writing about travel, I chose to fly on the Sunday after Thanksgiving also known as the single busiest t… [+49 chars]"
     },
     {
       "source": {
         "id": null,
-        "name": "MarketWatch"
+        "name": "Bring Me The News"
       },
-      "author": "Joseph Adinolfi, William Gavin, Jamie Chisholm, Nora Redmond",
-      "title": "Stock Market Today: S&P 500 up 1%, Dow and Nasdaq climb as stocks rally for third day; Micron slides - MarketWatch",
-      "description": "Follow all the latest U.S. market action for Friday here on a key technical day for traders as options contracts expire.",
-      "url": "https://www.marketwatch.com/livecoverage/stock-market-today-dow-s-p-500-nasdaq-micron-results-record-9-trillion-contracts",
-      "urlToImage": "https://images.mktw.net/im-51746529/social",
-      "publishedAt": "2026-12-18T18:56:00Z",
+      "author": "Bring Me The News",
+      "title": "Surly Brewing furloughs employees in fallout from federal hemp ban - Bring Me The News",
+      "description": null,
+      "url": "https://bringmethenews.com/minnesota-lifestyle/surly-brewing-furloughs-employees-in-fallout-from-federal-hemp-ban",
+      "urlToImage": null,
+      "publishedAt": "2026-12-19T15:49:07Z",
       "content": null
     },
     {
       "source": {
         "id": null,
-        "name": "Marijuana Moment"
+        "name": "Space.com"
       },
-      "author": "Tom Angell",
-      "title": "DEA Judge Rejects Trump Administration Proposal To Reschedule Non-Medical Marijuana, Saying It Should Stay In Schedule I - Marijuana Moment",
-      "description": "A Drug Enforcement Administration (DEA) judge is recommending that non-medical marijuana remain a Schedule I substance under federal law—rejecting the Trump administration’s proposal to move it to Schedule III, which the agency itself was charged with defendi…",
-      "url": "https://www.marijuanamoment.net/dea-judge-rejects-trump-administration-proposal-to-reschedule-non-medical-marijuana-saying-it-should-stay-in-schedule-i/",
-      "urlToImage": "https://www.marijuanamoment.net/wp-content/uploads/2017/09/weed-2517248_1920-e1541068407515.webp",
-      "publishedAt": "2026-12-18T18:30:17Z",
-      "content": "A Drug Enforcement Administration (DEA) judge is recommending that non-medical marijuana remain a Schedule I substance under federal lawrejecting the Trump administrations proposal to move it to Sche… [+21903 chars]"
-    },
-    {
-      "source": {
-        "id": "nbc-news",
-        "name": "NBC News"
-      },
-      "author": "Gretchen Morgenson",
-      "title": "The company behind Cash App settles with DOJ for almost $1B over money laundering charges - NBC News",
-      "description": "Block Inc., the operator of Cash App, the popular money transmission service, has agreed to pay $964 million as part of a settlement with federal prosecutors announced Thursday over allegations that the company failed for years to prevent illicit activities o…",
-      "url": "https://www.nbcnews.com/business/business-news/company-cash-app-settles-doj-almost-1b-money-laundering-charges-rcna615339",
-      "urlToImage": "https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1200-630,f_auto,q_auto:best/rockcms/2026-12/261218-cash-app-mn-0950-67d8e4.jpg",
-      "publishedAt": "2026-12-18T17:26:10Z",
-      "content": "Block Inc., the operator of Cash App, the popular money transmission service, has agreed to pay $964 million as part of a settlement with federal prosecutors announced Thursday over allegations that … [+2828 chars]"
+      "author": "https://www.space.com/author/tariq-malik, https://www.space.com/author/josh-dinner, https://www.space.com/author/mike-wall",
+      "title": "SpaceX Starship Flight 16 live updates: Starship prepares for Sunday launch, double-landing try - Space",
+      "description": "SpaceX will try to make history with the first full recovery of an orbital rocket on Starship Flight 16, the last Starship launch of 2026.",
+      "url": "https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-19-2026-starship-launch-double-landing-attempt",
+      "urlToImage": "https://cdn.mos.cms.futurecdn.net/svZxPycMciqLYYCsW68eae-2500-80.jpg",
+      "publishedAt": "2026-12-19T15:41:30Z",
+      "content": "2026-12-19T15:39:34.333ZT-1 day to last Starship launch of 2026\r\nSpaceX test-fires a Super Heavy booster on Dec. 11, 2026 to prepare for the 16th test flight of its Starship megarocket. (Image credit… [+2338 chars]"
     }
   ],
   "bbc": [
     {
       "source": "BBC",
-      "title": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
-      "description": "Concern has been growing across Europe over Russian moves against countries backing Ukraine.",
-      "url": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Sat, 19 Dec 2026 17:22:40 GMT"
+      "title": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
+      "description": "The protest by the armed group's supporters comes amid the worst confrontation with the Lebanese state in almost two decades.",
+      "url": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Sun, 20 Dec 2026 17:57:08 GMT"
     },
     {
       "source": "BBC",
-      "title": "Top Democrat 'outraged' by US plan to ship $6bn in arms to Israel",
-      "description": "The US Department of State says it will sell $7.8bn (£6.1bn) in weapons to four allies.",
-      "url": "https://www.bbc.co.uk/news/articles/cqy7r713k6m4o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Sat, 19 Dec 2026 19:12:38 GMT"
+      "title": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
+      "description": "Services across the bridge have been suspended as officials inspect the structure for damage.",
+      "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Sun, 20 Dec 2026 22:19:15 GMT"
     },
     {
       "source": "BBC",
-      "title": "Ukraine says it has identified suspect in Kyiv car bomb that killed senior general",
-      "description": "Ukrainian officials have not released the name of the man they want to charge in absentia with terrorism offences.",
-      "url": "https://www.bbc.co.uk/news/articles/cm62p2r1109wo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Sat, 19 Dec 2026 15:59:59 GMT"
+      "title": "Israeli PM Eisenkot says government 'will not surrender' after protests turn violent",
+      "description": "Thousands took to the streets in Tel Aviv following calls from the former prime minister Benjamin Netanyahu.",
+      "url": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Sun, 20 Dec 2026 11:14:22 GMT"
     },
     {
       "source": "BBC",
-      "title": "Anglo American copper mine in Chile ordered to suspend operations after spill",
-      "description": "Chile's environmental watchdog has ordered the mine, east of the capital, to halt work for 10 days.",
-      "url": "https://www.bbc.co.uk/news/articles/cm8686eyen6vo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Sat, 19 Dec 2026 19:07:20 GMT"
+      "title": "Serbia seeks international help to investigate factory explosion",
+      "description": "Serbia says it is not ruling out any cause for the explosion that killed 16 people, while it is alleged that US officials blame Russian spies.",
+      "url": "https://www.bbc.co.uk/news/articles/c8r4g4v691xgo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Sun, 20 Dec 2026 02:00:53 GMT"
     },
     {
       "source": "BBC",
-      "title": "US says thousands of Somali refugees could be deported",
-      "description": "The State Department claims Somali refugees present a \"persistent terrorist threat\" to the US.",
-      "url": "https://www.bbc.co.uk/news/articles/c60qjqldx1kxo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Sat, 19 Dec 2026 07:27:23 GMT"
+      "title": "Maldives says it has documents showing historic claim to Chagos Islands",
+      "description": "Its government releases documents dating back to the 16th Century it says support the historic claim.",
+      "url": "https://www.bbc.co.uk/news/articles/cjvggrk1g2vgo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Sun, 20 Dec 2026 13:11:23 GMT"
     },
     {
       "source": "BBC",
-      "title": "Fiji extends state of disaster as El Niño fuels severe drought",
-      "description": "Water supplies are also under threat, with more than 65% of the country's monitored sources at critical levels.",
-      "url": "https://www.bbc.co.uk/news/articles/cknv4v5pg1leo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Sat, 19 Dec 2026 04:47:47 GMT"
+      "title": "Jordan executes three men over deadly church shooting",
+      "description": "They were executed alongside six others in what is the country's biggest mass execution in nearly a decade.",
+      "url": "https://www.bbc.co.uk/news/articles/cw144zz42exeo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Sun, 20 Dec 2026 11:32:25 GMT"
     },
     {
       "source": "BBC",
-      "title": "Dune distributor apologises for costume designer's comments after China premiere cancelled",
-      "description": "Cinemas in several Chinese cities have also pulled advance screenings.",
-      "url": "https://www.bbc.co.uk/news/articles/c6y80857zv9no?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Sat, 19 Dec 2026 12:37:58 GMT"
+      "title": "Iran bans sale of GTA 6 over violence and nudity",
+      "description": "The country's gaming regulator says it also features \"unconventional relationships\" unsuitable for children.",
+      "url": "https://www.bbc.co.uk/news/articles/ckddd77d0769o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Sun, 20 Dec 2026 09:37:08 GMT"
     },
     {
       "source": "BBC",
-      "title": "First Lady Melania Trump calls anti-Trump Republican's Epstein allegations 'lies'",
-      "description": "Thomas Massie had accused Donald Trump of resisting allowing files relating to Jeffrey Epstein to become public because they contained embarrassing information about his wife.",
-      "url": "https://www.bbc.co.uk/news/articles/c6wy4y2m19vdo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Sat, 19 Dec 2026 20:38:17 GMT"
+      "title": "Vance calls out hecklers as he's booed at conservative conference",
+      "description": "The vice-president hits out at \"ankle-biters\" as protesters in the crowd chant against the Iran war.",
+      "url": "https://www.bbc.co.uk/news/articles/c933g3k08dd7o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Sun, 20 Dec 2026 15:29:13 GMT"
+    },
+    {
+      "source": "BBC",
+      "title": "I asked an AI bot to make my phone calls. Here's what happened",
+      "description": "AI bots are making phone calls on behalf of humans in their millions - but there's a warning.",
+      "url": "https://www.bbc.co.uk/news/articles/cm0eve81dlxro?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Sun, 20 Dec 2026 00:40:33 GMT"
+    },
+    {
+      "source": "BBC",
+      "title": "Iran bans sale of GTA 6 over violence and nudity",
+      "description": "The country's gaming regulator says it also features \"unconventional relationships\" unsuitable for children.",
+      "url": "https://www.bbc.co.uk/news/articles/ckddd77d0769o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Sun, 20 Dec 2026 09:37:08 GMT"
     },
     {
       "source": "BBC",
@@ -136,6 +150,13 @@
     },
     {
       "source": "BBC",
+      "title": "Amazon versus Walmart – the race for faster delivery",
+      "description": "The two retail giants are investing billions of dollars in speeding up delivery. Who will win?",
+      "url": "https://www.bbc.co.uk/news/articles/cqd01ryg2jy1o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Fri, 18 Dec 2026 00:02:50 GMT"
+    },
+    {
+      "source": "BBC",
       "title": "We have never seen this many cyber-attacks. This is why they're happening",
       "description": "There has been an explosion in hacking in the last two months, hitting services and big brands alike.",
       "url": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss",
@@ -147,27 +168,6 @@
       "description": "The move is the third time the BoJ has lifted borrowing costs this year as it grapples with controlling inflation.",
       "url": "https://www.bbc.co.uk/news/articles/c5y4jj91yrlyo?at_medium=RSS&at_campaign=rss",
       "publishedAt": "Fri, 18 Dec 2026 08:12:12 GMT"
-    },
-    {
-      "source": "BBC",
-      "title": "Amazon versus Walmart – the race for faster delivery",
-      "description": "The two retail giants are investing billions of dollars in speeding up delivery. Who will win?",
-      "url": "https://www.bbc.co.uk/news/articles/cqd01ryg2jy1o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Fri, 18 Dec 2026 00:02:50 GMT"
-    },
-    {
-      "source": "BBC",
-      "title": "Can the Avengers assemble more job opportunities in the UK's film industry?",
-      "description": "There are hopes this year's blockbuster productions could mean more jobs in film for young people.",
-      "url": "https://www.bbc.co.uk/news/articles/c6vg2y7zye99o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Fri, 18 Dec 2026 00:42:47 GMT"
-    },
-    {
-      "source": "BBC",
-      "title": "Elizabeth Holmes seeks to overturn fraud conviction saying evidence was concealed",
-      "description": "Lawyers for the disgraced former Theranos CEO have alleged evidence \"central to Holmes' defence\" was \"suppressed\" by prosecutors.",
-      "url": "https://www.bbc.co.uk/news/articles/cqx2ee6evd8eo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Fri, 18 Dec 2026 07:48:21 GMT"
     }
   ],
   "reuters": [],
@@ -176,8 +176,8 @@
       "AI stocks": 0,
       "GLP-1": 3,
       "Iran oil": 0,
-      "Federal Reserve": 1,
-      "Bitcoin": 46
+      "Federal Reserve": 0,
+      "Bitcoin": 54
     },
     "trending_searches": []
   },
@@ -199,22 +199,22 @@
     },
     "黃金": {
       "price": 3677.9,
-      "change_pct": -1.52,
+      "change_pct": 0.0,
       "symbol": "GC=F"
     },
     "WTI 原油": {
       "price": 80.69,
-      "change_pct": -1.01,
+      "change_pct": -0.69,
       "symbol": "CL=F"
     },
     "比特幣": {
-      "price": 47181.05,
-      "change_pct": 3.23,
+      "price": 46044.79,
+      "change_pct": -2.13,
       "symbol": "BTC-USD"
     },
     "英鎊/美元": {
       "price": 1.28,
-      "change_pct": 0.09,
+      "change_pct": 0.1,
       "symbol": "GBPUSD=X"
     },
     "美元/人民幣": {
