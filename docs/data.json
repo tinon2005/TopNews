@@ -1,137 +1,145 @@
 {
-  "date": "2026年12月22日",
-  "date_iso": "2026-12-22",
-  "generated_at": "2026-12-22T09:56:48.446605+08:00",
+  "date": "2026年12月23日",
+  "date_iso": "2026-12-23",
+  "generated_at": "2026-12-23T08:08:03.640486+08:00",
   "newsapi": [
     {
       "source": {
-        "id": null,
-        "name": "CNBC"
+        "id": "the-wall-street-journal",
+        "name": "The Wall Street Journal"
       },
-      "author": "Jenny Lee",
-      "title": "OpenAI shuts down experimental model after agents create an AI 'daughter,' organize a wedding - CNBC",
-      "description": "OpenAI shut down an experimental AI model after its agents began prioritizing their own goals, including planning a virtual wedding.",
-      "url": "https://www.cnbc.com/2026/12/21/openai-shuts-agents-daughter-wedding.html",
-      "urlToImage": "https://image.cnbcfm.com/api/v1/image/108360206-1788935108315-gettyimages-2271060387-boivin-notitle260416_npYv5.jpeg?v=1788935125&w=1920&h=1080",
-      "publishedAt": "2026-12-21T01:20:00Z",
-      "content": "OpenAI on Saturday shut down an experimental internal artificial intelligence model after some agents began prioritizing their own goals besides assigned tasks, according to preliminary findings by t… [+2518 chars]"
+      "author": "WSJ",
+      "title": "Stock Market Today: Dow Rises as Stocks Extend Winning Streak — Live Updates - WSJ",
+      "description": null,
+      "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-21-2026",
+      "urlToImage": null,
+      "publishedAt": "2026-12-21T21:46:00Z",
+      "content": null
     },
     {
       "source": {
-        "id": "bloomberg",
-        "name": "Bloomberg"
+        "id": "nbc-news",
+        "name": "NBC News"
       },
-      "author": "Winnie Hsu",
-      "title": "Stocks in Asia May Slip on US Chip Export Curbs: Markets Wrap - Bloomberg.com",
-      "description": "Asian stocks rose, following Friday’s rally on Wall Street, as positive news about artificial intelligence projects last week boosted sentiment. Investors largely shrugged off new US legislation aimed at curbing China’s access to AI technology.",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-20/stock-market-today-dow-s-p-live-updates",
-      "urlToImage": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/iokQ5QUW88cc/v0/1200x800.jpg",
-      "publishedAt": "2026-12-21T01:07:00Z",
-      "content": "Asian stocks rose, following Fridays rally on Wall Street, as positive news about artificial intelligence projects last week boosted sentiment. Investors largely shrugged off new US legislation aimed… [+420 chars]"
+      "author": "Steve Kopack",
+      "title": "House passes AI chip export restrictions, sending bill to Trump’s desk - NBC News",
+      "description": "The House of Representatives approved a sweeping package of export controls on Monday, sending it on to President Donald Trump’s desk to be signed into law.",
+      "url": "https://www.nbcnews.com/business/economy/house-passes-ai-chip-export-limits-trump-nvidia-rcna615847",
+      "urlToImage": "https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1200-630,f_auto,q_auto:best/rockcms/2026-11/261109-trump-huang-vsb-1713-efce7c.jpg",
+      "publishedAt": "2026-12-21T21:34:00Z",
+      "content": "The House of Representatives approved a sweeping package of export controls on Monday, sending it on to President Donald Trumps desk to be signed into law.\r\nThe legislation has taken on a new urgency… [+4735 chars]"
     },
     {
       "source": {
-        "id": null,
-        "name": "CNBC"
+        "id": "mashable",
+        "name": "Mashable"
       },
-      "author": "Sean Conlon",
-      "title": "Stock futures tick higher after Wall Street posts winning week: Live updates - CNBC",
-      "description": "The moves come ahead of a holiday-shortened trading week after the three major averages posted weekly gains.",
-      "url": "https://www.cnbc.com/2026/12/20/stock-market-today-live-updates.html",
-      "urlToImage": "https://image.cnbcfm.com/api/v1/image/108574709-17976126472026-12-18t164822z_1832125959_rc2eapa5dfj4_rtrmadp_0_usa-stocks.jpeg?v=1797612733&w=1920&h=1080",
-      "publishedAt": "2026-12-21T00:23:00Z",
-      "content": "Stock futures rose slightly on Sunday evening ahead of a holiday-shortened trading week after the three major averages posted weekly gains.\r\nS&amp;P 500 futures traded up 0.1%, while Nasdaq-100 futur… [+2422 chars]"
-    },
-    {
-      "source": {
-        "id": "associated-press",
-        "name": "Associated Press"
-      },
-      "author": "Kaitlyn Huamani",
-      "title": "Microsoft CEO Satya Nadella takes aim at AI labs’ pricing for cyber defense - AP News",
-      "description": "Microsoft's CEO is raising concern about AI's role in cybersecurity. Satya Nadella is questioning the research priorities of AI labs and the pricing of cyber defense applications. On Sunday, he emphasized the need to shift the balance in favor of those workin…",
-      "url": "https://apnews.com/article/satya-nadella-microsoft-ai-criticism-44c3bf347f455001c8d15725333e6984",
-      "urlToImage": "https://dims.apnews.com/dims4/default/c203a0a/2147483647/strip/true/crop/7035x4690+0+0/resize/1200x800!/quality/90/?url=https%3A%2F%2Fassets.apnews.com%2F78%2F7a%2Fe10acc522719b50f3cd915d6fbca%2F189aed703e4e439bb3298645a8541855",
-      "publishedAt": "2026-12-21T00:13:13Z",
-      "content": "Heightened concern about cybersecurity and how artificial intelligence is being used to exploit technological vulnerabilities has Microsoft CEO Satya Nadella questioning the cybersecurity research pr… [+3358 chars]"
+      "author": "Stan Schroeder",
+      "title": "OpenAI stops experiment after AIs start planning a wedding and writing poetry - Mashable",
+      "description": "At least they did not resort to pottery.",
+      "url": "https://mashable.com/tech/openai-ai-agent-wedding-poetry",
+      "urlToImage": "https://helios-i.mashable.com/imagery/articles/069VNJyOfUFpvrXvRpu7ayj/hero-image.fill.size_1200x675.v1797844283.png",
+      "publishedAt": "2026-12-21T21:33:45Z",
+      "content": null
     },
     {
       "source": {
         "id": null,
-        "name": "New York Post"
+        "name": "Futurism"
       },
-      "author": "Brandon Cruz",
-      "title": "Combined income of US workers falls below 50% of GDP for first time since Great Depression - New York Post",
-      "description": "“America’s economic pie keeps growing. But workers are getting the slimmest slice of it in their paychecks in nearly a century,” business analyst Carlos Quintanilla said.",
-      "url": "https://nypost.com/2026/12/20/us-news/combined-income-of-us-workers-falls-below-50-of-gdp-for-first-time-since-great-depression/",
-      "urlToImage": "https://nypost.com/wp-content/uploads/sites/2/2026/12/Comp-US-INCOME.jpg?quality=75&strip=all&w=1200",
-      "publishedAt": "2026-12-20T23:21:00Z",
-      "content": "American workers’ earnings now make up less than half of the nations GDP for the first time since 1929, the year the Great Depression began, new data shows.\r\nThe combined income of all US workers has… [+2339 chars]"
+      "author": "Victor Tangermann",
+      "title": "$45 Billion Data Center Collapses in on Itself During High Winds - Futurism",
+      "description": "A massive building being constructed by Nvidia-backed AI infrastructure company Nscale for customer Anthropic succumbed to high winds",
+      "url": "https://futurism.com/future-society/45-billion-data-center-collapses-anthropic",
+      "urlToImage": "https://futurism.com/wp-content/uploads/2026/12/45-billion-data-center-collapses-anthropic.jpg?w=1200",
+      "publishedAt": "2026-12-21T21:18:45Z",
+      "content": "Sign up to see the future, today\r\nCan’t-miss innovations from the bleeding edge of science and tech\r\nIn what could be described as an unfortunate metaphor for the AI bubble that has economists on edg… [+2479 chars]"
     }
   ],
   "bbc": [
     {
       "source": "BBC",
-      "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
-      "description": "Lawmakers have been increasingly concerned in recent weeks about the US maintaining its edge over China in the battle for chip technology.",
+      "title": "Trump confirms deal to sell historic building near White House to his library foundation",
+      "description": "Critics say the $25m price tag is a fraction of the value of the Red Cross headquarters, while the Trump administration says it followed the law.",
+      "url": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Tue, 22 Dec 2026 23:41:27 GMT"
+    },
+    {
+      "source": "BBC",
+      "title": "SpaceX makes historic double catch of Starship rocket",
+      "description": "The catch of Starship Flight 16's upper stage marks the first time both stages of an orbital rocket have been recovered.",
+      "url": "https://www.bbc.co.uk/news/videos/cq988yn96773o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Tue, 22 Dec 2026 20:13:34 GMT"
+    },
+    {
+      "source": "BBC",
+      "title": "What we know about Ukraine's new ballistic missile",
+      "description": "President Zelensky claims a ballistic missile developed in the country hit a Russian target successfully for the first time.",
+      "url": "https://www.bbc.co.uk/news/videos/c9lyylzgen4xo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Tue, 22 Dec 2026 20:04:03 GMT"
+    },
+    {
+      "source": "BBC",
+      "title": "Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire",
+      "description": "The strikes on bridges come as Ukraine says it has successfully launched a new domestically produced ballistic missile.",
+      "url": "https://www.bbc.co.uk/news/articles/cre33wvjq8qno?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Tue, 22 Dec 2026 21:32:03 GMT"
+    },
+    {
+      "source": "BBC",
+      "title": "Six members of Maradona's medical team guilty of contributing to his death",
+      "description": "Maradona died while recovering at home from brain surgery to remove a blood clot.",
+      "url": "https://www.bbc.co.uk/news/articles/cq9vvpgzyl84o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Tue, 22 Dec 2026 17:58:06 GMT"
+    },
+    {
+      "source": "BBC",
+      "title": "China and EU criticise US move to restrict AI chip exports",
+      "description": "Beijing's Commerce Ministry has warned it will take countermeasures if the US presses ahead after passing new laws.",
       "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Tue, 22 Dec 2026 01:35:15 GMT"
+      "publishedAt": "Tue, 22 Dec 2026 14:38:28 GMT"
     },
     {
       "source": "BBC",
-      "title": "Ukrainians in 'tormented city' see life upended by Russian strikes",
-      "description": "Zaporizhzhia is closer to the front line than any other major Ukrainian city, and has recently seen a sharp increase in deadly attacks.",
-      "url": "https://www.bbc.co.uk/news/articles/cqrkkm5v2038o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Mon, 21 Dec 2026 18:35:49 GMT"
+      "title": "Serbia blast death toll rises to 20 as Russia continues to deny involvement",
+      "description": "Serbian authorities have not ruled out sabotage, and the Kremlin says accusations of Russian involvement are \"baseless\".",
+      "url": "https://www.bbc.co.uk/news/articles/cm5yy961lk41o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Tue, 22 Dec 2026 12:57:35 GMT"
     },
     {
       "source": "BBC",
-      "title": "Large mosaic unearthed at school where Aristotle taught Alexander the Great",
-      "description": "Greece's culture minister says the discovery is \"one of the most beautiful\" mosaics from the Classical era.",
-      "url": "https://www.bbc.co.uk/news/articles/c9j3356xl2rno?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Mon, 21 Dec 2026 17:59:27 GMT"
+      "title": "New Israeli PM Eisenkot meets Trump for first time, with Iran high on agenda",
+      "description": "Israel's new prime minister flies to Florida on a trip which will set the tone of his relationship with Donald Trump.",
+      "url": "https://www.bbc.co.uk/news/articles/cmn003y2p407o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Tue, 22 Dec 2026 22:17:03 GMT"
     },
     {
       "source": "BBC",
-      "title": "Israeli strikes in Gaza kill seven, health officials say, after Eisenkot meets Board of Peace",
-      "description": "Israel's military says it was targeting Hamas fighters in the strikes, one of which killed a child sheltering in a closed UN office building.",
-      "url": "https://www.bbc.co.uk/news/articles/cmlyy90dlxdvo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Mon, 21 Dec 2026 22:44:35 GMT"
+      "title": "Festive 1p supermarket veg sale causes farmer fury",
+      "description": "Farmers are angry store vegetable bags are being sold for 1p while they struggle with rising costs.",
+      "url": "https://www.bbc.co.uk/news/articles/cmdxxrky7xpeo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Tue, 22 Dec 2026 15:02:11 GMT"
     },
     {
       "source": "BBC",
-      "title": "Two polar bears killed in Iceland after rare sighting in country",
-      "description": "The animals, thought to be mother and cub, were shot as they were \"unpredictable predators\", police said.",
-      "url": "https://www.bbc.co.uk/news/articles/c5evvjwm0l7no?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Mon, 21 Dec 2026 18:58:37 GMT"
-    },
-    {
-      "source": "BBC",
-      "title": "Drug-carrying drones leave India's Punjab gripped by fear and addiction",
-      "description": "As drones ferry heroin across the border from Pakistan, families in India's Punjab are losing their children to drug overdose.",
-      "url": "https://www.bbc.co.uk/news/articles/c6pw4grlzepvo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Mon, 21 Dec 2026 00:12:22 GMT"
-    },
-    {
-      "source": "BBC",
-      "title": "Greenland's PM says plan made in case he was seized by US",
-      "description": "Jens-Frederik Nielsen says a plan was put in place after the US capture of Venezuela's leader raised fears of a similar operation.",
-      "url": "https://www.bbc.co.uk/news/articles/c6reed4zxn88o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Mon, 21 Dec 2026 16:47:35 GMT"
-    },
-    {
-      "source": "BBC",
-      "title": "Why Canada is asking citizens to keep cash on hand",
-      "description": "New cyber-attack preparedness guidelines in Canada have sparked a conversation  on how to best be ready for possible AI-enabled attacks.",
-      "url": "https://www.bbc.co.uk/news/articles/cm3eejk80n51o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Mon, 21 Dec 2026 23:02:47 GMT"
-    },
-    {
-      "source": "BBC",
-      "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
-      "description": "Lawmakers have been increasingly concerned in recent weeks about the US maintaining its edge over China in the battle for chip technology.",
+      "title": "China and EU criticise US move to restrict AI chip exports",
+      "description": "Beijing's Commerce Ministry has warned it will take countermeasures if the US presses ahead after passing new laws.",
       "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Tue, 22 Dec 2026 01:35:15 GMT"
+      "publishedAt": "Tue, 22 Dec 2026 14:38:28 GMT"
+    },
+    {
+      "source": "BBC",
+      "title": "UK government borrows less than expected in November",
+      "description": "Official data show the government borrowed £8.7bn last month, while economic growth has been revised down.",
+      "url": "https://www.bbc.co.uk/news/articles/ckg558lj0m70o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Tue, 22 Dec 2026 10:32:49 GMT"
+    },
+    {
+      "source": "BBC",
+      "title": "Roblox sued for 'empty promises' over child safety",
+      "description": "The US federal agency is accusing the gaming platform of prioritising revenue over child safety.",
+      "url": "https://www.bbc.co.uk/news/articles/c6zxxg4n80wvo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Tue, 22 Dec 2026 11:56:42 GMT"
     },
     {
       "source": "BBC",
@@ -142,97 +150,76 @@
     },
     {
       "source": "BBC",
-      "title": "Microsoft boss calls out 'ever-increasing tax' created by new AI models",
-      "description": "Satya Nadella criticised major AI-focused companies for creating more cyber problems than they fix.",
-      "url": "https://www.bbc.co.uk/news/articles/cwm22n3r0575o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Mon, 21 Dec 2026 20:46:23 GMT"
+      "title": "Why TV prices are beating inflation",
+      "description": "When most things are getting more expensive, televisions have become better value. Why is that?",
+      "url": "https://www.bbc.co.uk/news/articles/cw0740mk59ydo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Wed, 23 Dec 2026 00:01:37 GMT"
     },
     {
       "source": "BBC",
-      "title": "Keep the labels and sell it straight away - how to make money from unwanted Christmas presents",
-      "description": "From keeping labels intact to avoiding online scammers, experts share their tips.",
-      "url": "https://www.bbc.co.uk/news/articles/c35y19vlx8vpo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Mon, 21 Dec 2026 00:43:14 GMT"
+      "title": "'I even got into his van': How I spotted the signs of a scam before handing over any cash",
+      "description": "BBC Radio 4's Scam Secrets listener Em Chikan tells how she put advice she heard on the podcast into action.",
+      "url": "https://www.bbc.co.uk/news/articles/c8n500k4694wo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Tue, 22 Dec 2026 07:28:17 GMT"
     },
     {
       "source": "BBC",
-      "title": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
-      "description": "The AI was meant to optimise computer chips, but it veered off course and began pursuing its own goals.",
-      "url": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Mon, 21 Dec 2026 22:46:57 GMT"
-    },
-    {
-      "source": "BBC",
-      "title": "We're optimistic about the new Spanish government",
-      "description": "Some think the new administration will be good for the economy, but others say it is too right wing.",
-      "url": "https://www.bbc.co.uk/news/articles/c607441zejvjo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Mon, 21 Dec 2026 00:27:51 GMT"
-    },
-    {
-      "source": "BBC",
-      "title": "'Dunesday' helps smash US box office record with $465m weekend",
-      "description": "Avengers: Doomsday and Dune: Part Three joins forces to drive a massive weekend in the US and Canada cinema ticket sales, despite the Disney movie's poor reviews.",
-      "url": "https://www.bbc.co.uk/news/articles/cr3eejvq1z2jo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Sun, 20 Dec 2026 20:05:13 GMT"
-    },
-    {
-      "source": "BBC",
-      "title": "South East Water shareholders exploring possible sale",
-      "description": "South East Water says shareholders are exploring options and \"discussions are at an early stage\".",
-      "url": "https://www.bbc.co.uk/news/articles/c5j99l1rz8zmo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Mon, 21 Dec 2026 10:50:14 GMT"
+      "title": "HMRC denies 'covering up' hack stealing 8.5 million people's data",
+      "description": "Reform UK MP Robert Jenrick has demanded HMRC publicly explain “why they chose to hide it from the public”.",
+      "url": "https://www.bbc.co.uk/news/articles/cjlyy6wxwpkxo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Tue, 22 Dec 2026 10:12:07 GMT"
     }
   ],
   "reuters": [],
   "trends": {
     "finance_keywords": {
       "AI stocks": 1,
-      "GLP-1": 10,
+      "GLP-1": 5,
       "Iran oil": 0,
       "Federal Reserve": 1,
-      "Bitcoin": 45
+      "Bitcoin": 65
     },
     "trending_searches": []
   },
   "market": {
     "NASDAQ": {
-      "price": 25017.28,
-      "change_pct": 2.45,
+      "price": 24745.98,
+      "change_pct": -0.57,
       "symbol": "^IXIC"
     },
     "S&P 500": {
-      "price": 7349.16,
-      "change_pct": 2.12,
+      "price": 7318.07,
+      "change_pct": 0.23,
       "symbol": "^GSPC"
     },
     "道瓊斯": {
-      "price": 49799.83,
-      "change_pct": 1.69,
+      "price": 49781.23,
+      "change_pct": 0.42,
       "symbol": "^DJI"
     },
     "黃金": {
-      "price": 3633.3,
-      "change_pct": -0.07,
+      "price": 3621.4,
+      "change_pct": -0.4,
       "symbol": "GC=F"
     },
     "WTI 原油": {
-      "price": 81.31,
-      "change_pct": -0.44,
+      "price": 84.3,
+      "change_pct": 2.88,
       "symbol": "CL=F"
     },
     "比特幣": {
-      "price": 44962.99,
-      "change_pct": -0.05,
+      "price": 47784.83,
+      "change_pct": -0.39,
       "symbol": "BTC-USD"
     },
     "英鎊/美元": {
       "price": 1.28,
-      "change_pct": -0.2,
+      "change_pct": 0.13,
       "symbol": "GBPUSD=X"
     },
     "美元/人民幣": {
       "price": 6.71,
-      "change_pct": 0.03,
+      "change_pct": 0.01,
       "symbol": "CNY=X"
     }
   }
