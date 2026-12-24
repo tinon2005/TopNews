@@ -1,124 +1,165 @@
 {
-  "date": "2026年12月24日",
-  "date_iso": "2026-12-24",
-  "generated_at": "2026-12-24T07:55:45.471018+08:00",
+  "date": "2026年12月25日",
+  "date_iso": "2026-12-25",
+  "generated_at": "2026-12-25T07:52:34.368139+08:00",
   "newsapi": [
+    {
+      "source": {
+        "id": "associated-press",
+        "name": "Associated Press"
+      },
+      "author": "Aamer Madhani, Ken Sweet",
+      "title": "UAE investors are pulling stake in Trump family-linked crypto firm - AP News",
+      "description": "Investors linked to the United Arab Emirates ruling family are pulling their investment from the Trump-family-connected crypto firm World Liberty Financial. The UAE government announced Wednesday it is donating its 49% stake to a non-revokable trust controlle…",
+      "url": "https://apnews.com/article/trump-crypto-uae-fbdfe5a466c5b2edd042b62290bac7ed",
+      "urlToImage": "https://dims.apnews.com/dims4/default/571c04b/2147483647/strip/true/crop/5334x3556+0+0/resize/1200x800!/quality/90/?url=https%3A%2F%2Fassets.apnews.com%2F88%2F87%2F18e2055bd7f61190c8c5ffa3b4be%2F530a1cae3f3a441b9a783c669bbf66b0",
+      "publishedAt": "2026-12-23T21:00:00Z",
+      "content": "WASHINGTON (AP) The United Arab Emirates said on Wednesday that investors tied to the countrys ruling family are pulling their investment in the Trump familys crypto firm World Liberty Financial as D… [+3374 chars]"
+    },
     {
       "source": {
         "id": null,
         "name": "Fox Business"
       },
-      "author": "Eric Revell",
-      "title": "Costco cutting prices on popular items after receiving tariff refunds - Fox Business",
-      "description": "Costco is turning $489 million in IEEPA tariff refunds into lower prices on ribeye steaks, Kirkland coffee, Christmas trees and more, Ron Vachris says.",
-      "url": "https://www.foxbusiness.com/markets/costco-cutting-prices-popular-items-after-receiving-tariff-refunds",
-      "urlToImage": "https://a57.foxnews.com/static.foxbusiness.com/foxbusiness.com/content/uploads/2025/01/0/0/costco.jpg?ve=1&tl=1",
-      "publishedAt": "2026-12-22T20:59:00Z",
-      "content": "Costco said this month that it's using the tariff refunds it received to cut prices on popular items to pass those savings on to members.\r\nThe move comes after the Trump administration's tariffs impo… [+3077 chars]"
+      "author": "Sophia Compton",
+      "title": "Gas prices dip ahead of Christmas, but 2 states remain stubbornly above $5 - Fox Business",
+      "description": "Holiday travelers are seeing lower gas prices ahead of Christmas as the national average drops to $3.36 for regular and $5 for diesel, according to AAA data.",
+      "url": "https://www.foxbusiness.com/lifestyle/gas-prices-dip-ahead-christmas-but-two-states-remain-stubbornly-above-5",
+      "urlToImage": "https://a57.foxnews.com/static.foxbusiness.com/foxbusiness.com/content/uploads/2024/04/0/0/California-Emissions.jpg?ve=1&tl=1",
+      "publishedAt": "2026-12-23T20:55:00Z",
+      "content": "Holiday travelers hitting the road ahead of Christmas this Friday are experiencing some relief at the pump with fuel costs continuing to trend lower across the country.\r\nAs of Dec. 23, the national a… [+2210 chars]"
     },
     {
       "source": {
-        "id": null,
-        "name": "New York Post"
+        "id": "nbc-news",
+        "name": "NBC News"
       },
-      "author": "Ariel Zilber",
-      "title": "How Wall Street legend Carl Icahn lost most of his $25B fortune — and the disastrous bets behind his downfall - New York Post",
-      "description": "Icahn’s efforts to insulate his investments from swings in the financial markets have backfired to the tune of more than $11 billion since 2019.",
-      "url": "https://nypost.com/2026/12/22/business/how-wall-street-legend-carl-icahn-lost-more-than-96-of-his-25b-fortune-and-the-disastrous-bets-behind-his-downfall/",
-      "urlToImage": "https://nypost.com/wp-content/uploads/sites/2/2026/12/152910628.jpg?quality=75&strip=all&w=1200",
-      "publishedAt": "2026-12-22T20:21:00Z",
-      "content": "Legendary corporate raider Carl Icahn is no longer a billionaire, having lost nearly all of his $26 billion personal fortune thanks in large part to a series of disastrous bets meant to protect his w… [+5639 chars]"
+      "author": "Justin Rohrlich",
+      "title": "SpaceX employee died after being pressured to work 80 hours a week and denied medical leave, lawsuit says - NBC News",
+      "description": "A young SpaceX technician suffering from years of agonizing arthritis pain died by suicide in July after he was allegedly pressured to work up to 80 hours a week and his pleas for time off to see a doctor were ignored, according to a federal lawsuit filed by …",
+      "url": "https://www.nbcnews.com/news/us-news/spacex-employee-died-pressured-work-80-hours-week-denied-medical-leave-rcna616169",
+      "urlToImage": "https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1200-630,f_auto,q_auto:best/rockcms/2026-06/260616-spacex-mb-1339-9085f6.jpg",
+      "publishedAt": "2026-12-23T19:47:51Z",
+      "content": "Just a moment.\r\nWe are getting your experience ready."
     },
     {
       "source": {
-        "id": "the-washington-post",
-        "name": "The Washington Post"
+        "id": "politico",
+        "name": "Politico"
       },
-      "author": "Rachel Roubein",
-      "title": "RFK Jr. eases temporary access to six unapproved peptides - The Washington Post",
-      "description": "The changes would allow compounding pharmacies to dispense certain peptides that have been marketed as medical treatments and wellness products even though the claims have not been fully safety tested.",
-      "url": "https://www.washingtonpost.com/health/2026/12/22/rfk-jr-eases-temporary-access-six-unapproved-peptides/",
-      "urlToImage": "https://www.washingtonpost.com/wp-apps/imrs.php?src=https%3A%2F%2Farc-anglerfish-washpost-prod-washpost.s3.amazonaws.com%2Fpublic%2FRDBAA34ILHOZDHY4MAENSCHWR4_size-normalized.jpg&w=1200",
-      "publishedAt": "2026-12-22T19:55:46Z",
-      "content": "The water was frigidand white-capped. The wind gusted up to 40 miles per hour. And late in the afternoon, it started snowing.\r\nIt was exactly what Ollie Fralick and his friends had envisioned for wha… [+1105 chars]"
+      "author": "Bernie Becker",
+      "title": "White House presses Nvidia over tax breaks for foreign chip sales - Politico",
+      "description": "Nvidia got close to $9 billion in benefits from the tax break between 2023 and 2025, Sen. Sheldon Whitehouse noted in a letter to Jensen Huang.",
+      "url": "https://www.politico.com/live-updates/2026/12/23/congress/whitehouse-presses-nvidia-over-tax-breaks-for-foreign-chip-sales-01226510",
+      "urlToImage": "https://www.politico.com/dims4/default/51db78e/2147483647/resize/1200x/quality/90/?url=https%3A%2F%2Fstatic.politico.com%2F0d%2F84%2Ff3f5724b42f7a6c4df245001d8ae%2Fhttps-delivery-gettyimages.com%2Fdownloads%2F2267107477",
+      "publishedAt": "2026-12-23T19:45:26Z",
+      "content": null
     },
     {
       "source": {
-        "id": null,
-        "name": "KEYE TV CBS Austin"
+        "id": "techcrunch",
+        "name": "TechCrunch"
       },
-      "author": "Tara Brolley, Stephanie Gonzalez",
-      "title": "Police respond to 'potential active threat' at Cedar Park H-E-B - KEYE",
-      "description": "No description available.",
-      "url": "https://cbsaustin.com/news/local/police-respond-to-potential-active-threat-at-cedar-park-h-e-b",
-      "urlToImage": "https://cbsaustin.com/resources/media2/16x9/768/1320/center/90/9e66be19-59fd-4f60-bab9-d36cd9e5b47c-5_34HEBThreat.png",
-      "publishedAt": "2026-12-22T19:50:04Z",
-      "content": "CEDAR PARK, Texas The Cedar Park Police Department has launched a criminal investigation after a reported shooting threat prompted the evacuation of an H-E-B and a multi-agency law enforcement respon… [+2747 chars]"
+      "author": "Aisha Malik",
+      "title": "Tesla delivers its first Cybercab to a private customer - TechCrunch",
+      "description": "The delivery marks the company's first sale of its two-seater robotaxi that lacks a steering wheel or pedals to a private customer, despite an ongoing federal investigation into whether the vehicle meets safety standards.",
+      "url": "https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer/",
+      "urlToImage": "https://techcrunch.com/wp-content/uploads/2026/09/tesla-cybercab-open.jpg?resize=1200,856",
+      "publishedAt": "2026-12-23T19:27:01Z",
+      "content": "Tesla has delivered its first Cybercab to an external customer, CEO Elon Musk said on Wednesday on X. The Cybercab was delivered to Matt Holm, founder of the Tesla Owners Club of Austin, Texas. \r\nThe… [+2118 chars]"
     }
   ],
   "bbc": [
     {
       "source": "BBC",
-      "title": "Russian strikes kill at least 14 in Ukraine as Christmas ceasefire approaches",
-      "description": "Those killed include a mother and her two daughters in Zaporizhzhia, as a sustained attack on Kyiv cut power to thousands.",
-      "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Wed, 23 Dec 2026 18:43:15 GMT"
+      "title": "Zelensky and Putin say truce largely holding as Ukraine and allies call for extension",
+      "description": "The Ukrainian leader said the situation was \"calm in most sectors\" while his Russian counterpart said \"minor violations\" were of \"no significant consequence\".",
+      "url": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Thu, 24 Dec 2026 17:14:35 GMT"
     },
     {
       "source": "BBC",
-      "title": "Severe weather sweeps across US on busiest travel day before Christmas",
-      "description": "Blizzard warnings are in place across large parts of the central US, with the threat of flash flooding and tornadoes in the south.",
-      "url": "https://www.bbc.co.uk/news/articles/ckgjj77x61neo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Wed, 23 Dec 2026 23:35:36 GMT"
+      "title": "'We're on constant combat alert': Uneasy Christmas near Ukraine front line as ceasefire begins",
+      "description": "Troops near Sumy tell the BBC they won't hesitate to act if Russian forces appear to be preparing to attack.",
+      "url": "https://www.bbc.co.uk/news/articles/cmd77n2q87qno?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Thu, 24 Dec 2026 20:56:02 GMT"
     },
     {
       "source": "BBC",
-      "title": "Hollywood remembers 'extraordinary' Clint Eastwood after death aged 96",
-      "description": "Arnold Schwarzenegger is among the stars paying tribute to the acclaimed actor and director.",
-      "url": "https://www.bbc.co.uk/news/articles/cmeww1742pv7o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Wed, 23 Dec 2026 16:02:19 GMT"
+      "title": "Christmas Eve storm bring flight chaos and flood warnings to US",
+      "description": "Alongside travel disruption, flood warnings were in place for coastal areas of the US and Canada, including parts of Connecticut.",
+      "url": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Thu, 24 Dec 2026 23:14:29 GMT"
     },
     {
       "source": "BBC",
-      "title": "Hezbollah supporters disrupt Beirut airport access as protests intensify",
-      "description": "Protesters in Beirut block roads, disrupting access to the city's airport, as demonstrations against the disarmament of Hezbollah intensify.",
-      "url": "https://www.bbc.co.uk/news/articles/cme33zrnk2ero?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Wed, 23 Dec 2026 16:56:28 GMT"
+      "title": "At least 19 people killed in suicide bombing at Pakistan funeral",
+      "description": "Local media reports suggest the death toll from the explosion in the Khyber Pakhtunkhwa province may rise further.",
+      "url": "https://www.bbc.co.uk/news/articles/c3j44v14x8wzo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Thu, 24 Dec 2026 15:31:12 GMT"
     },
     {
       "source": "BBC",
-      "title": "Anthropic's internal AI agents could cheat safety controls, report says",
-      "description": "Independent researchers say the vulnerability is theoretical - but if acted on could increase potential future \"catastrophic\" AI risks.",
-      "url": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Wed, 23 Dec 2026 12:36:17 GMT"
+      "title": "Demand for cash jumps in Canada after cyber-attack warning",
+      "description": "Some Canadians have reported problems withdrawing cash after Ottawa advised residents to keep some on hand in case a cyber-attack or digital outage disrupted online banking.",
+      "url": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Thu, 24 Dec 2026 19:16:27 GMT"
     },
     {
       "source": "BBC",
-      "title": "Serbia's student movement finally agrees choice for PM two months after ousting Vučić",
-      "description": "As former governor of the National Bank of Serbia, Dejan Šoškić is one of very few from the Student List with experience of running a major state institution.",
-      "url": "https://www.bbc.co.uk/news/articles/cm4ggdqgv0e1o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Wed, 23 Dec 2026 08:03:46 GMT"
+      "title": "Belgium's king uses Christmas message to call for end to political crisis",
+      "description": "King Philippe accuses \"partisan interests\" of prevailing over \"the common good\" in his speech following the resignation of the prime minister.",
+      "url": "https://www.bbc.co.uk/news/articles/c65yyrjn18vno?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Thu, 24 Dec 2026 16:58:08 GMT"
     },
     {
       "source": "BBC",
-      "title": "Finland says unmanned object shot down after crossing eastern border with Russia",
-      "description": "Officials said the object was likely an unmanned aircraft or missile, but refused to say on whether it had been fired from Russia.",
-      "url": "https://www.bbc.co.uk/news/articles/cw200m0pekdro?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Wed, 23 Dec 2026 16:54:36 GMT"
+      "title": "Christmas Eve spacewalk disrupted by 'finicky' connector on International Space Station",
+      "description": "Two astronauts floated outside for the urgent mission but could not disconnect one of four ammonia lines on the failing coolant pump.",
+      "url": "https://www.bbc.co.uk/news/articles/c6999rjzyrnlo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Thu, 24 Dec 2026 20:54:43 GMT"
     },
     {
       "source": "BBC",
-      "title": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
-      "description": "In his first meeting with the US president, the new Israeli prime minister described Trump as the \"best friend of Israel\".",
-      "url": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Wed, 23 Dec 2026 15:26:37 GMT"
+      "title": "Sale of Meta smart glasses banned in Netherlands",
+      "description": "Meta said it would appeal, saying the decision was based on \"an incorrect assessment\" of its products and privacy protections.",
+      "url": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Thu, 24 Dec 2026 16:40:54 GMT"
     },
     {
       "source": "BBC",
-      "title": "US-China trade truce extended by six months, Bessent says",
+      "title": "Tobacco giant Imperial Brands set to leave UK stock market in £30bn takeover",
+      "description": "Imperial Brands, which owns Davidoff cigarettes and Blu Vapes, would be the latest big UK company to leave the FTSE 100.",
+      "url": "https://www.bbc.co.uk/news/articles/crpddvjpyx50o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Thu, 24 Dec 2026 15:28:06 GMT"
+    },
+    {
+      "source": "BBC",
+      "title": "Sale of Meta smart glasses banned in Netherlands",
+      "description": "Meta said it would appeal, saying the decision was based on \"an incorrect assessment\" of its products and privacy protections.",
+      "url": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Thu, 24 Dec 2026 16:40:54 GMT"
+    },
+    {
+      "source": "BBC",
+      "title": "US and China agree to extend trade truce by six months",
       "description": "The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing.",
       "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Wed, 23 Dec 2026 23:38:51 GMT"
+      "publishedAt": "Thu, 24 Dec 2026 14:25:11 GMT"
+    },
+    {
+      "source": "BBC",
+      "title": "Demand for cash jumps in Canada after cyber-attack warning",
+      "description": "Some Canadians have reported problems withdrawing cash after Ottawa advised residents to keep some on hand in case a cyber-attack or digital outage disrupted online banking.",
+      "url": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Thu, 24 Dec 2026 19:16:27 GMT"
+    },
+    {
+      "source": "BBC",
+      "title": "Giant airship company goes into administration",
+      "description": "The company says it has been unable to secure the necessary funding to take it into production.",
+      "url": "https://www.bbc.co.uk/news/articles/c5n442ll0mgmo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Thu, 24 Dec 2026 13:34:28 GMT"
     },
     {
       "source": "BBC",
@@ -129,24 +170,10 @@
     },
     {
       "source": "BBC",
-      "title": "Why new US chip controls will be all but impossible to enforce",
-      "description": "Experts have warned existing loopholes and customs challenges will undermine the US drive to restrict chip sales to China.",
-      "url": "https://www.bbc.co.uk/news/articles/cm200p74pq3eo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Wed, 23 Dec 2026 09:57:01 GMT"
-    },
-    {
-      "source": "BBC",
-      "title": "Anthropic's internal AI agents could cheat safety controls, report says",
-      "description": "Independent researchers say the vulnerability is theoretical - but if acted on could increase potential future \"catastrophic\" AI risks.",
-      "url": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Wed, 23 Dec 2026 12:36:17 GMT"
-    },
-    {
-      "source": "BBC",
-      "title": "'Dunesday' lifts Hollywood box office past $10bn for first time since pandemic",
-      "description": "The milestone comes after a record-breaking weekend for Dune: Part Three and Avengers: Doomsday.",
-      "url": "https://www.bbc.co.uk/news/articles/cxj004drvqj2o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Wed, 23 Dec 2026 03:03:02 GMT"
+      "title": "South Korea's 'divorce of the century' closes as court confirms $700m settlement",
+      "description": "The ruling ends the SK Group chairman's nine-year legal battle with his ex-wife.",
+      "url": "https://www.bbc.co.uk/news/articles/cmn44v8jndqvo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Thu, 24 Dec 2026 03:20:17 GMT"
     },
     {
       "source": "BBC",
@@ -154,20 +181,6 @@
       "description": "Farmers are angry store vegetable bags are being sold for 1p while they struggle with rising costs.",
       "url": "https://www.bbc.co.uk/news/articles/cmdxxrky7xpeo?at_medium=RSS&at_campaign=rss",
       "publishedAt": "Tue, 22 Dec 2026 15:02:11 GMT"
-    },
-    {
-      "source": "BBC",
-      "title": "Why TV prices are beating inflation",
-      "description": "When most things are getting more expensive, televisions have become better value. Why is that?",
-      "url": "https://www.bbc.co.uk/news/articles/cw0740mk59ydo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Wed, 23 Dec 2026 00:01:37 GMT"
-    },
-    {
-      "source": "BBC",
-      "title": "China and EU criticise US move to restrict AI chip exports",
-      "description": "Beijing's Commerce Ministry has warned it will take countermeasures if the US presses ahead after passing new laws.",
-      "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Tue, 22 Dec 2026 14:38:28 GMT"
     }
   ],
   "reuters": [],
@@ -177,49 +190,49 @@
       "GLP-1": 3,
       "Iran oil": 0,
       "Federal Reserve": 1,
-      "Bitcoin": 93
+      "Bitcoin": 61
     },
     "trending_searches": []
   },
   "market": {
     "NASDAQ": {
-      "price": 25028.96,
-      "change_pct": 0.05,
+      "price": 25187.15,
+      "change_pct": 1.78,
       "symbol": "^IXIC"
     },
     "S&P 500": {
-      "price": 7378.44,
-      "change_pct": 0.4,
+      "price": 7430.93,
+      "change_pct": 1.54,
       "symbol": "^GSPC"
     },
     "道瓊斯": {
-      "price": 50106.46,
-      "change_pct": 0.62,
+      "price": 50539.15,
+      "change_pct": 1.52,
       "symbol": "^DJI"
     },
     "黃金": {
-      "price": 3637.6,
-      "change_pct": 0.84,
+      "price": 3646.7,
+      "change_pct": 0.78,
       "symbol": "GC=F"
     },
     "WTI 原油": {
-      "price": 81.22,
-      "change_pct": -3.7,
+      "price": 80.93,
+      "change_pct": -0.44,
       "symbol": "CL=F"
     },
     "比特幣": {
-      "price": 46953.4,
-      "change_pct": -2.15,
+      "price": 49294.5,
+      "change_pct": 4.88,
       "symbol": "BTC-USD"
     },
     "英鎊/美元": {
-      "price": 1.27,
-      "change_pct": -0.22,
+      "price": 1.28,
+      "change_pct": 0.02,
       "symbol": "GBPUSD=X"
     },
     "美元/人民幣": {
-      "price": 6.7,
-      "change_pct": -0.03,
+      "price": 6.67,
+      "change_pct": -0.54,
       "symbol": "CNY=X"
     }
   }
