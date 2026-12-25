@@ -1,20 +1,33 @@
 {
-  "date": "2026年12月25日",
-  "date_iso": "2026-12-25",
-  "generated_at": "2026-12-25T07:52:34.368139+08:00",
+  "date": "2026年12月26日",
+  "date_iso": "2026-12-26",
+  "generated_at": "2026-12-26T07:40:00.143238+08:00",
   "newsapi": [
     {
       "source": {
-        "id": "associated-press",
-        "name": "Associated Press"
+        "id": "al-jazeera-english",
+        "name": "Al Jazeera English"
       },
-      "author": "Aamer Madhani, Ken Sweet",
-      "title": "UAE investors are pulling stake in Trump family-linked crypto firm - AP News",
-      "description": "Investors linked to the United Arab Emirates ruling family are pulling their investment from the Trump-family-connected crypto firm World Liberty Financial. The UAE government announced Wednesday it is donating its 49% stake to a non-revokable trust controlle…",
-      "url": "https://apnews.com/article/trump-crypto-uae-fbdfe5a466c5b2edd042b62290bac7ed",
-      "urlToImage": "https://dims.apnews.com/dims4/default/571c04b/2147483647/strip/true/crop/5334x3556+0+0/resize/1200x800!/quality/90/?url=https%3A%2F%2Fassets.apnews.com%2F88%2F87%2F18e2055bd7f61190c8c5ffa3b4be%2F530a1cae3f3a441b9a783c669bbf66b0",
-      "publishedAt": "2026-12-23T21:00:00Z",
-      "content": "WASHINGTON (AP) The United Arab Emirates said on Wednesday that investors tied to the countrys ruling family are pulling their investment in the Trump familys crypto firm World Liberty Financial as D… [+3374 chars]"
+      "author": "Noor Kareem",
+      "title": "What’s behind the record $1 trillion US holiday shopping spree? - Al Jazeera",
+      "description": "US spending surges 5 percent this holiday season despite persistent concerns about affordability and inflation.",
+      "url": "https://www.aljazeera.com/economy/2026/12/24/whats-behind-the-record-1-trillion-us-holiday-shopping-spree",
+      "urlToImage": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b2d3a6becc1-1798126187.jpg?resize=1920%2C1440",
+      "publishedAt": "2026-12-24T22:10:45Z",
+      "content": "US consumers are expected to spend a record-breaking $1.01 trillion this holiday season despite rising inflation and a cost-of-living crisis that has been a major concern for many Americans.\r\nThe US … [+5293 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "CNBC"
+      },
+      "author": "Luke Fountain",
+      "title": "UAE ‘Spy Sheikh’ gives up 49% stake in Trump family’s proposed crypto bank, source says - CNBC",
+      "description": "The divestment comes as Democrats prepare to investigate the UAE’s investment in Trump’s World Liberty Financial and subsequent U.S. policy decisions.",
+      "url": "https://www.cnbc.com/2026/12/24/uae-spy-sheikh-trump-world-liberty-crypto-bank.html",
+      "urlToImage": "https://image.cnbcfm.com/api/v1/image/108212599-1760553622050-2894ab029389ecfa.jpg?v=1787865132&w=1920&h=1080",
+      "publishedAt": "2026-12-24T21:23:37Z",
+      "content": "Emirati investors backed by the United Arab Emirates' powerful official known as the \"Spy Sheikh\" have also relinquished their 49% stake in the holding company for the Trump family's proposed cryptoc… [+3201 chars]"
     },
     {
       "source": {
@@ -22,81 +35,62 @@
         "name": "Fox Business"
       },
       "author": "Sophia Compton",
-      "title": "Gas prices dip ahead of Christmas, but 2 states remain stubbornly above $5 - Fox Business",
-      "description": "Holiday travelers are seeing lower gas prices ahead of Christmas as the national average drops to $3.36 for regular and $5 for diesel, according to AAA data.",
-      "url": "https://www.foxbusiness.com/lifestyle/gas-prices-dip-ahead-christmas-but-two-states-remain-stubbornly-above-5",
-      "urlToImage": "https://a57.foxnews.com/static.foxbusiness.com/foxbusiness.com/content/uploads/2024/04/0/0/California-Emissions.jpg?ve=1&tl=1",
-      "publishedAt": "2026-12-23T20:55:00Z",
-      "content": "Holiday travelers hitting the road ahead of Christmas this Friday are experiencing some relief at the pump with fuel costs continuing to trend lower across the country.\r\nAs of Dec. 23, the national a… [+2210 chars]"
+      "title": "Why investors are suddenly obsessed with 2 century-old analog brands - Fox Business",
+      "description": "Retail investors pile into Xerox and Eastman Kodak Company shares as cyberattack fears fuel bets on paper records and microfilm backups.",
+      "url": "https://www.foxbusiness.com/technology/why-investors-suddenly-obsessed-2-century-old-analog-brands",
+      "urlToImage": "https://a57.foxnews.com/static.foxbusiness.com/foxbusiness.com/content/uploads/2026/12/0/0/eastman-kodak-1.jpg?ve=1&tl=1",
+      "publishedAt": "2026-12-24T20:31:00Z",
+      "content": "Retail investors are rushing into shares of century-old staples Xerox and Eastman Kodak Company on bets that AI-driven cyber threats will drive up demand for microfilm and physical paper records.\r\nTh… [+2195 chars]"
     },
     {
       "source": {
-        "id": "nbc-news",
-        "name": "NBC News"
+        "id": null,
+        "name": "Ctinsider.com"
       },
-      "author": "Justin Rohrlich",
-      "title": "SpaceX employee died after being pressured to work 80 hours a week and denied medical leave, lawsuit says - NBC News",
-      "description": "A young SpaceX technician suffering from years of agonizing arthritis pain died by suicide in July after he was allegedly pressured to work up to 80 hours a week and his pleas for time off to see a doctor were ignored, according to a federal lawsuit filed by …",
-      "url": "https://www.nbcnews.com/news/us-news/spacex-employee-died-pressured-work-80-hours-week-denied-medical-leave-rcna616169",
-      "urlToImage": "https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1200-630,f_auto,q_auto:best/rockcms/2026-06/260616-spacex-mb-1339-9085f6.jpg",
-      "publishedAt": "2026-12-23T19:47:51Z",
-      "content": "Just a moment.\r\nWe are getting your experience ready."
-    },
-    {
-      "source": {
-        "id": "politico",
-        "name": "Politico"
-      },
-      "author": "Bernie Becker",
-      "title": "White House presses Nvidia over tax breaks for foreign chip sales - Politico",
-      "description": "Nvidia got close to $9 billion in benefits from the tax break between 2023 and 2025, Sen. Sheldon Whitehouse noted in a letter to Jensen Huang.",
-      "url": "https://www.politico.com/live-updates/2026/12/23/congress/whitehouse-presses-nvidia-over-tax-breaks-for-foreign-chip-sales-01226510",
-      "urlToImage": "https://www.politico.com/dims4/default/51db78e/2147483647/resize/1200x/quality/90/?url=https%3A%2F%2Fstatic.politico.com%2F0d%2F84%2Ff3f5724b42f7a6c4df245001d8ae%2Fhttps-delivery-gettyimages.com%2Fdownloads%2F2267107477",
-      "publishedAt": "2026-12-23T19:45:26Z",
-      "content": null
-    },
-    {
-      "source": {
-        "id": "techcrunch",
-        "name": "TechCrunch"
-      },
-      "author": "Aisha Malik",
-      "title": "Tesla delivers its first Cybercab to a private customer - TechCrunch",
-      "description": "The delivery marks the company's first sale of its two-seater robotaxi that lacks a steering wheel or pedals to a private customer, despite an ongoing federal investigation into whether the vehicle meets safety standards.",
-      "url": "https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer/",
-      "urlToImage": "https://techcrunch.com/wp-content/uploads/2026/09/tesla-cybercab-open.jpg?resize=1200,856",
-      "publishedAt": "2026-12-23T19:27:01Z",
-      "content": "Tesla has delivered its first Cybercab to an external customer, CEO Elon Musk said on Wednesday on X. The Cybercab was delivered to Matt Holm, founder of the Tesla Owners Club of Austin, Texas. \r\nThe… [+2118 chars]"
+      "author": "Kendra Baker",
+      "title": "Christmas Eve storm causes road closures across Connecticut - CT Insider",
+      "description": "Road closures are being reported across Connecticut as heavy rain and strong winds from the Christmas Eve storm cause flooding and bring down trees.",
+      "url": "https://www.ctinsider.com/news/article/ct-christmas-eve-storm-2026-road-closures-22596794.php",
+      "urlToImage": "https://s.hdnux.com/photos/01/70/23/02/31535273/5/rawImage.jpg",
+      "publishedAt": "2026-12-24T20:25:59Z",
+      "content": "A driver navigates flooding on Diamond Hill Road in Redding during a Christmas Eve storm on Thursday, Dec. 24, 2026.\r\nPatrick Sikes/For Hearst Connecticut Media\r\nFlooding in Norwalk during a Christma… [+9565 chars]"
     }
   ],
   "bbc": [
     {
       "source": "BBC",
-      "title": "Zelensky and Putin say truce largely holding as Ukraine and allies call for extension",
-      "description": "The Ukrainian leader said the situation was \"calm in most sectors\" while his Russian counterpart said \"minor violations\" were of \"no significant consequence\".",
-      "url": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Thu, 24 Dec 2026 17:14:35 GMT"
+      "title": "Russia launches missile attack on Kyiv after Christmas ceasefire expires",
+      "description": "Kyiv Mayor Vitaly Klitschko reported explosions in the city, urging residents to shelter.",
+      "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Fri, 25 Dec 2026 23:21:36 GMT"
     },
     {
       "source": "BBC",
-      "title": "'We're on constant combat alert': Uneasy Christmas near Ukraine front line as ceasefire begins",
-      "description": "Troops near Sumy tell the BBC they won't hesitate to act if Russian forces appear to be preparing to attack.",
-      "url": "https://www.bbc.co.uk/news/articles/cmd77n2q87qno?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Thu, 24 Dec 2026 20:56:02 GMT"
+      "title": "China warns of global economic chaos over US chip law",
+      "description": "Trump has acknowledged that the legislation would \"likely cause a large-scale trade war, and worse\".",
+      "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Fri, 25 Dec 2026 14:01:20 GMT"
     },
     {
       "source": "BBC",
-      "title": "Christmas Eve storm bring flight chaos and flood warnings to US",
-      "description": "Alongside travel disruption, flood warnings were in place for coastal areas of the US and Canada, including parts of Connecticut.",
-      "url": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Thu, 24 Dec 2026 23:14:29 GMT"
+      "title": "US storms leave thousands without power and travel disrupted on Christmas Day",
+      "description": "The northeast has been hardest hit, and more than 2,700 flights have been delayed and 400 cancelled so far.",
+      "url": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Fri, 25 Dec 2026 21:15:05 GMT"
     },
     {
       "source": "BBC",
-      "title": "At least 19 people killed in suicide bombing at Pakistan funeral",
-      "description": "Local media reports suggest the death toll from the explosion in the Khyber Pakhtunkhwa province may rise further.",
-      "url": "https://www.bbc.co.uk/news/articles/c3j44v14x8wzo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Thu, 24 Dec 2026 15:31:12 GMT"
+      "title": "Pope Leo prays for children in Ukraine, Gaza and Sudan in Christmas blessing",
+      "description": "The pontiff spoke of the darkness of ongoing conflicts, as well as that experienced by the lonely and the homeless.",
+      "url": "https://www.bbc.co.uk/news/articles/crp331wp7gnlo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Fri, 25 Dec 2026 16:09:00 GMT"
+    },
+    {
+      "source": "BBC",
+      "title": "South African influencer Sbahle Mpisane, 33, found dead in Johannesburg",
+      "description": "Police say Mpisane, a fitness influencer and reality TV star, had been stabbed.",
+      "url": "https://www.bbc.co.uk/news/articles/c3ewwx2r91eko?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Fri, 25 Dec 2026 19:26:38 GMT"
     },
     {
       "source": "BBC",
@@ -107,24 +101,24 @@
     },
     {
       "source": "BBC",
-      "title": "Belgium's king uses Christmas message to call for end to political crisis",
-      "description": "King Philippe accuses \"partisan interests\" of prevailing over \"the common good\" in his speech following the resignation of the prime minister.",
-      "url": "https://www.bbc.co.uk/news/articles/c65yyrjn18vno?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Thu, 24 Dec 2026 16:58:08 GMT"
+      "title": "As Bangladesh's ousted leader says she'll return any minute, people fear violence",
+      "description": "Sheikh Hasina insists she will return, in spite of being sentenced to death after she was found guilty of crimes against humanity.",
+      "url": "https://www.bbc.co.uk/news/articles/cqj33m7vg8exo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Fri, 25 Dec 2026 00:22:28 GMT"
     },
     {
       "source": "BBC",
-      "title": "Christmas Eve spacewalk disrupted by 'finicky' connector on International Space Station",
-      "description": "Two astronauts floated outside for the urgent mission but could not disconnect one of four ammonia lines on the failing coolant pump.",
-      "url": "https://www.bbc.co.uk/news/articles/c6999rjzyrnlo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Thu, 24 Dec 2026 20:54:43 GMT"
+      "title": "DR Congo floods kill at least 115 in Kinshasa",
+      "description": "Some of the victims drowned this week, while others were electrocuted or killed when buildings collapsed, officials say.",
+      "url": "https://www.bbc.co.uk/news/articles/cmx22n1ekdz3o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Thu, 24 Dec 2026 23:14:26 GMT"
     },
     {
       "source": "BBC",
-      "title": "Sale of Meta smart glasses banned in Netherlands",
-      "description": "Meta said it would appeal, saying the decision was based on \"an incorrect assessment\" of its products and privacy protections.",
-      "url": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Thu, 24 Dec 2026 16:40:54 GMT"
+      "title": "China warns of global economic chaos over US chip law",
+      "description": "Trump has acknowledged that the legislation would \"likely cause a large-scale trade war, and worse\".",
+      "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Fri, 25 Dec 2026 14:01:20 GMT"
     },
     {
       "source": "BBC",
@@ -156,13 +150,6 @@
     },
     {
       "source": "BBC",
-      "title": "Giant airship company goes into administration",
-      "description": "The company says it has been unable to secure the necessary funding to take it into production.",
-      "url": "https://www.bbc.co.uk/news/articles/c5n442ll0mgmo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Thu, 24 Dec 2026 13:34:28 GMT"
-    },
-    {
-      "source": "BBC",
       "title": "Pet owners given more information on vet costs as reforms kick in",
       "description": "Large UK vets must now publish price lists for common treatments and clearer breakdowns of pet care plans",
       "url": "https://www.bbc.co.uk/news/articles/c6p33w0xkvw1o?at_medium=RSS&at_campaign=rss",
@@ -177,20 +164,20 @@
     },
     {
       "source": "BBC",
-      "title": "Festive 1p supermarket veg sale causes farmer fury",
-      "description": "Farmers are angry store vegetable bags are being sold for 1p while they struggle with rising costs.",
-      "url": "https://www.bbc.co.uk/news/articles/cmdxxrky7xpeo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Tue, 22 Dec 2026 15:02:11 GMT"
+      "title": "Giant airship company goes into administration",
+      "description": "The company says it has been unable to secure the necessary funding to take it into production.",
+      "url": "https://www.bbc.co.uk/news/articles/c5n442ll0mgmo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Thu, 24 Dec 2026 13:34:28 GMT"
     }
   ],
   "reuters": [],
   "trends": {
     "finance_keywords": {
-      "AI stocks": 1,
-      "GLP-1": 3,
+      "AI stocks": 0,
+      "GLP-1": 4,
       "Iran oil": 0,
       "Federal Reserve": 1,
-      "Bitcoin": 61
+      "Bitcoin": 55
     },
     "trending_searches": []
   },
@@ -221,18 +208,18 @@
       "symbol": "CL=F"
     },
     "比特幣": {
-      "price": 49294.5,
-      "change_pct": 4.88,
+      "price": 49855.7,
+      "change_pct": 1.36,
       "symbol": "BTC-USD"
     },
     "英鎊/美元": {
       "price": 1.28,
-      "change_pct": 0.02,
+      "change_pct": 0.36,
       "symbol": "GBPUSD=X"
     },
     "美元/人民幣": {
       "price": 6.67,
-      "change_pct": -0.54,
+      "change_pct": -0.51,
       "symbol": "CNY=X"
     }
   }
