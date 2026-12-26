@@ -1,117 +1,131 @@
 {
-  "date": "2026年12月26日",
-  "date_iso": "2026-12-26",
-  "generated_at": "2026-12-26T07:40:00.143238+08:00",
+  "date": "2026年12月27日",
+  "date_iso": "2026-12-27",
+  "generated_at": "2026-12-27T07:20:55.086957+08:00",
   "newsapi": [
     {
       "source": {
-        "id": "al-jazeera-english",
-        "name": "Al Jazeera English"
-      },
-      "author": "Noor Kareem",
-      "title": "What’s behind the record $1 trillion US holiday shopping spree? - Al Jazeera",
-      "description": "US spending surges 5 percent this holiday season despite persistent concerns about affordability and inflation.",
-      "url": "https://www.aljazeera.com/economy/2026/12/24/whats-behind-the-record-1-trillion-us-holiday-shopping-spree",
-      "urlToImage": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b2d3a6becc1-1798126187.jpg?resize=1920%2C1440",
-      "publishedAt": "2026-12-24T22:10:45Z",
-      "content": "US consumers are expected to spend a record-breaking $1.01 trillion this holiday season despite rising inflation and a cost-of-living crisis that has been a major concern for many Americans.\r\nThe US … [+5293 chars]"
-    },
-    {
-      "source": {
         "id": null,
-        "name": "CNBC"
+        "name": "KOMO News"
       },
-      "author": "Luke Fountain",
-      "title": "UAE ‘Spy Sheikh’ gives up 49% stake in Trump family’s proposed crypto bank, source says - CNBC",
-      "description": "The divestment comes as Democrats prepare to investigate the UAE’s investment in Trump’s World Liberty Financial and subsequent U.S. policy decisions.",
-      "url": "https://www.cnbc.com/2026/12/24/uae-spy-sheikh-trump-world-liberty-crypto-bank.html",
-      "urlToImage": "https://image.cnbcfm.com/api/v1/image/108212599-1760553622050-2894ab029389ecfa.jpg?v=1787865132&w=1920&h=1080",
-      "publishedAt": "2026-12-24T21:23:37Z",
-      "content": "Emirati investors backed by the United Arab Emirates' powerful official known as the \"Spy Sheikh\" have also relinquished their 49% stake in the holding company for the Trump family's proposed cryptoc… [+3201 chars]"
+      "author": "Tyler Cunnington, KOMO News Reporter",
+      "title": "Restaurants react to Seattle mayor's plan to address wave of break-ins at small businesses - KOMO",
+      "description": "Seattle Mayor Katie Wilson announced efforts to address a recent wave of break-ins targeting small businesses across the city, as some restaurant and bar owners expressed growing frustration.",
+      "url": "https://komonews.com/news/local/restaurants-react-to-seattle-mayors-plan-to-address-wave-of-break-ins-at-small-businesses",
+      "urlToImage": "https://komonews.com/resources/media2/16x9/1006/1320/0x64/90/86c1bef8-344e-42d1-9bb9-5c07f9170f93-FTP24TYLER11PPKGWILSONBREAKINRESPONSEARP.movframe150.png",
+      "publishedAt": "2026-12-25T21:22:54Z",
+      "content": "SEATTLE Seattle Mayor Katie Wilson announced efforts to address a recent wave of break-ins targeting small businesses across the city, as some restaurant and bar owners expressed growing frustration … [+7770 chars]"
     },
     {
       "source": {
         "id": null,
         "name": "Fox Business"
       },
-      "author": "Sophia Compton",
-      "title": "Why investors are suddenly obsessed with 2 century-old analog brands - Fox Business",
-      "description": "Retail investors pile into Xerox and Eastman Kodak Company shares as cyberattack fears fuel bets on paper records and microfilm backups.",
-      "url": "https://www.foxbusiness.com/technology/why-investors-suddenly-obsessed-2-century-old-analog-brands",
-      "urlToImage": "https://a57.foxnews.com/static.foxbusiness.com/foxbusiness.com/content/uploads/2026/12/0/0/eastman-kodak-1.jpg?ve=1&tl=1",
-      "publishedAt": "2026-12-24T20:31:00Z",
-      "content": "Retail investors are rushing into shares of century-old staples Xerox and Eastman Kodak Company on bets that AI-driven cyber threats will drive up demand for microfilm and physical paper records.\r\nTh… [+2195 chars]"
+      "author": "Brittany Miller",
+      "title": "Ford sued over Bronco Sport carbon monoxide deaths after 704K recall - Fox Business",
+      "description": "Two federal wrongful-death lawsuits in Ohio accuse Ford over carbon monoxide deaths in a 2021 Bronco Sport as a 704,152-vehicle recall awaits a remedy expected in August 2027.",
+      "url": "https://www.foxbusiness.com/lifestyle/ford-sued-over-bronco-sport-carbon-monoxide-deaths-after-704k-recall",
+      "urlToImage": "https://a57.foxnews.com/static.foxbusiness.com/foxbusiness.com/content/uploads/2024/08/0/0/ford-logo.jpg?ve=1&tl=1",
+      "publishedAt": "2026-12-25T20:44:00Z",
+      "content": "Ford Motor Company is facing two federal wrongful-death lawsuits in Ohio following the deaths of two college students found inside a 2021 Ford Bronco Sport, after the automaker announced a 704,152-ve… [+3490 chars]"
     },
     {
       "source": {
         "id": null,
-        "name": "Ctinsider.com"
+        "name": "Twz.com"
       },
-      "author": "Kendra Baker",
-      "title": "Christmas Eve storm causes road closures across Connecticut - CT Insider",
-      "description": "Road closures are being reported across Connecticut as heavy rain and strong winds from the Christmas Eve storm cause flooding and bring down trees.",
-      "url": "https://www.ctinsider.com/news/article/ct-christmas-eve-storm-2026-road-closures-22596794.php",
-      "urlToImage": "https://s.hdnux.com/photos/01/70/23/02/31535273/5/rawImage.jpg",
-      "publishedAt": "2026-12-24T20:25:59Z",
-      "content": "A driver navigates flooding on Diamond Hill Road in Redding during a Christmas Eve storm on Thursday, Dec. 24, 2026.\r\nPatrick Sikes/For Hearst Connecticut Media\r\nFlooding in Norwalk during a Christma… [+9565 chars]"
+      "author": "Tyler Rogoway",
+      "title": "NASA Administrator Quotes Emperor Palpatine In Response To SR-71 Parts Hunt Report - TWZ",
+      "description": "Jared Isaacman gave an encouraging reply to SR-71 revival questions with a famous line from a Star Wars villain.",
+      "url": "https://www.twz.com/air/nasa-administrator-quotes-emperor-palpatine-in-response-to-sr-71-parts-hunt-report",
+      "urlToImage": "https://www.twz.com/wp-content/uploads/2026/12/SR71-NASA-ISAACMAN-Star-Wars.jpg?w=1200",
+      "publishedAt": "2026-12-25T20:19:31Z",
+      "content": "The TWZ Newsletter\r\nWeekly insights and analysis on the latest developments in military technology, strategy, and foreign policy.\r\nAll the SR-71 enjoyers and aviation aficionados just got a big Chris… [+3590 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "New York Post"
+      },
+      "author": "Ariel Zilber",
+      "title": "Brides-to-be eye 5-carat diamonds for under $5K as lab-grown prices plunge 30%: report - New York Post",
+      "description": "A three-carat stone from a lab carries a median retail price tag of just $2,400 — compared with $52,500 for comparable diamond pulled from the earth.",
+      "url": "https://nypost.com/2026/12/25/business/brides-to-be-eye-5-carat-diamonds-for-under-5k-as-lab-grown-prices-plunge-30-report/",
+      "urlToImage": "https://nypost.com/wp-content/uploads/sites/2/2026/12/153059535.jpg?quality=75&strip=all&w=1200",
+      "publishedAt": "2026-12-25T17:51:00Z",
+      "content": "Diamonds may be forever, but their price tags certainly arent.\r\nBrides-to-be are setting their sights on five-carat sparklers that can now be had for less than $5,000 as the price of three-carat lab-… [+3322 chars]"
     }
   ],
   "bbc": [
     {
       "source": "BBC",
-      "title": "Russia launches missile attack on Kyiv after Christmas ceasefire expires",
-      "description": "Kyiv Mayor Vitaly Klitschko reported explosions in the city, urging residents to shelter.",
+      "title": "Zelensky warns of potential 'massive' Russian strikes ahead of next ceasefire",
+      "description": "His warning comes after one person was killed and 13 others injured in a strike in Kyiv, with attacks also reported in Zaporizhzhia and Odesa.",
       "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Fri, 25 Dec 2026 23:21:36 GMT"
+      "publishedAt": "Sat, 26 Dec 2026 13:05:14 GMT"
     },
     {
       "source": "BBC",
-      "title": "China warns of global economic chaos over US chip law",
-      "description": "Trump has acknowledged that the legislation would \"likely cause a large-scale trade war, and worse\".",
-      "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Fri, 25 Dec 2026 14:01:20 GMT"
+      "title": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
+      "description": "Finland's defence minister said it took the \"suspected territorial violation\" seriously and an investigation has been launched.",
+      "url": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Sat, 26 Dec 2026 16:48:08 GMT"
     },
     {
       "source": "BBC",
-      "title": "US storms leave thousands without power and travel disrupted on Christmas Day",
-      "description": "The northeast has been hardest hit, and more than 2,700 flights have been delayed and 400 cancelled so far.",
-      "url": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Fri, 25 Dec 2026 21:15:05 GMT"
+      "title": "Hezbollah's top military commander targeted in air strike, Israel says",
+      "description": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
+      "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Sat, 26 Dec 2026 21:38:10 GMT"
     },
     {
       "source": "BBC",
-      "title": "Pope Leo prays for children in Ukraine, Gaza and Sudan in Christmas blessing",
-      "description": "The pontiff spoke of the darkness of ongoing conflicts, as well as that experienced by the lonely and the homeless.",
-      "url": "https://www.bbc.co.uk/news/articles/crp331wp7gnlo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Fri, 25 Dec 2026 16:09:00 GMT"
+      "title": "Turkey put Hamas chief under protection over Israel assassination fears, Palestinian official tells BBC",
+      "description": "The official claims Turkey told Khalil al-Hayya they had tracked secret messages indicating an Israeli plot to kill Hamas leaders there.",
+      "url": "https://www.bbc.co.uk/news/articles/crz99gl7dpdzo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Sat, 26 Dec 2026 19:03:59 GMT"
     },
     {
       "source": "BBC",
-      "title": "South African influencer Sbahle Mpisane, 33, found dead in Johannesburg",
-      "description": "Police say Mpisane, a fitness influencer and reality TV star, had been stabbed.",
-      "url": "https://www.bbc.co.uk/news/articles/c3ewwx2r91eko?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Fri, 25 Dec 2026 19:26:38 GMT"
+      "title": "Beirut suspends all flights as protests block roads again after Christmas pause",
+      "description": "Travellers were forced to drag luggage on foot amid worst showdown between Hezbollah and the government in years.",
+      "url": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Sat, 26 Dec 2026 23:03:13 GMT"
     },
     {
       "source": "BBC",
-      "title": "Demand for cash jumps in Canada after cyber-attack warning",
-      "description": "Some Canadians have reported problems withdrawing cash after Ottawa advised residents to keep some on hand in case a cyber-attack or digital outage disrupted online banking.",
-      "url": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Thu, 24 Dec 2026 19:16:27 GMT"
+      "title": "Crowd crush kills 21 people waiting for food and Christmas gifts in Nigeria",
+      "description": "The incident comes a day after at least 19 people died in similar incidents in southern Nigeria.",
+      "url": "https://www.bbc.co.uk/news/articles/cwp883p2qeg5o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Sat, 26 Dec 2026 20:45:16 GMT"
     },
     {
       "source": "BBC",
-      "title": "As Bangladesh's ousted leader says she'll return any minute, people fear violence",
-      "description": "Sheikh Hasina insists she will return, in spite of being sentenced to death after she was found guilty of crimes against humanity.",
-      "url": "https://www.bbc.co.uk/news/articles/cqj33m7vg8exo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Fri, 25 Dec 2026 00:22:28 GMT"
+      "title": "Unrest grows in Bangladesh border town ahead of Sheikh Hasina's planned return",
+      "description": "Awami League activists erect barricades as police boost security ahead of the ex-PM's planned return.",
+      "url": "https://www.bbc.co.uk/news/articles/cqrkk011ggjno?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Sat, 26 Dec 2026 16:14:23 GMT"
     },
     {
       "source": "BBC",
-      "title": "DR Congo floods kill at least 115 in Kinshasa",
-      "description": "Some of the victims drowned this week, while others were electrocuted or killed when buildings collapsed, officials say.",
-      "url": "https://www.bbc.co.uk/news/articles/cmx22n1ekdz3o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Thu, 24 Dec 2026 23:14:26 GMT"
+      "title": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
+      "description": "The attack, in the Lake Chad region, comes amid a resurgence of jihadist violence affecting several West African nations.",
+      "url": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Sat, 26 Dec 2026 15:19:58 GMT"
+    },
+    {
+      "source": "BBC",
+      "title": "Boxing Day sales footfall down 11% year on year",
+      "description": "Figures from MRI Software show footfall across all UK retail destinations was 11% below last year's level.",
+      "url": "https://www.bbc.co.uk/news/articles/cvy00939y8ydo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Sat, 26 Dec 2026 18:08:04 GMT"
+    },
+    {
+      "source": "BBC",
+      "title": "Keep the labels and sell it straight away - how to make money from unwanted Christmas presents",
+      "description": "From keeping labels intact to avoiding online scammers, experts share their tips.",
+      "url": "https://www.bbc.co.uk/news/articles/c35y19vlx8vpo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Sat, 26 Dec 2026 09:50:53 GMT"
     },
     {
       "source": "BBC",
@@ -136,24 +150,10 @@
     },
     {
       "source": "BBC",
-      "title": "US and China agree to extend trade truce by six months",
-      "description": "The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing.",
-      "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Thu, 24 Dec 2026 14:25:11 GMT"
-    },
-    {
-      "source": "BBC",
       "title": "Demand for cash jumps in Canada after cyber-attack warning",
       "description": "Some Canadians have reported problems withdrawing cash after Ottawa advised residents to keep some on hand in case a cyber-attack or digital outage disrupted online banking.",
       "url": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo?at_medium=RSS&at_campaign=rss",
       "publishedAt": "Thu, 24 Dec 2026 19:16:27 GMT"
-    },
-    {
-      "source": "BBC",
-      "title": "Pet owners given more information on vet costs as reforms kick in",
-      "description": "Large UK vets must now publish price lists for common treatments and clearer breakdowns of pet care plans",
-      "url": "https://www.bbc.co.uk/news/articles/c6p33w0xkvw1o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Wed, 23 Dec 2026 15:14:00 GMT"
     },
     {
       "source": "BBC",
@@ -164,20 +164,20 @@
     },
     {
       "source": "BBC",
-      "title": "Giant airship company goes into administration",
-      "description": "The company says it has been unable to secure the necessary funding to take it into production.",
-      "url": "https://www.bbc.co.uk/news/articles/c5n442ll0mgmo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Thu, 24 Dec 2026 13:34:28 GMT"
+      "title": "US and China agree to extend trade truce by six months",
+      "description": "The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing.",
+      "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Thu, 24 Dec 2026 14:25:11 GMT"
     }
   ],
   "reuters": [],
   "trends": {
     "finance_keywords": {
-      "AI stocks": 0,
+      "AI stocks": 1,
       "GLP-1": 4,
       "Iran oil": 0,
       "Federal Reserve": 1,
-      "Bitcoin": 55
+      "Bitcoin": 48
     },
     "trending_searches": []
   },
@@ -203,13 +203,13 @@
       "symbol": "GC=F"
     },
     "WTI 原油": {
-      "price": 80.93,
-      "change_pct": -0.44,
+      "price": 80.63,
+      "change_pct": -0.81,
       "symbol": "CL=F"
     },
     "比特幣": {
-      "price": 49855.7,
-      "change_pct": 1.36,
+      "price": 49264.66,
+      "change_pct": -1.19,
       "symbol": "BTC-USD"
     },
     "英鎊/美元": {
