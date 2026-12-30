@@ -1,117 +1,137 @@
 {
-  "date": "2026年12月29日",
-  "date_iso": "2026-12-29",
-  "generated_at": "2026-12-29T10:44:15.583580+08:00",
+  "date": "2026年12月30日",
+  "date_iso": "2026-12-30",
+  "generated_at": "2026-12-30T09:09:00.181431+08:00",
   "newsapi": [
     {
       "source": {
-        "id": "cbs-news",
-        "name": "CBS News"
+        "id": null,
+        "name": "Abcnews.com"
       },
-      "author": "Bill  Whitaker, Aliza  Chasan",
-      "title": "China's BYD is racing ahead in EV sales. Congress is pumping the brakes on sales in the U.S. - CBS News",
-      "description": "China's BYD is the world's top EV producer. But drivers can't purchase one in the U.S., and that's not likely to change anytime soon as lawmakers work to protect the American auto industry.",
-      "url": "https://www.cbsnews.com/news/china-byd-ev-sales-outpacing-us-60-minutes/",
-      "urlToImage": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/22/7887dd2c-2432-4293-929b-f193ea5904a3/thumbnail/1200x630/6933b74c07ccbf1bca4ad9a4092081b4/byd-video-article.jpg",
-      "publishedAt": "2026-12-28T00:30:16Z",
-      "content": "Chinese automaker BYD has electric vehicles that charge in minutes, a model retailing for $10,000, an SUV that can drive in water and an EV that hits 312 mph. \r\nNone of them is for sale in the United… [+3927 chars]"
+      "author": "ABC News - Breaking News, Latest News and Videos",
+      "title": "Trump says Federal Reserve is the 'biggest and most dangerous enemy' of the US - ABC News - Breaking News, Latest News and Videos",
+      "description": null,
+      "url": "https://abcnews.com/Business/trump-federal-reserve-biggest-dangerous-enemy-us/story?id\\\\u003d139219725",
+      "urlToImage": null,
+      "publishedAt": "2026-12-28T23:37:49Z",
+      "content": null
     },
     {
       "source": {
         "id": null,
-        "name": "CNBC"
+        "name": "KVUE.com"
       },
-      "author": "Curtis S. Chin and Jose B. Collazo",
-      "title": "Asia’s year in review: Who had it best — and who had it worst — in 2026 - CNBC",
-      "description": "From a bruising year for farmers to a banner one for K-pop superstar Lisa, we look back at who had it best and worst in Asia in 2026.",
-      "url": "https://www.cnbc.com/2026/12/28/asias-year-in-review-who-had-it-best-and-who-had-it-worst-in-2026.html",
-      "urlToImage": "https://image.cnbcfm.com/api/v1/image/108575931-1797923082914-gettyimages-2309566648-SINGAPORE_BTS.jpeg?v=1797923103&w=1920&h=1080",
-      "publishedAt": "2026-12-27T23:48:13Z",
-      "content": "The National Museum of Singapore illuminated in red to promote South Korean K-pop group BTS's Arirang tour at night in Singapore, on Wednesday, Dec. 16, 2026. Singapore is counting on K-pop superstar… [+10428 chars]"
+      "author": "KVUE",
+      "title": "FAA cancels temporary flight restrictions at Austin's airport Monday evening - KVUE",
+      "description": null,
+      "url": "https://www.kvue.com/article/travel/faa-temporary-flight-restrictions-austin-airport-monday-evening/269-cd113bcc-2c1b-4b8e-bfb0-ba5760c28522",
+      "urlToImage": null,
+      "publishedAt": "2026-12-28T23:12:47Z",
+      "content": null
     },
     {
       "source": {
         "id": null,
-        "name": "Newser"
+        "name": "New York Post"
       },
-      "author": "Jenn Gidman",
-      "title": "Before You Let AI Access Your Accounts, Heed Bank Warnings - Newser",
-      "description": "Major financial institutions are putting up a flag on AI agents helping consumers with their banking",
-      "url": "https://www.newser.com/story/402208/before-you-let-ai-access-your-accounts-heed-bank-warnings.html",
-      "urlToImage": "https://cdn.newser.com/image/1732354-12-20261227173203.jpeg",
-      "publishedAt": "2026-12-27T23:02:00Z",
-      "content": "Increasingly, AI companies are moving beyond standard chatbots to create personal finance tools that can take action within bank, brokerage, and credit card accounts. In response, financial instituti… [+2347 chars]"
+      "author": "Carl Campanile",
+      "title": "Exclusive | NYC property owners facing pied-a-terre tax told to pay in ‘protest’ — here’s what’s behind the strategy - New York Post",
+      "description": "The Real Estate Board of New York is urging property owners subject to the controversial luxury pied-a-terre tax on their second homes to file an official protest when they pay the levy due January…",
+      "url": "https://nypost.com/2026/12/28/us-news/nyc-owners-facing-pied-a-terre-tax-told-to-pay-in-protest-heres-whats-behind-the-strategy/",
+      "urlToImage": "https://nypost.com/wp-content/uploads/sites/2/2026/12/153216748.jpg?quality=75&strip=all&w=1200",
+      "publishedAt": "2026-12-28T23:11:00Z",
+      "content": "Business advocates are urging New Yorkers facing the new pied-a-terre tax to pay up but with an official protest letter that may be their only chance at an eventual refund.\r\nThe Real Estate Board of … [+3721 chars]"
     },
     {
       "source": {
-        "id": "bloomberg",
-        "name": "Bloomberg"
+        "id": null,
+        "name": "MarketWatch"
       },
-      "author": "Anand Krishnamoorthy",
-      "title": "Asian Stocks Set for Cautious Start, Bitcoin Gains: Markets Wrap - Bloomberg.com",
-      "description": "Asian shares slipped alongside US equity-index futures as concerns over chip-export restrictions damped sentiment at the start of the year’s final trading week. Treasuries rose and crude oil declined.",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-27/asian-stocks-set-for-cautious-start-bitcoin-gains-markets-wrap",
-      "urlToImage": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/i8DrJG_Fll7w/v0/1200x800.jpg",
-      "publishedAt": "2026-12-27T22:04:48Z",
-      "content": "Asian shares slipped alongside US equity-index futures as concerns over chip-export restrictions damped sentiment at the start of the years final trading week. Treasuries rose and crude oil declined.… [+327 chars]"
+      "author": "Tomi Kilgore, Myra P. Saefong, Jeffry Bartash, Venessa Wong, Barbara Kollmeyer",
+      "title": "Stock Market Today: Dow, S&P 500 and Nasdaq close lower as bill to curb chip exports weighs on tech stocks; strikes on Cuba add to geopolitical risks. - MarketWatch",
+      "description": "Stocks close lower, but well off their worst levels, as investors grappled with how chip-export controls and Cuba strikes could impact the markets.",
+      "url": "https://www.marketwatch.com/livecoverage/stock-market-today-dow-s-p-500-and-nasdaq-poised-for-weaker-start-in-last-trading-week-of-2027",
+      "urlToImage": "https://images.mktw.net/im-39286769/social",
+      "publishedAt": "2026-12-28T23:05:00Z",
+      "content": null
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Fox Business"
+      },
+      "author": "Louis Casiano",
+      "title": "Iconic retailer Carter’s closes nearly 40 stores, with 150 on the chopping block: report - Fox Business",
+      "description": "After shuttering three OshKosh B’gosh stores on Christmas Eve, Carter’s is set to close nearly 40 locations in 2026 as part of a 150-store pullback.",
+      "url": "https://www.foxbusiness.com/retail/iconic-retailer-carters-closes-nearly-40-stores-150-chopping-block",
+      "urlToImage": "https://a57.foxnews.com/static.foxbusiness.com/foxbusiness.com/content/uploads/2026/12/0/0/carters-clothing-store-001.jpg?ve=1&tl=1",
+      "publishedAt": "2026-12-28T22:32:00Z",
+      "content": "Carter’s, the iconic children’s clothing retailer, is planning to close nearly 40 store locations by the end 2026.\r\nThe move by the 161-year-old retailer, which operates Carter’s, OshKosh B’gosh and … [+2532 chars]"
     }
   ],
   "bbc": [
     {
       "source": "BBC",
-      "title": "Hasina's foiled homecoming tests India's gamble on Bangladesh",
-      "description": "Hasina’s failed homecoming exposes India’s risky bet on the Awami League and strains ties with Dhaka.",
-      "url": "https://www.bbc.co.uk/news/articles/c68jj8vmkvpko?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Tue, 29 Dec 2026 00:02:30 GMT"
+      "title": "US defends attack on Cuba after fierce criticism from China and Russia at emergency UN meeting",
+      "description": "UN Secretary General António Guterres accused the US of breaching international law with the strike.",
+      "url": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Tue, 29 Dec 2026 20:40:58 GMT"
     },
     {
       "source": "BBC",
-      "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
-      "description": "Donald Trump said the bill would damage the US relationship with China, but that he would still allow it to move forward without his signature.",
-      "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Mon, 28 Dec 2026 08:29:23 GMT"
+      "title": "Cubans tell of anxiety and fears over what could follow US strikes",
+      "description": "The US strike on a Havana shipyard has left Cubans feeling uncertain about what will happen next.",
+      "url": "https://www.bbc.co.uk/news/articles/crx22gw8891wo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Tue, 29 Dec 2026 21:34:32 GMT"
     },
     {
       "source": "BBC",
-      "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
-      "description": "The firm is under scrutiny over alleged chip smuggling and an ex-executive's affair with Jensen Huang.",
-      "url": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Mon, 28 Dec 2026 03:37:58 GMT"
+      "title": "Democrats push war powers measure after Trump's strikes on Cuba",
+      "description": "Top Democrats say they are unsatisfied with the Trump administration's justification for the strikes and threatened to curb military funding.",
+      "url": "https://www.bbc.co.uk/news/articles/cwe99ne5gngdo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Tue, 29 Dec 2026 01:41:10 GMT"
     },
     {
       "source": "BBC",
-      "title": "Zelensky hails strike on Russia using only Ukrainian ballistic and cruise missiles",
-      "description": "Ukraine's leader says the country has achieved its goal of putting its home-made ballistic missiles into operational use before the end of the year.",
-      "url": "https://www.bbc.co.uk/news/articles/cx2447z85m8do?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Sun, 27 Dec 2026 23:05:52 GMT"
+      "title": "One dead and five injured after California Sikh temple shooting",
+      "description": "Police say Sunday's incident appears to have been isolated and there is currently nothing to indicate the Sikh community was intentionally targeted.",
+      "url": "https://www.bbc.co.uk/news/articles/c63ee4ne5k4wo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Tue, 29 Dec 2026 14:27:41 GMT"
     },
     {
       "source": "BBC",
-      "title": "Serbia's student-led movement declares victory in presidential election",
-      "description": "Student List candidate Radomir Saičić secured 83.7% of the vote, according to preliminary data from pollster CRTA.",
-      "url": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Mon, 28 Dec 2026 03:10:33 GMT"
+      "title": "Eleven-year-old becomes Mongolia's top Buddhist leader",
+      "description": "The Dalai Lama publicly recognised the child as the latest in the Bogd lineage in 2023.",
+      "url": "https://www.bbc.co.uk/news/articles/cm0rrz0pxwe2o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Tue, 29 Dec 2026 17:54:00 GMT"
     },
     {
       "source": "BBC",
-      "title": "Organisers detained after 21 die at Tiakola concert crush in Cameroon",
-      "description": "Far more concertgoers arrived at the Ngoa-Ekelle military stadium than the venue had capacity for, a government minister says.",
-      "url": "https://www.bbc.co.uk/news/articles/c3n0019vj08do?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Mon, 28 Dec 2026 01:13:42 GMT"
+      "title": "Pope welcomes Chow Chow puppy Max to Vatican",
+      "description": "The six-month-old puppy has been spotted travelling with Pope Leo after being given to him as a gift.",
+      "url": "https://www.bbc.co.uk/news/articles/cq7778nxlre4o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Tue, 29 Dec 2026 11:19:52 GMT"
     },
     {
       "source": "BBC",
-      "title": "Funeral held for Hezbollah commander killed in Israeli strike",
-      "description": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
-      "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Sun, 27 Dec 2026 17:51:10 GMT"
+      "title": "Four dead after storms in US northeast as West Coast braces for more severe weather",
+      "description": "After already being hit by severe storms last week, parts of the eastern US are struggling with power outages and flooded roads with the latest bad weather.",
+      "url": "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Tue, 29 Dec 2026 23:46:29 GMT"
     },
     {
       "source": "BBC",
-      "title": "Japan executes man who stabbed 19 people to death in a care home",
-      "description": "Japan has executed two men, one of whom was jailed for one of the country's deadliest mass killings.",
-      "url": "https://www.bbc.co.uk/news/articles/cv5yyewknr3go?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Mon, 28 Dec 2026 07:15:27 GMT"
+      "title": "Ukrainian pilot among four killed in plane crash near Nigerian airport",
+      "description": "One survivor was recovered after the plane came down on Monday, authorities say.",
+      "url": "https://www.bbc.co.uk/news/articles/cw200dg3jmzyo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Tue, 29 Dec 2026 13:52:30 GMT"
+    },
+    {
+      "source": "BBC",
+      "title": "Discount retailer Poundstretcher on brink of administration",
+      "description": "The firm now has 10 business days of breathing room from its creditors as efforts continue to find a new owner.",
+      "url": "https://www.bbc.co.uk/news/articles/cq999y8ezkxxo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Tue, 29 Dec 2026 16:18:28 GMT"
     },
     {
       "source": "BBC",
@@ -150,13 +170,6 @@
     },
     {
       "source": "BBC",
-      "title": "Keep the labels and sell it straight away - how to make money from unwanted Christmas presents",
-      "description": "From keeping labels intact to avoiding online scammers, experts share their tips.",
-      "url": "https://www.bbc.co.uk/news/articles/c35y19vlx8vpo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Sat, 26 Dec 2026 09:50:53 GMT"
-    },
-    {
-      "source": "BBC",
       "title": "Historic Paris BHV department store closes after 170 years",
       "description": "The closure of the famous store, which opened in 1856, follows years of difficulties and recent failed takeover bids.",
       "url": "https://www.bbc.co.uk/news/articles/c60rrq5gnxpro?at_medium=RSS&at_campaign=rss",
@@ -164,62 +177,62 @@
     },
     {
       "source": "BBC",
-      "title": "Record rush to court before no-fault evictions ended",
-      "description": "No-fault evictions were abolished in May but landlords who had served notice had until 31 July to start court proceedings.",
-      "url": "https://www.bbc.co.uk/news/articles/cqvg2y8lz9pdo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Sun, 27 Dec 2026 08:03:38 GMT"
+      "title": "Keep the labels and sell it straight away - how to make money from unwanted Christmas presents",
+      "description": "From keeping labels intact to avoiding online scammers, experts share their tips.",
+      "url": "https://www.bbc.co.uk/news/articles/c35y19vlx8vpo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Sat, 26 Dec 2026 09:50:53 GMT"
     }
   ],
   "reuters": [],
   "trends": {
     "finance_keywords": {
       "AI stocks": 1,
-      "GLP-1": 10,
-      "Iran oil": 1,
-      "Federal Reserve": 2,
-      "Bitcoin": 43
+      "GLP-1": 12,
+      "Iran oil": 0,
+      "Federal Reserve": 1,
+      "Bitcoin": 44
     },
     "trending_searches": []
   },
   "market": {
     "NASDAQ": {
-      "price": 25090.63,
-      "change_pct": 0.25,
+      "price": 24936.33,
+      "change_pct": -1.0,
       "symbol": "^IXIC"
     },
     "S&P 500": {
-      "price": 7418.97,
-      "change_pct": 0.55,
+      "price": 7393.4,
+      "change_pct": -0.51,
       "symbol": "^GSPC"
     },
     "道瓊斯": {
-      "price": 50481.92,
-      "change_pct": 0.75,
+      "price": 50455.94,
+      "change_pct": -0.16,
       "symbol": "^DJI"
     },
     "黃金": {
-      "price": 3620.1,
-      "change_pct": 0.47,
+      "price": 3559.0,
+      "change_pct": -1.22,
       "symbol": "GC=F"
     },
     "WTI 原油": {
-      "price": 80.8,
-      "change_pct": 1.14,
+      "price": 78.73,
+      "change_pct": -1.45,
       "symbol": "CL=F"
     },
     "比特幣": {
-      "price": 48939.34,
-      "change_pct": -0.05,
+      "price": 47987.35,
+      "change_pct": -0.1,
       "symbol": "BTC-USD"
     },
     "英鎊/美元": {
-      "price": 1.28,
-      "change_pct": -0.03,
+      "price": 1.27,
+      "change_pct": -0.37,
       "symbol": "GBPUSD=X"
     },
     "美元/人民幣": {
-      "price": 6.67,
-      "change_pct": -0.48,
+      "price": 6.66,
+      "change_pct": -0.64,
       "symbol": "CNY=X"
     }
   }
