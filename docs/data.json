@@ -1,130 +1,145 @@
 {
-  "date": "2026年12月30日",
-  "date_iso": "2026-12-30",
-  "generated_at": "2026-12-30T09:09:00.181431+08:00",
+  "date": "2026年12月31日",
+  "date_iso": "2026-12-31",
+  "generated_at": "2026-12-31T08:51:01.677455+08:00",
   "newsapi": [
     {
       "source": {
-        "id": null,
-        "name": "Abcnews.com"
+        "id": "the-washington-post",
+        "name": "The Washington Post"
       },
-      "author": "ABC News - Breaking News, Latest News and Videos",
-      "title": "Trump says Federal Reserve is the 'biggest and most dangerous enemy' of the US - ABC News - Breaking News, Latest News and Videos",
-      "description": null,
-      "url": "https://abcnews.com/Business/trump-federal-reserve-biggest-dangerous-enemy-us/story?id\\\\u003d139219725",
-      "urlToImage": null,
-      "publishedAt": "2026-12-28T23:37:49Z",
-      "content": null
+      "author": "Ethan Beck",
+      "title": "Harry Potter series breaks viewership records for HBO - The Washington Post",
+      "description": "“Philosopher’s Stone” beat out “House of the Dragon.”",
+      "url": "https://www.washingtonpost.com/entertainment/tv/2026/12/29/harry-potter-series-breaks-viewership-records-hbo/",
+      "urlToImage": "https://www.washingtonpost.com/wp-apps/imrs.php?src=https://cloudfront-us-east-1.images.arcpublishing.com/wapo/SGTUS7TMU5Z7LYW7P4TWX6LGYQ.jpg&w=1440",
+      "publishedAt": "2026-12-29T21:20:57Z",
+      "content": "Harry Potter and the Philosophers Stone notched 46.8 million viewers in the shows first three days available, marking the biggest series premiere ever for HBO and HBO Max. It surpassed the Game of Th… [+34 chars]"
     },
     {
       "source": {
         "id": null,
-        "name": "KVUE.com"
+        "name": "Airlive.net"
       },
-      "author": "KVUE",
-      "title": "FAA cancels temporary flight restrictions at Austin's airport Monday evening - KVUE",
-      "description": null,
-      "url": "https://www.kvue.com/article/travel/faa-temporary-flight-restrictions-austin-airport-monday-evening/269-cd113bcc-2c1b-4b8e-bfb0-ba5760c28522",
-      "urlToImage": null,
-      "publishedAt": "2026-12-28T23:12:47Z",
-      "content": null
+      "author": "AIRLIVE contibutors",
+      "title": "Frontier pilots just received message about '5 or 6 bombs on board' while airborne en route to LaGuardia - airlive",
+      "description": "The crew of a Frontier Airlines flight to New York LaGuardia were told by air traffic control that five or six bombs were reported to be on board their aircraft, a threat the airline’s operations centre assessed as not credible as the flight continued to its …",
+      "url": "https://airlive.net/incident/2026/12/29/frontier-pilots-just-received-message-about-5-or-6-bombs-on-board-while-airborne-en-route-to-laguardia/",
+      "urlToImage": "https://airlive.net/wp-content/uploads/2026/12/n360fr.webp",
+      "publishedAt": "2026-12-29T21:07:13Z",
+      "content": "NEW YORK Frontier Airlines flight F92652 from Detroit (DTW) was about half an hour from landing at New York LaGuardia Airport (LGA) on Tuesday 29 December 2026 when its crew contacted the airline’s d… [+2237 chars]"
     },
     {
       "source": {
         "id": null,
-        "name": "New York Post"
+        "name": "Motley Fool"
       },
-      "author": "Carl Campanile",
-      "title": "Exclusive | NYC property owners facing pied-a-terre tax told to pay in ‘protest’ — here’s what’s behind the strategy - New York Post",
-      "description": "The Real Estate Board of New York is urging property owners subject to the controversial luxury pied-a-terre tax on their second homes to file an official protest when they pay the levy due January…",
-      "url": "https://nypost.com/2026/12/28/us-news/nyc-owners-facing-pied-a-terre-tax-told-to-pay-in-protest-heres-whats-behind-the-strategy/",
-      "urlToImage": "https://nypost.com/wp-content/uploads/sites/2/2026/12/153216748.jpg?quality=75&strip=all&w=1200",
-      "publishedAt": "2026-12-28T23:11:00Z",
-      "content": "Business advocates are urging New Yorkers facing the new pied-a-terre tax to pay up but with an official protest letter that may be their only chance at an eventual refund.\r\nThe Real Estate Board of … [+3721 chars]"
+      "author": "Daniel Sparks",
+      "title": "The Pentagon Just Took Micron's Biggest Chinese Rival off Its Military List. Here's What Worries Me More About Micron Stock. - The Motley Fool",
+      "description": "The timing of the Chinese memory chip company's expansion could prove particularly challenging for its U.S. rival.",
+      "url": "https://www.fool.com/investing/2026/12/29/the-pentagon-just-took-micron-s-biggest-chinese-rival-off-its-military-list-here-s-what-worries-me-more-about-micron-stock/",
+      "urlToImage": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F9f7af6d820205f23287901b0bca2a0eee7e79fed-2000x1200.jpg&w=1200&op=resize",
+      "publishedAt": "2026-12-29T20:43:01Z",
+      "content": "The timing of the Chinese memory chip company's expansion could prove particularly challenging for its U.S. rival.\r\nByDaniel SparksDec 29, 2026 at 3:43PM EST\r\nKey Points\r\n<ul><li>The Pentagon's desig… [+5842 chars]"
     },
     {
       "source": {
         "id": null,
-        "name": "MarketWatch"
+        "name": "Yahoo Entertainment"
       },
-      "author": "Tomi Kilgore, Myra P. Saefong, Jeffry Bartash, Venessa Wong, Barbara Kollmeyer",
-      "title": "Stock Market Today: Dow, S&P 500 and Nasdaq close lower as bill to curb chip exports weighs on tech stocks; strikes on Cuba add to geopolitical risks. - MarketWatch",
-      "description": "Stocks close lower, but well off their worst levels, as investors grappled with how chip-export controls and Cuba strikes could impact the markets.",
-      "url": "https://www.marketwatch.com/livecoverage/stock-market-today-dow-s-p-500-and-nasdaq-poised-for-weaker-start-in-last-trading-week-of-2027",
-      "urlToImage": "https://images.mktw.net/im-39286769/social",
-      "publishedAt": "2026-12-28T23:05:00Z",
-      "content": null
-    },
-    {
-      "source": {
-        "id": null,
-        "name": "Fox Business"
-      },
-      "author": "Louis Casiano",
-      "title": "Iconic retailer Carter’s closes nearly 40 stores, with 150 on the chopping block: report - Fox Business",
-      "description": "After shuttering three OshKosh B’gosh stores on Christmas Eve, Carter’s is set to close nearly 40 locations in 2026 as part of a 150-store pullback.",
-      "url": "https://www.foxbusiness.com/retail/iconic-retailer-carters-closes-nearly-40-stores-150-chopping-block",
-      "urlToImage": "https://a57.foxnews.com/static.foxbusiness.com/foxbusiness.com/content/uploads/2026/12/0/0/carters-clothing-store-001.jpg?ve=1&tl=1",
-      "publishedAt": "2026-12-28T22:32:00Z",
-      "content": "Carter’s, the iconic children’s clothing retailer, is planning to close nearly 40 store locations by the end 2026.\r\nThe move by the 161-year-old retailer, which operates Carter’s, OshKosh B’gosh and … [+2532 chars]"
+      "author": "Paige Oamek",
+      "title": "Judge temporarily halts stock perpetuals, finding Trump's CFTC likely overstepped - Yahoo Finance",
+      "description": "Judge halts CFTC approval of single-stock perpetuals at Coinbase, Kalshi, and Bitnomial.",
+      "url": "https://finance.yahoo.com/markets/stocks/article/judge-temporarily-halts-stock-perpetuals-finding-trumps-cftc-likely-overstepped-201301713.html",
+      "urlToImage": "https://s.yimg.com/lo/mysterio/api/15cd79a25ca63b9013b775975fbb3eb65fe092a7a9bcd45e2beb1e8f0f36f5d0/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-12%2Fea026e04-d81c-4581-bbee-c2c19742c4fc",
+      "publishedAt": "2026-12-29T20:13:01Z",
+      "content": "A New York federal judge on Tuesday put on hold regulatory approvals for single-stock perpetuals at Coinbase (COIN), Kalshi, and Kraken-owned Bitnomial. (Disclosure: Yahoo Finance has a partnership w… [+2884 chars]"
     }
   ],
   "bbc": [
     {
       "source": "BBC",
-      "title": "US defends attack on Cuba after fierce criticism from China and Russia at emergency UN meeting",
-      "description": "UN Secretary General António Guterres accused the US of breaching international law with the strike.",
-      "url": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Tue, 29 Dec 2026 20:40:58 GMT"
+      "title": "Second 48-hour ceasefire between Ukraine and Russia takes effect",
+      "description": "The New Year truce, which is due to remain in place until the evening of 1 January, follows deadly strikes from both sides.",
+      "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Wed, 30 Dec 2026 21:03:27 GMT"
     },
     {
       "source": "BBC",
-      "title": "Cubans tell of anxiety and fears over what could follow US strikes",
-      "description": "The US strike on a Havana shipyard has left Cubans feeling uncertain about what will happen next.",
-      "url": "https://www.bbc.co.uk/news/articles/crx22gw8891wo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Tue, 29 Dec 2026 21:34:32 GMT"
+      "title": "Cuba 'will not kneel before the empire', President Díaz-Canel says",
+      "description": "The Cuban president strikes a defiant note two days after the US military launched an attack against a shipyard in Havana.",
+      "url": "https://www.bbc.co.uk/news/articles/c5y448l1mv9ko?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Wed, 30 Dec 2026 16:12:12 GMT"
     },
     {
       "source": "BBC",
-      "title": "Democrats push war powers measure after Trump's strikes on Cuba",
-      "description": "Top Democrats say they are unsatisfied with the Trump administration's justification for the strikes and threatened to curb military funding.",
-      "url": "https://www.bbc.co.uk/news/articles/cwe99ne5gngdo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Tue, 29 Dec 2026 01:41:10 GMT"
+      "title": "Analysis: Vance and Rubio navigate 2028 election tightrope after Cuba attack",
+      "description": "The two potential presidential contenders have to balance Trump’s legacy-defining ambitions with a frustrated Republican base.",
+      "url": "https://www.bbc.co.uk/news/articles/c9gkkg7pr32no?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Wed, 30 Dec 2026 18:49:24 GMT"
     },
     {
       "source": "BBC",
-      "title": "One dead and five injured after California Sikh temple shooting",
-      "description": "Police say Sunday's incident appears to have been isolated and there is currently nothing to indicate the Sikh community was intentionally targeted.",
-      "url": "https://www.bbc.co.uk/news/articles/c63ee4ne5k4wo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Tue, 29 Dec 2026 14:27:41 GMT"
+      "title": "Boss of Gucci owner apologises after saying they 'milk' big spenders like cows",
+      "description": "Kering told media outlets the comments \"do not reflect the substance or spirit of the discussion\".",
+      "url": "https://www.bbc.co.uk/news/articles/c68jj04n48meo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Wed, 30 Dec 2026 16:27:31 GMT"
     },
     {
       "source": "BBC",
-      "title": "Eleven-year-old becomes Mongolia's top Buddhist leader",
-      "description": "The Dalai Lama publicly recognised the child as the latest in the Bogd lineage in 2023.",
-      "url": "https://www.bbc.co.uk/news/articles/cm0rrz0pxwe2o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Tue, 29 Dec 2026 17:54:00 GMT"
+      "title": "Snapchat owner agrees to pay up to $500m in US child safety settlement",
+      "description": "The firm said it would introduce features such as daily screen-time limits to teens in some US states.",
+      "url": "https://www.bbc.co.uk/news/articles/cwm22x8rrjvgo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Wed, 30 Dec 2026 18:02:06 GMT"
     },
     {
       "source": "BBC",
-      "title": "Pope welcomes Chow Chow puppy Max to Vatican",
-      "description": "The six-month-old puppy has been spotted travelling with Pope Leo after being given to him as a gift.",
-      "url": "https://www.bbc.co.uk/news/articles/cq7778nxlre4o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Tue, 29 Dec 2026 11:19:52 GMT"
+      "title": "Bishop says more than 30 Christians beheaded in Mozambique",
+      "description": "The latest attacks have drawn condemnation from countries around the world.",
+      "url": "https://www.bbc.co.uk/news/articles/cm3vvwq30vx2o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Wed, 30 Dec 2026 15:35:16 GMT"
     },
     {
       "source": "BBC",
-      "title": "Four dead after storms in US northeast as West Coast braces for more severe weather",
-      "description": "After already being hit by severe storms last week, parts of the eastern US are struggling with power outages and flooded roads with the latest bad weather.",
-      "url": "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Tue, 29 Dec 2026 23:46:29 GMT"
+      "title": "Bonding at Bite Club: The shark attack survivor group you hope to never join",
+      "description": "Dave Pearson founded the unusual club 15 years ago after finding it difficult to cope with his experience.",
+      "url": "https://www.bbc.co.uk/news/articles/cmwy07x8xn96o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Wed, 30 Dec 2026 19:17:46 GMT"
     },
     {
       "source": "BBC",
-      "title": "Ukrainian pilot among four killed in plane crash near Nigerian airport",
-      "description": "One survivor was recovered after the plane came down on Monday, authorities say.",
-      "url": "https://www.bbc.co.uk/news/articles/cw200dg3jmzyo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Tue, 29 Dec 2026 13:52:30 GMT"
+      "title": "California reels from another winter storm as New Year's parade faces uncertainty",
+      "description": "Much of southern California is on flood watch as storms are expected to dump excessive rain and bring powerful winds.",
+      "url": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Wed, 30 Dec 2026 18:09:22 GMT"
+    },
+    {
+      "source": "BBC",
+      "title": "Boss of Gucci owner apologises after saying they 'milk' big spenders like cows",
+      "description": "Kering told media outlets the comments \"do not reflect the substance or spirit of the discussion\".",
+      "url": "https://www.bbc.co.uk/news/articles/c68jj04n48meo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Wed, 30 Dec 2026 16:27:31 GMT"
+    },
+    {
+      "source": "BBC",
+      "title": "Meta AI boss apologises for using slur and calling humans 'stupid' in leaked audio",
+      "description": "Alexandr Wang apologised for his language and said his comments had been taken \"out of context\".",
+      "url": "https://www.bbc.co.uk/news/articles/c6877pgrel7jo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Wed, 30 Dec 2026 15:32:19 GMT"
+    },
+    {
+      "source": "BBC",
+      "title": "Google says cutting-edge AI code stolen in Christmas hack",
+      "description": "The breach adds to a wave of cyber-attacks that have been linked to the rise of advanced new AI systems.",
+      "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Wed, 30 Dec 2026 10:47:35 GMT"
+    },
+    {
+      "source": "BBC",
+      "title": "The end of the world? Why some experts are worried - and others aren't",
+      "description": "2026 saw apocalyptic predictions about the end of the world. What are the real threats?",
+      "url": "https://www.bbc.co.uk/news/articles/cw300l7240gdo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Wed, 30 Dec 2026 01:03:49 GMT"
     },
     {
       "source": "BBC",
@@ -132,6 +147,13 @@
       "description": "The firm now has 10 business days of breathing room from its creditors as efforts continue to find a new owner.",
       "url": "https://www.bbc.co.uk/news/articles/cq999y8ezkxxo?at_medium=RSS&at_campaign=rss",
       "publishedAt": "Tue, 29 Dec 2026 16:18:28 GMT"
+    },
+    {
+      "source": "BBC",
+      "title": "India's biggest corporate feuds that went public in 2026",
+      "description": "Two of India's most respected conglomerates, the Tata and TVS groups, are navigating well-publicised boardroom disputes.",
+      "url": "https://www.bbc.co.uk/news/articles/cqdr11k4ge82o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Wed, 30 Dec 2026 01:40:10 GMT"
     },
     {
       "source": "BBC",
@@ -146,93 +168,58 @@
       "description": "Donald Trump said the bill would damage the US relationship with China, but that he would still allow it to move forward without his signature.",
       "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
       "publishedAt": "Mon, 28 Dec 2026 08:29:23 GMT"
-    },
-    {
-      "source": "BBC",
-      "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
-      "description": "The firm is under scrutiny over alleged chip smuggling and an ex-executive's affair with Jensen Huang.",
-      "url": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Mon, 28 Dec 2026 03:37:58 GMT"
-    },
-    {
-      "source": "BBC",
-      "title": "Rail passengers in parts of UK urged not to travel due to disruption and 'extremely busy' services",
-      "description": "Rail authorities have warned of \"severe disruption\" on popular routes in northern England and into Scotland.",
-      "url": "https://www.bbc.co.uk/news/articles/c3qjjvvqk0zqo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Sun, 27 Dec 2026 19:16:26 GMT"
-    },
-    {
-      "source": "BBC",
-      "title": "Boxing Day sales footfall down 11% year on year",
-      "description": "Figures from MRI Software show footfall across all UK retail destinations was 11% below last year's level.",
-      "url": "https://www.bbc.co.uk/news/articles/cvy00939y8ydo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Sat, 26 Dec 2026 18:08:04 GMT"
-    },
-    {
-      "source": "BBC",
-      "title": "Historic Paris BHV department store closes after 170 years",
-      "description": "The closure of the famous store, which opened in 1856, follows years of difficulties and recent failed takeover bids.",
-      "url": "https://www.bbc.co.uk/news/articles/c60rrq5gnxpro?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Sun, 27 Dec 2026 16:09:39 GMT"
-    },
-    {
-      "source": "BBC",
-      "title": "Keep the labels and sell it straight away - how to make money from unwanted Christmas presents",
-      "description": "From keeping labels intact to avoiding online scammers, experts share their tips.",
-      "url": "https://www.bbc.co.uk/news/articles/c35y19vlx8vpo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Sat, 26 Dec 2026 09:50:53 GMT"
     }
   ],
   "reuters": [],
   "trends": {
     "finance_keywords": {
       "AI stocks": 1,
-      "GLP-1": 12,
+      "GLP-1": 6,
       "Iran oil": 0,
-      "Federal Reserve": 1,
-      "Bitcoin": 44
+      "Federal Reserve": 2,
+      "Bitcoin": 67
     },
     "trending_searches": []
   },
   "market": {
     "NASDAQ": {
-      "price": 24936.33,
-      "change_pct": -1.0,
+      "price": 24729.82,
+      "change_pct": -1.44,
       "symbol": "^IXIC"
     },
     "S&P 500": {
-      "price": 7393.4,
-      "change_pct": -0.51,
+      "price": 7331.44,
+      "change_pct": -1.18,
       "symbol": "^GSPC"
     },
     "道瓊斯": {
-      "price": 50455.94,
-      "change_pct": -0.16,
+      "price": 49962.51,
+      "change_pct": -1.03,
       "symbol": "^DJI"
     },
     "黃金": {
-      "price": 3559.0,
-      "change_pct": -1.22,
+      "price": 3530.1,
+      "change_pct": -0.96,
       "symbol": "GC=F"
     },
     "WTI 原油": {
-      "price": 78.73,
-      "change_pct": -1.45,
+      "price": 77.24,
+      "change_pct": -2.14,
       "symbol": "CL=F"
     },
     "比特幣": {
-      "price": 47987.35,
-      "change_pct": -0.1,
+      "price": 50855.9,
+      "change_pct": 1.83,
       "symbol": "BTC-USD"
     },
     "英鎊/美元": {
       "price": 1.27,
-      "change_pct": -0.37,
+      "change_pct": -0.24,
       "symbol": "GBPUSD=X"
     },
     "美元/人民幣": {
-      "price": 6.66,
-      "change_pct": -0.64,
+      "price": 6.65,
+      "change_pct": -0.78,
       "symbol": "CNY=X"
     }
   }
