@@ -1,130 +1,131 @@
 {
-  "date": "2027年01月01日",
-  "date_iso": "2027-01-01",
-  "generated_at": "2027-01-01T09:08:48.679087+08:00",
+  "date": "2027年01月02日",
+  "date_iso": "2027-01-02",
+  "generated_at": "2027-01-02T09:01:50.775673+08:00",
   "newsapi": [
     {
       "source": {
-        "id": "cbs-news",
-        "name": "CBS News"
+        "id": "politico",
+        "name": "Politico"
       },
-      "author": "Isabel  Vincent, Maya  Blackstone, Shanelle  Kaul",
-      "title": "Cuba's cobalt, golf and hotel ventures have long tempted investors. After the U.S. strike, they see an opening. - CBS News",
-      "description": "Firm looking to mine Cuba's rich supply of cobalt and nickel sees its stock price soar.",
-      "url": "https://www.cbsnews.com/news/cuba-cobalt-golf-hotel-ventures/",
-      "urlToImage": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/30/728cd1f4-75d5-4e5c-aad0-0ee23039597a/thumbnail/1200x630/54e9a5df0bfa71264e0a22ed7ee679c6/xanadu-mansion-golf-course-laslovarga-4.jpg",
-      "publishedAt": "2026-12-31T01:46:04Z",
-      "content": "The future looks brighter this week for a Canadian company with mining interests in Cuba, likely thanks to Monday's U.S. airstrikes, which signal that the Trump administration may be making a deeper … [+6454 chars]"
-    },
-    {
-      "source": {
-        "id": "nbc-news",
-        "name": "NBC News"
-      },
-      "author": "Reuters",
-      "title": "After weeks of speculation, NSA identifies vulnerable cryptographic algorithms - NBC News",
-      "description": "The US National Security Agency on Wednesday publicly identified the cryptographic algorithms it saw as vulnerable to new AI-assisted discoveries.",
-      "url": "https://www.nbcnews.com/politics/national-security/weeks-speculation-nsa-identifies-vulnerable-cryptographic-algorithms-rcna617096",
-      "urlToImage": "https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1200-630,f_auto,q_auto:best/rockcms/2026-12/261230-Joshua-Rudd-ew-100p-098238.jpg",
-      "publishedAt": "2026-12-31T01:30:00Z",
-      "content": "The US National Security Agency on Wednesday publicly identified the cryptographic algorithms it saw as vulnerable to new AI-assisted discoveries, urging organizations to quickly ditch them in favor … [+3941 chars]"
-    },
-    {
-      "source": {
-        "id": "bloomberg",
-        "name": "Bloomberg"
-      },
-      "author": "Anand Krishnamoorthy",
-      "title": "Asian Stocks Set to Drop After Hawkish Fed Minutes: Markets Wrap - Bloomberg.com",
-      "description": "Asian stocks slipped in thin year-end trading as the prospect of higher interest rates and lingering concerns about the technology sector damped sentiment. Oil rallied on geopolitical tensions.",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-30/stock-market-today-dow-s-p-live-updates",
-      "urlToImage": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/iiL9_xBqrkiE/v0/1200x800.jpg",
-      "publishedAt": "2026-12-30T22:16:28Z",
-      "content": "Asian stocks slipped in thin year-end trading as the prospect of higher interest rates and lingering concerns about the technology sector damped sentiment. Oil rallied on geopolitical tensions.\r\nMSCI… [+267 chars]"
+      "author": "Oriana Pawlyk",
+      "title": "FAA strikes deal for ownership stake in air traffic AI company - Politico",
+      "description": "Air Space Intelligence has developed an artificial intelligence tool for the agency to manage flights.",
+      "url": "https://www.politico.com/news/2026/12/31/faa-stake-ai-contractor-01231919",
+      "urlToImage": "https://www.politico.com/dims4/default/resize/1200/quality/90/format/jpg?url=https%3A%2F%2Fstatic.politico.com%2F34%2F0d%2Fd504ab524543a71599f625bc061c%2Fhttps-delivery-gettyimages.com%2Fdownloads%2F2239436646",
+      "publishedAt": "2026-12-31T21:36:00Z",
+      "content": "The Federal Aviation Administration said Thursday that it has struck a deal that could lead to an ownership stake in a company that created an artificial intelligence-powered flight management tool.\r… [+812 chars]"
     },
     {
       "source": {
         "id": null,
-        "name": "Investopedia"
+        "name": "Yahoo Entertainment"
       },
-      "author": "Stephen Wisnefski",
-      "title": "Markets News, Dec. 30, 2026: Stocks Fall for 3rd Straight Day as Fed Minutes Reinforce Rate-Hike Fears; Dow Drops 500 Points - Investopedia",
-      "description": "Stocks tumbled Wednesday as minutes from the Federal Reserve’s latest policy meeting reaffirmed market expectations that more interest-rate increases are coming.",
-      "url": "https://www.investopedia.com/stock-market-today-dow-jones-s-and-p-500-nasdaq-12302026-12430367",
-      "urlToImage": "https://www.investopedia.com/thmb/HBXF7cZcavtFrQvbhCrG28G2Qg8=/1500x0/filters:no_upscale():max_bytes(150000):strip_icc()/GettyImages-23092773673-9d54b6a75260470c82c34f0b57c17039.jpg",
-      "publishedAt": "2026-12-30T21:57:27Z",
-      "content": "Stocks tumbled Wednesday as minutes from the Federal Reserves latest policy meeting reaffirmed market expectations that more interest-rate increases are coming.\r\nThe Dow Jones Industrial Average drop… [+3146 chars]"
+      "author": "Grace O'Donnell",
+      "title": "Stock market today: Dow, S&P 500, Nasdaq notch single-digit gains in 2026 despite late-year slump - Yahoo Finance",
+      "description": "US stocks fell over 1% on the final trading day of the year. The major indexes notched single-digit gains for 2026 despite a volatile fourth quarter.",
+      "url": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-nasdaq-notch-single-digit-gains-in-2026-despite-late-year-slump-210149147.html",
+      "urlToImage": "https://s.yimg.com/lo/mysterio/api/bd1d8afc009f99f726166a08ab6e34f71f0876ad6b1c73c23e481bf9e6131fa0/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-12%2Fdaeb1401-f099-4a83-9dfc-6930be2746ba",
+      "publishedAt": "2026-12-31T21:11:27Z",
+      "content": "US stocks fell on Thursday, the final trading day of 2026, as oil prices rose amid concerns about renewed US hostilities with Iran.\r\nThe Dow Jones Industrial Average (^DJI) and S&amp;P 500 (^GSPC) ea… [+16780 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "9to5Mac"
+      },
+      "author": "Zac Hall",
+      "title": "Grok 5 beta launches with faster replies in Grok Bot - 9to5Mac",
+      "description": "SpaceX has launched the Grok 5 beta. Here’s how to request access and how iPhone users can save nearly $60 a month on Ultra.",
+      "url": "https://9to5mac.com/2026/12/31/grok-5-beta-access/",
+      "urlToImage": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/grok-5.png?resize=1200,628",
+      "publishedAt": "2026-12-31T20:58:00Z",
+      "content": "SpaceX has launched the Grok 5 beta for Ultra subscribers and invited testers. The company says its new AI model delivers the first reply in Grok Bot about 60% faster.\r\nIf you already subscribe to Ul… [+2512 chars]"
     },
     {
       "source": {
         "id": null,
         "name": "Motley Fool"
       },
-      "author": "Steven Porrello",
-      "title": "Prediction: Here's What a $12,000 Investment in Nvidia Stock Could Be Worth by the End of 2027 - The Motley Fool",
-      "description": "Nvidia doesn’t need to win back Wall Street to deliver big returns.",
-      "url": "https://www.fool.com/investing/2026/12/30/prediction-here-s-what-a-12-000-investment-in-nvidia-stock-could-be-worth-by-the-end-of-2027/",
-      "urlToImage": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2Fe0c0f776540d82bb6fa3151eec3ec418d314bfad-1600x900.jpg&w=1200&op=resize",
-      "publishedAt": "2026-12-30T21:38:01Z",
-      "content": "Nvidia doesnt need to win back Wall Street to deliver big returns. \r\nBySteven PorrelloDec 30, 2026 at 4:38PM EST\r\nKey Points\r\n<ul><li>Wall Street expects Nvidia's adjusted earnings per share to grow … [+4848 chars]"
+      "author": "Brett Schafer",
+      "title": "Prediction: A $10,000 Investment in Nvidia on the First Trading Day of 2027 Will Be Worth This Much by Year's End - The Motley Fool",
+      "description": "The stock has experienced massive volatility as it closes out 2026 but is expected to see strong earnings growth in the year ahead.",
+      "url": "https://www.fool.com/investing/2026/12/31/prediction-a-usd10-000-investment-in-nvidia-on-the-first-trading-day-of-2027-will-be-worth-this-much-by-year-s-end/",
+      "urlToImage": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F743170078e024778e35fe4eed349e8ac05aac77a-1280x854.jpg&w=1200&op=resize",
+      "publishedAt": "2026-12-31T20:24:02Z",
+      "content": "The stock has experienced massive volatility as it closes out 2026 but is expected to see strong earnings growth in the year ahead. \r\nByBrett SchaferDec 31, 2026 at 3:24PM EST\r\nKey Points\r\n<ul><li>Nv… [+4737 chars]"
     }
   ],
   "bbc": [
     {
       "source": "BBC",
+      "title": "Kashmir villagers tell BBC they dug for avalanche survivors for days",
+      "description": "Local people were left to search for survivors on their own as mobile networks were down and roads blocked.",
+      "url": "https://www.bbc.co.uk/news/articles/cmx22q790zl6o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Fri, 01 Jan 2027 17:37:50 GMT"
+    },
+    {
+      "source": "BBC",
+      "title": "Inside Havana shipyard targeted by US strikes",
+      "description": "BBC correspondent Will Grant sees inside the destroyed Cuban military facility and naval shipyard, days after a US strike.",
+      "url": "https://www.bbc.co.uk/news/videos/c6pww7z5782ko?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Fri, 01 Jan 2027 17:12:38 GMT"
+    },
+    {
+      "source": "BBC",
+      "title": "Cuba says drones targeted in US strikes were for 'defensive' use",
+      "description": "The head of the military complex said it housed up to 30 aerial and 50 naval drones, none of which were intended for offensive use.",
+      "url": "https://www.bbc.co.uk/news/articles/c94ggked2rzjo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Fri, 01 Jan 2027 18:18:02 GMT"
+    },
+    {
+      "source": "BBC",
+      "title": "Israeli attacks kill 20 Palestinians in Gaza, medics and witnesses say",
+      "description": "There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule.",
+      "url": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Fri, 01 Jan 2027 22:20:53 GMT"
+    },
+    {
+      "source": "BBC",
+      "title": "'Every step we take is a victory': One year on from deadly Swiss ski resort fire",
+      "description": "As Crans-Montana remembers the 41 people killed, those left with life-changing injuries are still rebuilding their lives.",
+      "url": "https://www.bbc.co.uk/news/articles/cmy44k8v3pk1o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Fri, 01 Jan 2027 15:21:46 GMT"
+    },
+    {
+      "source": "BBC",
+      "title": "Burnham urged alternative to Iran strikes in Trump call, No 10 says",
+      "description": "BBC News has been told British bases were not used in the US strikes on Friday evening.",
+      "url": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Fri, 01 Jan 2027 23:42:46 GMT"
+    },
+    {
+      "source": "BBC",
+      "title": "In pictures: World rings in new year with spectacular celebrations",
+      "description": "People around the world ushered in 2027 with a riot of colour - see some of the best pictures.",
+      "url": "https://www.bbc.co.uk/news/articles/crgjj845g0ewo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Fri, 01 Jan 2027 11:47:07 GMT"
+    },
+    {
+      "source": "BBC",
+      "title": "Truck explosion in New York City injures eight people",
+      "description": "The blast, which appears to be accidental according to authorities, happened in the East Village neighbourhood at midday.",
+      "url": "https://www.bbc.co.uk/news/articles/ck3008qlzrg3o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Fri, 01 Jan 2027 20:38:39 GMT"
+    },
+    {
+      "source": "BBC",
+      "title": "Energy bills rise for millions as price cap jumps by 26%",
+      "description": "Gas and electricity costs rise as the weather turns colder but 20 million homes will get a £100 payment.",
+      "url": "https://www.bbc.co.uk/news/articles/cmlyy8yv9z7yo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Fri, 01 Jan 2027 10:43:50 GMT"
+    },
+    {
+      "source": "BBC",
       "title": "Trump raises US auto tariffs on Canada in trade war escalation",
       "description": "Experts say the levies could disrupt North America's automotive sector - the second-largest in the world behind China.",
       "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Thu, 31 Dec 2026 23:49:15 GMT"
-    },
-    {
-      "source": "BBC",
-      "title": "'The toughest year for Cubans' - BBC reports from Havana",
-      "description": "The BBC's Will Grant reports from the streets of Havana, Cuba, where tensions remain high following US strikes.",
-      "url": "https://www.bbc.co.uk/news/videos/crx22yjz8q5eo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Thu, 31 Dec 2026 21:09:02 GMT"
-    },
-    {
-      "source": "BBC",
-      "title": "Trump says US working to get stranded Americans out of Cuba",
-      "description": "The US president said he had been briefed on Israeli intelligence that Cuba could target his Florida estate - though Israel's former prime minister has denied knowledge of this.",
-      "url": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Thu, 31 Dec 2026 21:46:27 GMT"
-    },
-    {
-      "source": "BBC",
-      "title": "At least 31 dead and dozens missing after avalanche buries Kashmir village",
-      "description": "Search and rescue operations are continuing after a massive avalanche struck a remote Kashmir valley.",
-      "url": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Thu, 31 Dec 2026 17:53:40 GMT"
-    },
-    {
-      "source": "BBC",
-      "title": "Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes",
-      "description": "Oil prices jump more than 6% on the reports that the US president discussed resuming major combat operations at a meeting on Wednesday.",
-      "url": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Thu, 31 Dec 2026 12:33:17 GMT"
-    },
-    {
-      "source": "BBC",
-      "title": "Russia and Ukraine exchange more prisoners as new year ceasefire holds despite claims of violations",
-      "description": "The 48-hour truce appears to be largely holding despite claims of violations from both sides, as Ukraine says three people were killed in the first day.",
-      "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Thu, 31 Dec 2026 20:15:31 GMT"
-    },
-    {
-      "source": "BBC",
-      "title": "Actor sues over Grand Theft Auto 6 character's resemblance to him",
-      "description": "George Anthony Richardson says images of Boobie Ike are \"substantially\" similar to his own likeness.",
-      "url": "https://www.bbc.co.uk/news/articles/cj3vv9nvnk5go?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Thu, 31 Dec 2026 17:09:13 GMT"
-    },
-    {
-      "source": "BBC",
-      "title": "Trump signs legislation to ban Chinese cars from US market",
-      "description": "The measure, one of the biggest motor industry actions by Washington in decades, follows concerns about national security and jobs.",
-      "url": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Thu, 31 Dec 2026 07:20:23 GMT"
+      "publishedAt": "Fri, 01 Jan 2027 04:10:27 GMT"
     },
     {
       "source": "BBC",
@@ -139,13 +140,6 @@
       "description": "Company leaders' ill-judged remarks can provoke a backlash which takes time to undo.",
       "url": "https://www.bbc.co.uk/news/articles/cvj66889373do?at_medium=RSS&at_campaign=rss",
       "publishedAt": "Thu, 31 Dec 2026 12:06:55 GMT"
-    },
-    {
-      "source": "BBC",
-      "title": "Household energy bills forecast to fall in spring - but by just 1%",
-      "description": "Costs will remain high following a sharp rise in January, energy consultancy Cornwall Insight predicts.",
-      "url": "https://www.bbc.co.uk/news/articles/cr1eegddg6ewo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Thu, 31 Dec 2026 09:21:59 GMT"
     },
     {
       "source": "BBC",
@@ -170,27 +164,20 @@
     },
     {
       "source": "BBC",
-      "title": "Meta AI boss apologises for using slur and calling humans 'stupid' in leaked audio",
-      "description": "Alexandr Wang apologised for his language and said his comments had been taken \"out of context\".",
-      "url": "https://www.bbc.co.uk/news/articles/c6877pgrel7jo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Wed, 30 Dec 2026 15:32:19 GMT"
-    },
-    {
-      "source": "BBC",
-      "title": "Woolworths says cyber-attack cost the Australian supermarket giant $647m",
-      "description": "The retailer shut down its website earlier this month after hackers gained access to its systems.",
-      "url": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Thu, 31 Dec 2026 01:52:39 GMT"
+      "title": "Household energy bills forecast to fall in spring - but by just 1%",
+      "description": "Costs will remain high following a sharp rise in January, energy consultancy Cornwall Insight predicts.",
+      "url": "https://www.bbc.co.uk/news/articles/cr1eegddg6ewo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Thu, 31 Dec 2026 09:21:59 GMT"
     }
   ],
   "reuters": [],
   "trends": {
     "finance_keywords": {
       "AI stocks": 1,
-      "GLP-1": 8,
-      "Iran oil": 1,
+      "GLP-1": 7,
+      "Iran oil": 6,
       "Federal Reserve": 1,
-      "Bitcoin": 52
+      "Bitcoin": 72
     },
     "trending_searches": []
   },
@@ -221,8 +208,8 @@
       "symbol": "CL=F"
     },
     "比特幣": {
-      "price": 49189.14,
-      "change_pct": -0.27,
+      "price": 46837.08,
+      "change_pct": -1.06,
       "symbol": "BTC-USD"
     },
     "英鎊/美元": {
@@ -231,8 +218,8 @@
       "symbol": "GBPUSD=X"
     },
     "美元/人民幣": {
-      "price": 6.67,
-      "change_pct": -0.59,
+      "price": 6.65,
+      "change_pct": -0.76,
       "symbol": "CNY=X"
     }
   }
